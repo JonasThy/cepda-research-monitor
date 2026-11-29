@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-11-28T15:59:57.358698+00:00",
+  "generated_at": "2026-11-29T16:02:16.831986+00:00",
   "items": [
+    {
+      "title": "Beyond the substance: A systematic review of psychological treatment frameworks in psychedelic-assisted therapy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107230/",
+      "source": "PubMed",
+      "date": "2026",
+      "drug": "other",
+      "context": "clinical-research",
+      "summaries": {
+        "en": "Here's the puzzle researchers just solved: psychedelics work for depression, anxiety, and trauma—but we didn't actually know *why*. A new review of 44 clinical trials reveals something surprising: while the drug itself gets all the attention, the psychological support around it varies wildly. Some patients get zero extra sessions, others get 17. That's a huge difference, yet nobody's been systematically studying what actually helps. Scientists analyzed how trials prepare people, guide them through the experience, and help them integrate what they learned afterward—and found the structure is way less standardized than the dosing itself. This matters because as psychedelics move toward approval, we need to know: is the magic in the molecule, the mindset, or the relationship with a therapist? This research is the first real map of what's happening in the room, and it's already changing how future trials are designed.",
+        "da": "Forskerne har netop løst gåden: psykedelika virker for depression, angst og trauma—men vi vidste faktisk ikke *hvorfor*. Et nyt review af 44 kliniske forsøg afslører noget overraskende: mens stoffet selv får al opmærksomheden, varierer den psykologiske støtte omkring det enormt. Nogle patienter får nul ekstra sessioner, andre får 17. Det er en kæmpe forskel, og alligevel har ingen systematisk studeret, hvad der faktisk hjælper. Videnskabsmænd analyserede, hvordan forsøg forbereder mennesker, guider dem gennem oplevelsen, og hjælper dem med at integrere det efterfølgende—og fandt ud af, at strukturen er langt mindre standardiseret end selve doseringen. Det betyder noget, fordi når psykedelika nærmer sig godkendelse, må vi vide: er magien i molekylet, sindsindstillingen eller forholdet til terapeuten? Denne forskning er det første rigtige kort over, hvad der sker i rummet, og det ændrer allerede, hvordan fremtidige forsøg designes."
+      },
+      "added_at": "2026-11-29T16:02:10.200364+00:00"
+    },
     {
       "title": "Hormones, plasticity and rapid antidepressant response in women: a neuroendocrine framework for ketamine and esketamine.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43103547/",
@@ -765,19 +778,6 @@
       "summaries": {
         "en": "Why do some LSD trips turn paranoid and unsettling? Scientists think they've found a clue: your body might be making a metabolite of LSD that hits dopamine receptors in a very different way than the initial trip. Early on, LSD activates serotonin pathways—that's the psychedelic magic. But hours later, a breakdown product called 13-hydroxy-LSD floods your dopamine system and could explain why things feel darker and more anxious. Researchers tested this hypothesis by synthesizing these metabolites and measuring their effects on human dopamine receptors—finding one was 380 times more potent than expected. This adds a fascinating piece to the puzzle of what makes \"bad trips\" happen, and it's part of a bigger shift in psychedelic research: moving beyond \"does it work?\" to \"how exactly does it work?\" Understanding the mechanics means better support for people exploring these medicines.",
         "da": "Hvorfor bliver nogle psykedelika-oplevelser paranoid og ubehagelige? Forskere tror, de har fundet et svar: din krop producerer muligvis et nedbrydningsprodukt af LSD, som påvirker dopaminreceptorer på en helt anden måde end den indledende oplevelse. Først aktiverer LSD serotoninveje—det er den psykedeliske magi. Men timer senere kan et metabolit kaldet 13-hydroxy-LSD oversvømme dit dopaminsystem og forklare, hvorfor tingene føles mørkere og mere angstfyldte. Forskere testede denne hypotese ved at syntetisere disse metabolitter og måle deres effekter på humane dopaminreceptorer—og fandt at én var 380 gange mere potent end forventet. Det tilføjer et fascinerende stykke til puslespillet omkring \"dårlige ture\", og det er del af en større udvikling inden for psykedelika-forskning: at bevæge sig fra \"virker det?\" til \"hvordan virker det præcist?\" At forstå mekanikken betyder bedre støtte til mennesker, der udforsker disse mediciner."
-      },
-      "added_at": "2026-11-14T13:58:32.168655+00:00"
-    },
-    {
-      "title": "Domain-level symptom improvement after ketamine and TMS-based stimulation in treatment-resistant depression: a post hoc pooled analysis.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43025276/",
-      "source": "PubMed",
-      "date": "2026-Nov",
-      "drug": "ketamine",
-      "context": "clinical-research",
-      "summaries": {
-        "en": "When depression hits hard enough that standard treatments fail, people need options—fast. New research comparing ketamine infusions and transcranial magnetic stimulation (TMS) in 159 people with treatment-resistant depression found something encouraging: both work, but they work differently. Ketamine proved particularly powerful for lifting core depression, while TMS showed stronger benefits across anxiety, insomnia, and physical symptoms like fatigue. Within two weeks, people experienced measurable relief—the kind that matters when you're stuck.\n\nScientists pooled data from three separate trials to spot these patterns, treating each symptom domain individually rather than lumping everything together. This matters because depression isn't one thing—it's tangled up with sleep problems, racing thoughts, and bodily aches. As psychedelics and brain-stimulation therapies move from fringe to mainstream medicine, understanding exactly what each tool does best helps doctors match treatments to what's actually troubling each person. This is precision psychiatry taking shape.",
-        "da": "Når depression slår så hårdt, at de sædvanlige behandlinger ikke virker, skal mennesker have muligheder—hurtigt. Ny forskning, der sammenlignede ketamin-infusioner og transkraniel magnetisk stimulation (TMS) hos 159 personer med behandlingsresistent depression, fandt noget opmuntrende: begge virker, men på forskellige måder. Ketamin viste sig særligt kraftfuldt til at løfte kernedepressionen, mens TMS havde stærkere effekt på angst, søvnproblemer og fysiske symptomer som træthed. Inden for to uger oplevede mennesker målbar lettelse—den slags, der betyder noget, når du sidder fast.\n\nForsker poolede data fra tre separate studier for at få øje på disse mønstre og behandlede hvert symptom-område individuelt i stedet for at blande alt sammen. Det betyder noget, fordi depression ikke er én ting—det er sammenvævet med søvnproblemer, urolige tanker og kroplige smerter. Mens psykedelika og hjernestimulationsbehandlinger bevæger sig fra marginalen til mainstream-medicin, hjælper det lægerne at forstå præcis, hvad hver metode gør bedst. Det er præcisionsterapi, der tager form."
       },
       "added_at": "2026-11-14T13:58:32.168655+00:00"
     }
