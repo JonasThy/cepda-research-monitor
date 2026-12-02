@@ -1,6 +1,71 @@
 {
-  "generated_at": "2026-11-30T20:00:24.739647+00:00",
+  "generated_at": "2026-12-02T04:05:33.446577+00:00",
   "items": [
+    {
+      "title": "Effect of psychedelic therapies on sleep in psychiatric disorders: A systematic review and meta-analysis of randomized clinical trials.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43116541/",
+      "source": "PubMed",
+      "date": "2026-Dec",
+      "drug": "other",
+      "context": "clinical-research",
+      "summaries": {
+        "en": "Sleep problems plague most mental health conditions—they're both a symptom and a fuel for suffering. New research pooling data from eight clinical trials reveals something hopeful: psychedelic-assisted therapy doesn't just help depression, anxiety, and PTSD—it actually improves sleep quality too. These aren't small changes either; people are sleeping better alongside their broader recovery. Researchers systematically combed through major medical databases and analyzed randomized controlled trials where people with psychiatric diagnoses received psychedelics and their sleep was measured before and after treatment. This matters because it fills a crucial gap in psychedelic research: we're learning not just what these medicines do for mood and trauma, but how they reshape the entire nervous system—including our ability to rest and recover. As psychedelic therapy moves from fringe to mainstream medicine, understanding these ripple effects on sleep could change how we think about healing.",
+        "da": "Søvnproblemer plager de fleste psykiske lidelser—de er både et symptom og brændstof til lidelse. Ny forskning, der samler data fra otte kliniske forsøg, afslører noget håbefuldt: psykedelika-assisteret terapi hjælper ikke bare depression, angst og PTSD—det forbedrer faktisk også søvnkvaliteten. Det er ikke små ændringer heller; mennesker sover bedre sammen med deres større helbredelse. Forskere gennemgik systematisk store medicinske databaser og analyserede randomiserede kontrollerede forsøg, hvor mennesker med psykiatriske diagnoser modtog psykedelika, og deres søvn blev målt før og efter behandling. Det betyder noget, fordi det udfylder en afgørende huller i psykedelika-forskningen: vi lærer ikke bare hvad disse medicin gør for humør og trauma, men hvordan de omformer hele nervesystemet—inklusive vores evne til at hvile og komme sig. Når psykedelika-terapi bevæger sig fra randzone til mainstream-medicin, kan forståelse af disse virkeligheder på søvn ændre hvordan vi tænker på helbredelse."
+      },
+      "added_at": "2026-12-02T04:04:57.548239+00:00"
+    },
+    {
+      "title": "Could an empathogen like MDMA help prevent sexual offending?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43116116/",
+      "source": "PubMed",
+      "date": "2026-Dec",
+      "drug": "mdma",
+      "context": "clinical-research",
+      "summaries": {
+        "en": "What if the same therapy that's helping trauma survivors could also prevent sexual harm? Researchers are exploring whether MDMA-assisted psychotherapy might help people with paraphilic disorders who actively seek support. The idea is surprisingly logical: sexual offending and PTSD share similar psychological roots—shame, fear of closeness, difficulty trusting others. MDMA-assisted therapy has shown remarkable results for PTSD (67-71% of participants recovered versus 32-48% on placebo), and it works by reducing shame and fear while building emotional connection. Current medications for paraphilic disorders target sexual preoccupation but miss the empathy piece entirely.\n\nScientists propose a small, carefully safeguarded pilot study with willing volunteers to test whether this approach could fill that gap. This research sits at the frontier of prevention science: moving upstream to help people who recognize their own risk and want to change, before harm occurs. It's exactly the kind of creative, evidence-based thinking that's reshaping how we approach complex psychological challenges.",
+        "da": "Hvad hvis den samme terapi, der hjælper traumeoverlever, også kunne forebygge seksuelt misbrug? Forskere udforsker, om MDMA-assisteret psykoterapi kunne hjælpe mennesker med paraffili-lidelser, der aktivt søger hjælp. Ideen er overraskende logisk: seksuelt misbrug og PTSD deler de samme psykologiske rødder—skam, frygt for intimitet, mistillid til andre. MDMA-assisteret terapi har vist bemærkelsesværdige resultater for PTSD (67-71% af deltagerne blev raske mod 32-48% på placebo), og det virker ved at reducere skam og frygt, samtidig med at det opbygger følelsesmæssig forbindelse. Nuværende medicin mod paraffili-lidelser targeterer seksuel besat tænkning, men mister empatien helt.\n\nForsker foreslår et lille, omhyggeligt sikret pilotforsøg med frivillige deltagere for at teste, om denne tilgang kunne lukke det hul. Denne forskning befinder sig i grænselandet af præventionsforskning: at arbejde upstream for at hjælpe mennesker, der genkender deres egen risiko og ønsker at ændre sig, før skade opstår. Det er præcis den slags kreativ, evidensbaseret tænkning, der omdefinerer, hvordan vi nærmer os komplekse psykologiske udfordringer."
+      },
+      "added_at": "2026-12-02T04:04:57.548239+00:00"
+    },
+    {
+      "title": "Evaluating transportability failures of electronic health record-based risk models for treatment-resistant depression.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43113716/",
+      "source": "PubMed",
+      "date": "2026-Aug",
+      "drug": "ketamine",
+      "context": "clinical-research",
+      "summaries": {
+        "en": "Depression doesn't respond the same way in everyone—and that's exactly why predicting treatment-resistant depression has stumped researchers. A major study across three U.S. health systems tried to build an AI model that could identify who'd struggle with standard antidepressants early on, but it kept failing when moved from one hospital to another. The reason? Depression is messier than the data suggested, with hidden biases in medical records and huge differences in how doctors treat patients across different clinics.\n\nThis research matters because treatment-resistant depression affects roughly 30% of people, and catching it early could open doors to psychedelics like ketamine and other emerging therapies that show real promise. By mapping out exactly why prediction models break down—poor data quality, invisible differences between hospitals, the sheer complexity of depression itself—scientists are learning what it'll take to build tools that actually work in the real world. It's a humbling reminder that the path to better mental health care isn't just about smarter algorithms, but better data and deeper understanding of how depression actually shows up in people's lives.",
+        "da": "Depression reagerer ikke på samme måde hos alle mennesker—og det er præcis derfor, at forskere har kæmpet med at forudsige behandlingsresistent depression. En større undersøgelse på tværs af tre amerikanske hospitalssystemer forsøgte at bygge en AI-model, der kunne identificere, hvem der ville have svært ved standard antidepressiva tidligt, men den blev ved med at fejle, når den blev flyttet fra det ene hospital til det andet. Grunden? Depression er mere kompleks end dataene viste, med skjulte skævheder i medicinske journaler og massive forskelle i, hvordan læger behandler patienter på tværs af forskellige klinikker.\n\nDette forskning betyder noget, fordi behandlingsresistent depression rammer omkring 30% af mennesker, og at opdage det tidligt kunne åbne døren til psykedelika som ketamin og andre nye behandlinger, der viser reel lovende virkning. Ved at kortlægge præcis hvorfor forudsigelsesmodeller bryder sammen—dårlig datakvalitet, usynlige forskelle mellem hospitaler, депressionen selv kompleksitet—lærer forskere, hvad det kræver at bygge værktøjer, der virker i den virkelige verden. Det er en ydmygende påmindelse om, at vejen til bedre psykisk sundhedspleje ikke blot handler om smartere algoritmer, men om bedre data og dybere forståelse af, hvordan depression virkelig viser sig i menneskers liv."
+      },
+      "added_at": "2026-12-02T04:04:57.548239+00:00"
+    },
+    {
+      "title": "AbbVie Doubles Down: Bretisilocin Advances to Phase 3 as a Single IM Dose Despite Muddied Phase 2 Data",
+      "url": "https://psychedelicalpha.com/news/abbvie-doubles-down-bretisilocin-advances-to-phase-3-as-a-single-im-dose-despite-muddied-phase-2-data/",
+      "source": "Psychedelic Alpha",
+      "date": "Tue, 01 De",
+      "drug": "other",
+      "context": "clinical-research",
+      "summaries": {
+        "en": "Big pharma is betting big on a new psychedelic for depression—even though the Phase 2 results are messy. AbbVie just announced that bretisilocin, a short-acting psychedelic given as a single injection, didn't show clear wins over placebo at the main checkpoint, yet they're pushing ahead to Phase 3 trials anyway. The company clearly sees something worth pursuing, but it raises real questions: what exactly convinced them to keep going, and what will it take to actually prove this works?\n\nResearchers tested bretisilocin in patients with major depression using two different doses, but the data didn't separate cleanly from placebo at day 14. That's typically make-or-break territory in drug trials. Yet here we are, moving to the next stage with a single-dose approach. This moment captures where psychedelic medicine stands right now—full of genuine promise, but still figuring out how to translate the science into reliable treatments. Watch this space.",
+        "da": "Storfarmaen satser stort på et nyt psykedelika mod depression—selv om fase 2-resultaterne er uklare. AbbVie har netop annonceret, at bretisilocin, et korttidsvirkende psykedelika givet som en enkelt indsprøjtning, ikke viste klare gevinster over placebo på det vigtigste tidspunkt, og alligevel presser de fremad til fase 3-forsøg. Virksomheden ser helt klart noget værd at forfølge, men det rejser rigtige spørgsmål: hvad overbevist dem præcis om at fortsætte, og hvad skal der til for faktisk at bevise, at det virker?\n\nForskere testede bretisilocin hos patienter med alvorlig depression ved hjælp af to forskellige doser, men dataene adskilte sig ikke klart fra placebo på dag 14. Det er typisk afgørende territorium i lægemiddelforsøg. Og alligevel er vi her, på vej til næste fase med en enkeltdosis-tilgang. Dette øjeblik fanger, hvor psykedelika-medicinen står lige nu—fuldt af ægte løfte, men stadig ved at finde ud af, hvordan man oversætter videnskaben til pålidelige behandlinger. Hold øje med udviklingen."
+      },
+      "added_at": "2026-12-02T04:04:57.548239+00:00"
+    },
+    {
+      "title": "A consensus taxonomy of altered (nonordinary) states of consciousness: Bringing order to disarray.",
+      "url": "https://doi.org/10.1037/cns0000431",
+      "source": "OpenAlex",
+      "date": "2026-12-01",
+      "drug": "other",
+      "context": "neuroscience",
+      "summaries": {
+        "en": "Scientists just created the first global map of altered states of consciousness — and it's way more organized than the chaos that came before. By studying everything from meditation to psychedelics to anesthesia, researchers identified eight distinct types of altered states, each with its own signature experience: from minimal awareness to mystical unity to wild visionary trips. Here's why this matters: doctors, therapists, and researchers have been speaking different languages about the same experiences, making it nearly impossible to compare findings or build real knowledge. An international team used careful consensus methods to sort through the disarray and create a shared framework everyone can build on. This taxonomy isn't the final word — it's an invitation for the whole field to refine it further. By giving us a common language for understanding how consciousness transforms, this work opens doors to deeper neuroscience, better therapeutic protocols, and genuine integration across disciplines. We're watching the psychedelic field grow up.",
+        "da": "Videnskabsmænd har netop skabt det første globale kort over bevidsthedstilstande — og det er langt mere organiseret end det kaos, der var før. Ved at studere alt fra meditation til psykedelika til narkose identificerede forskere otte forskellige typer af ændrede tilstande, hver med sit eget karakteristiske præg: fra minimal bevidsthed til mystisk enhed til ville visjonære oplevelser. Og her er pointen: læger, terapeuter og forskere har talt forskellige sprog om de samme erfaringer, hvilket gjorde det næsten umuligt at sammenligne resultater eller opbygge rigtig viden. Et internationalt hold brugte omhyggelige konsensusmetoder til at sortere kaosset og skabe en fælles ramme, som alle kan arbejde videre med. Denne taksonomi er ikke det endelige ord — det er en invitation til hele området om at forfine den yderligere. Ved at give os et fælles sprog for at forstå, hvordan bevidsthed transformerer, åbner dette arbejde døre til dybere neurobiologi, bedre terapeutiske protokoller og ægte integration på tværs af fagdiscipliner. Vi ser psykedelika-området vokse op."
+      },
+      "added_at": "2026-12-02T04:04:57.548239+00:00"
+    },
     {
       "title": "Triple network connectivity in opioid use disorder and ketamine treatment: an integrative review.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43110524/",
@@ -715,71 +780,6 @@
         "da": "Forestil dig et donor-hjerte, der venter på transplantation—det ligger på køl, ilten bliver mindre, cellerne er under stress. Ny forskning viser, at DMT, et naturligt stof i vores kroppe, kan dramatisk forbedre hvordan hjertet fungerer efter operationen. I rotte-forsøg viste hjærter behandlet med DMT stærkere sammentrækninger, bedre afslapning og generelt bedre funktion end ubehandlede kontroller. Forskerne opbevarede hjærter i standard-opløsning eller DMT-beriget opløsning, derefter fulgte de hjerternes præstation efter transplantationen. Resultaterne tyder på, at DMT's beskyttelseseffekt aktiveres præcis når organer har mest brug for det—under den sårbare overgang fra opbevaring til nyt blodtilbud. Dette passer glimrende ind i psykedelikas voksende rolle i medicin: vi opdager, at disse stoffer gør meget mere end at påvirke bevidstheden. Når transplantationsmedicin løber for at løse organmangel-krisen, betyder hver lille forbedring i transplantats overlevelse enormt meget for patienter på ventelister."
       },
       "added_at": "2026-11-17T16:45:10.804241+00:00"
-    },
-    {
-      "title": "Single dose of psilocybin shows extended benefit in depression trial",
-      "url": "https://doi.org/10.1002/pu.31528",
-      "source": "OpenAlex",
-      "date": "2026-11-14",
-      "drug": "psilocybin",
-      "context": "clinical-research",
-      "summaries": {
-        "en": "One dose of psilocybin, and people with depression felt better for weeks. In a new clinical trial, a single psychedelic experience produced lasting improvements in mood and wellbeing — not just during the trip, but long after the effects wore off. For people who've struggled with traditional antidepressants or spent years in therapy without breakthrough moments, this finding opens a genuinely new door. Researchers gave participants psilocybin in a controlled setting and tracked their symptoms over time, watching how a single session created ripples of change. This fits into a bigger shift happening right now: psychedelics are moving from counterculture to mainstream medicine, with study after study showing they can catalyse real healing in ways we're only beginning to understand.",
-        "da": "En enkelt dosis psykedelika, og mennesker med depression følte sig betydeligt bedre i uger efter. I et nyt klinisk forsøg producerede en enkelte psykedelisk oplevelse vedvarende forbedringer i humør og velbefindende — ikke blot under oplevelsen, men længe efter stoffet var forsvundet ud af kroppen. For mennesker, der har kæmpet med traditionelle antidepressiva eller brugt år på terapi uden gennembrud, åbner denne erfaring en helt ny mulighed. Forskerne gav deltagerne psykedelika i et kontrolleret miljø og fulgte deres symptomer over tid, og så hvordan en enkelt session satte vedvarende forandringer i gang. Det er en del af en større bevægelse, der sker lige nu: psykedelika bevæger sig fra modkultur til mainstream medicin, hvor undersøgelse efter undersøgelse viser, at de kan katalysere ægte helbredelse på måder, vi først er begyndt at forstå."
-      },
-      "added_at": "2026-11-17T16:45:10.804241+00:00"
-    },
-    {
-      "title": "Multishell diffusion MRI models have limited sensitivity to ketamine-induced microstructural changes in the mouse brain",
-      "url": "https://doi.org/10.1038/s41598-026-80048-5",
-      "source": "OpenAlex",
-      "date": "2026-11-14",
-      "drug": "ketamine",
-      "context": "neuroscience",
-      "summaries": {
-        "en": "Ketamine works fast—it rewires brain cells in ways that seem crucial for treating depression and other psychiatric conditions. So scientists wondered: could we use brain imaging to watch these changes happen in real time? That would be game-changing for monitoring who benefits from treatment and developing better drugs. Unfortunately, a new study found that the current MRI scanning methods aren't quite sensitive enough to catch ketamine's subtle rewiring act, even though lab analysis confirmed the changes were actually there. The researchers tested three leading imaging approaches and simulated what should theoretically work—but the real-world signal was too faint. The good news? The same imaging tools *did* detect other differences in brain structure, so the technology itself isn't broken. This tells us we need smarter scanning strategies or new biomarkers as psychedelics and ketamine move deeper into psychiatric care.",
-        "da": "Ketamin virker hurtigt—det omstrukturerer hjerneceller på måder, der ser afgørende ud for behandling af depression og andre psykiatriske tilstande. Så forskere undrede sig: kan vi bruge hjernescanning til at se disse forandringer ske i realtid? Det ville være revolucionært for at overvåge, hvem der får gavn af behandlingen og udvikle bedre lægemidler. Desværre viste et nyt studie, at de nuværende MRI-scanningsmetoder ikke helt er følsomme nok til at fange ketamins subtile omstrukturering, selv om laboratorieanlyse bekræftede, at ændringerne faktisk fandt sted. Forskerne testede tre førende imagingmetoder og simulerede hvad der teoretisk burde virke—men det virkelige signal var for svagt. Det gode nyt? De samme scanningsværktøjer *kunne* godt påvise andre forskelle i hjernens struktur, så teknologien i sig selv er ikke ødelagt. Det fortæller os, at vi har brug for smartere scanningsstrategier eller nye biomarkører, når psykedelika og ketamin bevæger sig dybere ind i psykiatrisk behandling."
-      },
-      "added_at": "2026-11-17T16:45:10.804241+00:00"
-    },
-    {
-      "title": "Breaking: Helus’ Deuterated Psilocin Hits Primary Endpoint in First Phase 3",
-      "url": "https://psychedelicalpha.com/news/breaking-helus-deuterated-psilocin-hits-primary-endpoint-in-first-phase-3/",
-      "source": "Psychedelic Alpha",
-      "date": "Mon, 16 No",
-      "drug": "psilocybin",
-      "context": "clinical-research",
-      "summaries": {
-        "en": "A new psilocin-based treatment just cleared a major hurdle in clinical trials. Helus Pharma's HLP003 hit its primary endpoint in a Phase 3 study for depression, meaning it significantly outperformed placebo when added to standard antidepressants—offering hope for the millions who don't respond well to medication alone. The company tested this modified psilocin compound in their PARADIGM trial, designed specifically to show it works as an add-on therapy for major depressive disorder. This matters because we're watching psychedelics move from underground research into legitimate pharmaceutical pipelines, and results like these suggest that carefully engineered psychedelic treatments could soon become real medical options in clinics worldwide.",
-        "da": "En ny psilocin-baseret behandling har netop nået en afgørende milepæl i kliniske forsøg. Helus Pharma's HLP003 klarede sin primære slutpunkt i et fase 3-studie for depression, hvilket betyder at det præsterede betydeligt bedre end placebo når det blev tilføjet til standard antidepressiva—et håb for millioner, der ikke responderer godt på medicin alene. Virksomheden testede denne modificerede psilocin-forbindelse i deres PARADIGM-forsøg, designet specifikt til at vise effekt som tilskudsbehandling for alvorlig depression. Det betyder noget, fordi vi ser psykedelika bevæge sig fra undergrund-forskning ind i legitime farmaceutiske udviklingspipelines, og resultater som disse tyder på at omhyggeligt engineering psykedelika snart kunne blive rigtige medicinske muligheder på klinikker verden over."
-      },
-      "added_at": "2026-11-16T16:48:24.812889+00:00"
-    },
-    {
-      "title": "Podcast: Compass Files Psilocybin Application with FDA, U.S. Government Taps Mark Cuban to Develop Ibogaine, Psychedelics After the Midterms",
-      "url": "https://psychedelicalpha.com/news/podcast-compass-files-psilocybin-application-with-fda-u-s-government-taps-mark-cuban-to-develop-ibogaine-psychedelics-after-the-midterms/",
-      "source": "Psychedelic Alpha",
-      "date": "Mon, 16 No",
-      "drug": "other",
-      "context": "policy",
-      "summaries": {
-        "en": "Psilocybin just took a massive step toward becoming a legal medicine in the US. Compass Pathways has filed their application with the FDA, meaning we could see psilocybin-assisted therapy available to patients within the next few years—not decades. Meanwhile, the US government is backing ibogaine research with serious money and backing from unlikely allies like Mark Cuban, signalling that psychedelics are moving from underground whispers to mainstream medicine cabinets.\n\nThese aren't just isolated wins—they're part of a shifting landscape where psychedelics are finally getting the resources and legitimacy they deserve. As regulations loosen and more investment pours in, we're watching the beginning of something genuinely transformative in mental health treatment.",
-        "da": "Psilocybin har netop taget et kæmpeskidt skridt mod at blive lovlig medicin i USA. Compass Pathways har indgivet sin ansøgning til FDA, hvilket betyder, at psilocybin-assisteret terapi kunne være tilgængelig for patienter inden for få år—ikke årtier. Samtidig bakker den amerikanske regering ibogain-forskning op med serious penge og støtte fra uventet hold som Mark Cuban, hvilket signalerer, at psykedelika bevæger sig fra underjordiske hvisken til mainstream medicinkabinetter.\n\nDette er ikke bare isolerede sejre—det er del af et skiftende landskab, hvor psykedelika endelig får de ressourcer og legitimitet, de fortjener. Når regler løsnes og mere kapital strømmer ind, ser vi begyndelsen på noget virkelig transformativt inden for psykisk sundhedsbehandling."
-      },
-      "added_at": "2026-11-16T16:48:24.812889+00:00"
-    },
-    {
-      "title": "Roots to Thrive risk and readiness assessment: a practice-based intake and decision-support framework for psychedelic-assisted therapy.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43034062/",
-      "source": "PubMed",
-      "date": "2026-Nov",
-      "drug": "other",
-      "context": "clinical-research",
-      "summaries": {
-        "en": "Before someone takes psychedelics in a therapeutic setting, how do you know if they're ready? A new framework called Roots to Thrive is helping therapists figure out exactly that—mapping out who might benefit most and who needs more preparation first. This practical tool looks at someone's psychological stability, support system, and readiness, turning what used to be guesswork into something more systematic and fair. The research describes how this intake assessment actually works in real therapy sessions, giving clinicians a concrete way to match people with the right timing and support. As psychedelic-assisted therapy moves from research labs into actual clinics, getting these gatekeeping decisions right matters enormously—it's about maximizing healing while keeping people safe.",
-        "da": "Før nogen tager psykedelika i en terapeutisk sammenhæng, hvordan ved man, om de er klar? En ny rammemodel kaldet Roots to Thrive hjælper terapeuter med netop det—den kortlægger hvem der kan få mest ud af det, og hvem der skal forberede sig mere. Dette praktiske værktøj ser på psykologisk stabilitet, støttesystem og parathed, og gør det til noget systematisk i stedet for gætteri. Forskningen beskriver, hvordan denne indledende vurdering faktisk fungerer i rigtige terapisessioner og giver klinikere en konkret måde at matche mennesker med rigtig timing og støtte. Nu hvor psykedelika-assisteret terapi flytter fra forskningslabs ind i rigtige klinikker, betyder disse afgørelser enormt—det handler om at maksimere helbredelse samtidig med at holde mennesker sikre."
-      },
-      "added_at": "2026-11-15T14:33:42.900109+00:00"
     }
   ]
 }
