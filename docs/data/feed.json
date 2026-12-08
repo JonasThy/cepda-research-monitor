@@ -1,6 +1,45 @@
 {
-  "generated_at": "2026-12-07T20:34:28.761859+00:00",
+  "generated_at": "2026-12-08T19:22:25.877531+00:00",
   "items": [
+    {
+      "title": "Safety of Low-Dose Intravenous Ketamine Infusion for Pain During the First 24 Hours: A Retrospective Cohort Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152181/",
+      "source": "PubMed",
+      "date": "2026-Dec",
+      "drug": "ketamine",
+      "context": "clinical-research",
+      "summaries": {
+        "en": "Here's something that could change how hospitals treat pain: low-dose ketamine infusions appear remarkably safe during the first 24 hours—so safe that strict rules keeping patients in high-acuity units might not be necessary. Researchers reviewed 33 patients receiving the treatment and found zero major adverse events, meaning no breathing problems, irregular heartbeats, or other serious complications. This matters because ketamine is a powerful pain reliever that doesn't require opioids, potentially helping patients avoid addiction risks.\n\nThe study was straightforward: doctors looked at medical records to track what happened when patients got low-dose ketamine. What's exciting is how this fits into a bigger shift in psychedelics research—we're moving past the assumption that these compounds are inherently dangerous when used carefully in medical settings. As psychedelics gain serious attention from the scientific community, this kind of real-world safety data helps build the case for making pain relief more accessible, not more restricted.",
+        "da": "Her er noget, der kunne ændre, hvordan hospitaler behandler smerter: lavdosis ketamin-infusioner viser sig bemærkelsesværdigt sikre i løbet af de første 24 timer—så sikre, at strenge regler, som holder patienter på intensivafdelinger, måske slet ikke er nødvendige. Forskere gennemgik 33 patienter, der fik behandlingen, og fandt nul alvorlige bivirkninger, altså ingen åndedrætsbesvær, uregelmæssig hjerterytme eller andre alvorlige komplikationer. Det betyder noget, fordi ketamin er en kraftfuld smertelindrer, som ikke kræver opioider og potentielt kan hjælpe patienter med at undgå afhængighedsrisici.\n\nStudiet var ligetil: læger kiggede på journaler for at spore, hvad der skete, når patienter fik lavdosis ketamin. Det spændende er, hvordan dette passer ind i en større bevægelse inden for psykedelika-forskning—vi bevæger os væk fra antagelsen om, at disse stoffer er iboende farlige, når de bruges forsigtig i medicinske sammenhænge. Når psykedelika får seriøs opmærksomhed fra det videnskabelige samfund, hjælper denne form for data os med at skabe mere tilgængelig smertelindring, ikke mere begrænset."
+      },
+      "added_at": "2026-12-08T19:22:08.502247+00:00"
+    },
+    {
+      "title": "Perceptions and Attitudes on Psilocybin-Assisted Therapy Among Underrepresented People With Cancer",
+      "url": "https://doi.org/10.1016/j.jpainsymman.2026.09.018",
+      "source": "CrossRef / Journal of Pain and Symptom Management",
+      "date": "2027-1",
+      "drug": "psilocybin",
+      "context": "clinical-research",
+      "summaries": {
+        "en": "Cancer patients from underrepresented communities are curious about psilocybin-assisted therapy—and for good reason. A new study shows that people facing terminal illness and existential distress see real potential in psychedelics to help them find meaning and peace. Researchers talked directly with patients from groups historically left out of medical research, listening to what they actually think about this emerging treatment option. This matters because psychedelic research has often overlooked the voices of Black, Latino, and other marginalized communities. As psilocybin therapy moves closer to mainstream medicine, understanding these diverse perspectives isn't just fair—it's essential. The study adds crucial real-world insight to where psychedelic science is heading: toward treatments that work for everyone, not just those with easy access to clinical trials.",
+        "da": "Kræftpatienter fra underrepræsenterede samfundsgrupper er nysgerrige efter psilocybin-assisteret terapi—og det er helt berettiget. Et nyt studie viser, at mennesker med terminal sygdom og eksistentiel angst ser stort potentiale i psykedelika til at finde mening og fred. Forskerne talte direkte med patienter fra grupper, som historisk er blevet glemt i medicinsk forskning, og lyttede til hvad de faktisk mener om denne kommende behandlingsmulighed. Det betyder noget, fordi psykedelika-forskning ofte har overset stemmerne fra sorte, latino- og andre marginaliserede samfundsgrupper. Når psilocybin-terapi bevæger sig mod mainstream-medicin, er det ikke bare retfærdigt at forstå disse forskellige perspektiver—det er afgørende. Studiet tilføjer vigtig indsigt fra virkeligheden til hvor psykedelika-forskningen er på vej: mod behandlinger, der virker for alle, ikke kun for dem med nem adgang til kliniske forsøg."
+      },
+      "added_at": "2026-12-08T19:22:08.502247+00:00"
+    },
+    {
+      "title": "Psychedelic trials have yet to establish whether sex matters",
+      "url": "https://doi.org/10.1007/s00213-026-07228-z",
+      "source": "OpenAlex",
+      "date": "2026-12-07",
+      "drug": "other",
+      "context": "clinical-research",
+      "summaries": {
+        "en": "We still don't know if psychedelics affect men and women differently—and that's a real gap in the science. Most clinical trials haven't bothered to analyze their results by sex, which means we're missing crucial information about who benefits most and how to personalize treatment. A new review looked at the evidence so far and found that psychedelic research needs to get serious about this question. As psychedelics move closer to becoming approved medicines, understanding these differences isn't just academic—it could mean the difference between a treatment that works brilliantly for you or falls flat.",
+        "da": "Vi ved stadig ikke, om psykedelika påvirker mænd og kvinder forskelligt—og det er et rigtigt hul i videnskaben. De fleste kliniske studier har ikke engang analyseret deres resultater fordelt på køn, så vi går glip af vigtig viden om, hvem der får mest gavn, og hvordan vi tilpasser behandlingen bedst. En ny gennemgang viser, at psykedelika-forskningen må tage spørgsmålet alvorligt. Når psykedelika nærmer sig at blive godkendt som medicin, handler det ikke bare om akademisk nysgerrighed—det handler om at forstå, hvad der virker for dig personligt."
+      },
+      "added_at": "2026-12-08T19:22:08.502247+00:00"
+    },
     {
       "title": "DMT Delivers: Lilly’s VLS-01 Prints Positive Readout in Phase 2 TRD Trial, Heads to Phase 3 in MDD",
       "url": "https://psychedelicalpha.com/news/dmt-delivers-lillys-vls-01-prints-positive-readout-in-phase-2-trd-trial-heads-to-phase-3-in-mdd/",
@@ -741,45 +780,6 @@
         "da": "Kvinder oplever depression, angst og misbrug oftere end mænd, men de er næsten usynlige i psykedelika-forskningen. En ny analyse afslører problemet: de fleste studier rapporterer ikke engang, om behandlinger virker forskelligt for kvinder, selvom biologiske forskelle klart kan påvirke sikkerhed og effektivitet. Det er ikke bare et forskningsproblem—det er presserende nu, hvor psykedelika bevæger sig mod legal tilgang i USA. Forskerne brugte folkesundhedsmodeller til at kortlægge, hvor systemet bryder sammen, og fandt at løsningen er inden rækkevidde. Ved at vedtage ensartede rapporteringsstandarder og registrere vigtige sundhedsvariabler kan området endelig opbygge det bevis, kvinder fortjener. Næste fase af psykedelika-videnskaben skal inkludere de mennesker, der kunne få mest gavn."
       },
       "added_at": "2026-11-24T18:41:49.506631+00:00"
-    },
-    {
-      "title": "Intravenous ketamine for major depressive episodes in routine practice: a review of non-randomized evidence on effectiveness and safety.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43071461/",
-      "source": "PubMed",
-      "date": "2026-Nov",
-      "drug": "ketamine",
-      "context": "clinical-research",
-      "summaries": {
-        "en": "Ketamine shows real promise for severe depression—studies show up to 71% of patients respond and over half enter remission. But here's the catch: for many, the benefits fade within weeks, and we're still in the dark about what happens with repeated doses over time. Researchers reviewed 56 real-world studies of intravenous ketamine and found something troubling: safety data is scattered and incomplete, with some clinics not reporting serious side effects at all. This matters because as ketamine becomes mainstream treatment, we need to know the full picture—not just whether it works acutely, but whether it's truly safe and effective as ongoing therapy. The field is moving fast, and head-to-head comparisons with esketamine, psychedelics, and other emerging treatments could reshape how we think about treating depression.",
-        "da": "Ketamin viser stort potentiale for alvorlig depression—studier viser, at op til 71% af patienterne responderer og over halvdelen opnår remission. Men der er en hage: for mange falmer fordelene inden for få uger, og vi ved stadig ikke, hvad der sker med gentagne doser over tid. Forskere analyserede 56 virkeligheds-studier af intravenøs ketamin og fandt noget bekymrende: sikkerhedsdata er spredt og ufuldstændigt, og nogle klinikker rapporterer overhovedet ikke alvorlige bivirkninger. Det betyder noget, fordi når ketamin bliver standardbehandling for depression, skal vi kende hele billedet—ikke bare om det virker akut, men om det er virkelig sikkert og effektivt som vedvarende terapi. Området udvikler sig hurtigt, og direkte sammenligninger med esketamin, psykedelika og andre nye behandlinger kunne omforme, hvordan vi behandler depression."
-      },
-      "added_at": "2026-11-24T18:41:49.506631+00:00"
-    },
-    {
-      "title": "DMT-induced aberrant salience and suggestibility correlate with mystical experiences and positive emotionality",
-      "url": "https://doi.org/10.1038/s41598-026-79990-1",
-      "source": "OpenAlex",
-      "date": "2026-11-23",
-      "drug": "dmt",
-      "context": "neuroscience",
-      "summaries": {
-        "en": "What if the same brain mechanism that creates psychosis could also open the door to profound healing and spiritual insight? New research on DMT suggests that how our brains assign meaning to experiences—a process that goes haywire in psychosis—might actually be key to the mystical breakthroughs people report on psychedelics. When people on DMT became more suggestible and experienced stronger feelings of meaning and connection, they also felt more joy and bliss, not less. Researchers gave 25 volunteers either DMT or placebo in a controlled study, measuring everything from hallucinations to spiritual experiences. The findings add an important piece to the puzzle: psychedelics aren't just random chaos in the brain—they're reorganising how we find meaning, and when that reorganisation includes openness and wonder, something genuinely therapeutic might happen. This reframes a decades-old debate and suggests the path forward in psychedelic medicine might hinge on understanding not just the drugs, but the mindset people bring to them.",
-        "da": "Hvad hvis den samme hjernemekanisme, der skaber psykose, også kunne åbne døren til dyb helbredelse og åndelig indsigt? Ny forskning med DMT tyder på, at den måde vores hjerner tillægger oplevelser betydning—en proces der går helt galt ved psykose—kunne faktisk være nøglen til de profunde gennembrud, folk oplever med psykedelika. Når mennesker på DMT blev mere modtagelige og oplevede stærkere følelser af mening og forbindelse, blev de også mere glædelige og salige, ikke mindre. Forskere gav 25 frivillige enten DMT eller placebo under kontrollerede forhold og målte alt fra halluccinationer til åndelige oplevelser. Fundet tilføjer en vigtig brik til puslespillet: psykedelika er ikke bare tilfældig kaos i hjernen—de omarrangerer, hvordan vi finder betydning, og når denne omarrangering inkluderer åbenhed og undren, kan noget ægte terapeutisk ske. Dette omfortolker en årtiers lang debat og tyder på, at vejen fremad inden for psykedelika-medicin kunne afhænge af at forstå ikke blot medicinerne, men det sind mennesker bringer til dem."
-      },
-      "added_at": "2026-11-23T19:01:31.358267+00:00"
-    },
-    {
-      "title": "Beyond the Topline: Helus’ CMO on SAEs, Placebo Response and Support in First Phase 3",
-      "url": "https://psychedelicalpha.com/news/beyond-the-topline-helus-cmo-on-saes-placebo-response-and-support-in-first-phase-3/",
-      "source": "Psychedelic Alpha",
-      "date": "Mon, 23 No",
-      "drug": "psilocybin",
-      "context": "clinical-research",
-      "summaries": {
-        "en": "A major clinical trial just showed that a modified form of psilocin can significantly help people with treatment-resistant depression—and the results held up even when accounting for placebo effects, which are notoriously powerful in mental health studies. Helus Pharma's Phase 3 trial gave patients two doses of their experimental drug alongside therapy, and it worked better than the control group. The company used a clever chemical tweak to make the molecule last longer in the body, potentially improving how it works. This is a big moment for psychedelic medicine: we're moving past just proving these substances have potential and into the nitty-gritty of how to make them safer, more reliable treatments that doctors can actually prescribe. It's the kind of rigorous, boring-but-crucial science that turns promising discoveries into real medicine.",
-        "da": "Et større klinisk forsøg viser netop, at en modificeret form for psilocin kan hjælpe mennesker med behandlingsresistent depression betydeligt—og resultaterne holdt stand selv når man tog højde for placeboeffekter, som notorisk er kraftige inden for psykisk sundhed. Helus Pharmas fase 3-forsøg gav patienter to doser af deres eksperimentelle medicin sammen med terapi, og det virkede bedre end kontrolgruppen. Virksomheden brugte et smart kemisk trick til at gøre molekylet mere længerevarende i kroppen, hvilket potentielt forbedrer, hvordan det virker. Dette er et stort øjeblik for psykedelisk medicin: vi flytter os væk fra bare at bevise, at disse stoffer har potentiale, og ind i det praktiske arbejde med at gøre dem til sikrere, mere pålidelige behandlinger, som læger faktisk kan ordinere. Det er den slags stringent, lidt kedelig men afgørende forskning, der omdanner lovende opdagelser til rigtig medicin."
-      },
-      "added_at": "2026-11-23T19:01:31.358267+00:00"
     }
   ]
 }
