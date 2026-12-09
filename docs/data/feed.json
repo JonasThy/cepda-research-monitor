@@ -1,6 +1,71 @@
 {
-  "generated_at": "2026-12-08T19:22:25.877531+00:00",
+  "generated_at": "2026-12-09T22:09:53.674861+00:00",
   "items": [
+    {
+      "title": "Overview on Psychedelics: Efficacy and Underlying Mechanisms.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155467/",
+      "source": "PubMed",
+      "date": "2026-Dec",
+      "drug": "other",
+      "context": "clinical-research",
+      "summaries": {
+        "en": "After decades of silence, psychedelics like psilocybin and LSD are making a serious comeback in psychiatry—and the evidence is turning heads. Researchers are seeing real promise for treating depression, anxiety, and other mental health conditions that have resisted traditional treatments. What's remarkable is how fast things are moving: major clinical trials keep hitting milestones, government funding is flowing in, and regulators are actually taking this seriously. So what changed? Scientists are finally understanding *how* these substances work in the brain—it's not magic, it's neuroscience—and that's opening doors that stayed locked for 50 years.",
+        "da": "Efter årtier af stilstand er psykedelika som psilocybin og LSD tilbage i psykiatrien—og resultaterne vækker stor opmærksomhed. Forskere finder lovende effekter mod depression, angst og andre psykiske tilstande, som traditionelle behandlinger ikke har kunnet hjælpe. Det virkelig bemærkelsesværdige er hvor hurtigt det går: vigtige kliniske forsøg rapporterer resultater løbende, regeringsfinansiering strømmer ind, og myndighederne tager det seriøst. Hvad skete der? Forskerne forstår endelig *hvordan* disse stoffer virker i hjernen—det er ikke magi, det er neurovidenskab—og det åbner døre som har været låst i 50 år."
+      },
+      "added_at": "2026-12-09T22:09:23.436762+00:00"
+    },
+    {
+      "title": "Simulated 5-HT2A receptor activation accounts for the high complexity of brain activity during psychedelic states",
+      "url": "https://doi.org/10.1038/s41598-026-67805-2",
+      "source": "OpenAlex",
+      "date": "2026-12-08",
+      "drug": "other",
+      "context": "neuroscience",
+      "summaries": {
+        "en": "Scientists have cracked a key puzzle about how psychedelics like LSD and psilocybin scramble our brains. When these compounds activate a specific serotonin receptor (5-HT2A), they trigger a cascade of changes that makes brain activity more chaotic and complex—your neural firing rates spike, certain brain rhythms fade, and overall the system becomes less coordinated. The researchers built a detailed computer model that simulates these effects across multiple scales, from individual neurons to whole-brain networks, and it accurately predicted what actually happens in people's brains during psychedelic trips. What's really interesting is that while spontaneous brain activity becomes more complex, another measure called perturbational complexity stays remarkably stable—suggesting psychedelics create a very specific kind of altered state rather than just breaking the brain's normal organisation. This work fills in crucial mechanical details about how psychedelics work at the molecular level, bringing us closer to understanding both the subjective effects people experience and their potential therapeutic promise.",
+        "da": "Forskere har løst et afgørende mysterium om, hvordan psykedelika som LSD og psilocybin ændrer vores hjerner. Når disse stoffer aktiverer en bestemt serotoninreceptor (5-HT2A), udløser de en kaskade af ændringer, der gør hjerneaktiviteten mere kaotisk og kompleks—dine neuroners fyringsfrekvens stiger, visse hjernebølger forsvinder, og systemet bliver mindre koordineret. Forskerne byggede en detaljeret computermodel, der simulerer disse effekter på flere niveauer, fra enkelte neuroner til hele hjernen, og den forudsagde præcist, hvad der sker i menneskers hjerner under psykedeliske oplevelser. Det virkelig interessante er, at mens spontan hjerneaktivitet bliver mere kompleks, forbliver en anden måling kaldet perturbational complexity bemærkelsesværdig stabil—hvilket tyder på, at psykedelika skaber en særlig type forandret tilstand i stedet for blot at ødelægge hjernens normale organisation. Dette arbejde udfylder vigtige mekaniske detaljer om, hvordan psykedelika virker på molekylært niveau, og bringer os tættere på at forstå både de subjektive effekter, som mennesker oplever, og deres potentielle terapeutiske løfte."
+      },
+      "added_at": "2026-12-09T22:09:23.436762+00:00"
+    },
+    {
+      "title": "Should psychedelic clinical trials seek to minimise expectancy effects?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43157940/",
+      "source": "PubMed",
+      "date": "2026-Dec",
+      "drug": "other",
+      "context": "clinical-research",
+      "summaries": {
+        "en": "What if the placebo effect isn't a bug in psychedelic research—it's a feature? New thinking suggests that what patients expect before taking psychedelics might actually be part of how the medicine works, not a confounding factor to eliminate. This challenges the standard scientific playbook and forces us to rethink how we design trials. Researchers examined how expectancy and context shape psychedelic experiences at a neurological level, arguing that minimising these factors might actually weaken the very therapeutic power we're trying to measure. It's a mind-bending shift: maybe the mindset someone brings into a psychedelic session isn't noise in the data—it's signal.",
+        "da": "Hvad hvis placebo-effekten ikke er en fejl i psykedelika-forskningen—men måske en feature? Ny tænkning tyder på, at det patienter forventer før de tager psykedelika, kunne være en del af hvordan medicinen virker, snarere end en forstyrrende faktor vi skal fjerne. Det udfordrer den klassiske videnskabelige tilgang og tvinger os til at gentænke, hvordan vi designer studier. Forskere har undersøgt hvordan forventninger og kontekst former psykedelika-oplevelser på neurologisk niveau og argumenterer for, at det at minimere disse faktorer faktisk kunne svække den terapeutiske kraft vi forsøger at måle. Det er en tankevækkende vending: måske er det mindset en person bringer med ind i en psykedelika-session ikke støj i data—det er signalet."
+      },
+      "added_at": "2026-12-09T22:09:23.436762+00:00"
+    },
+    {
+      "title": "Navigating the Complexities of Treatment-Resistant Depression in Late Life.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43156396/",
+      "source": "PubMed",
+      "date": "2026-Oct",
+      "drug": "ketamine",
+      "context": "clinical-research",
+      "summaries": {
+        "en": "Depression in older adults is tough to treat: when standard antidepressants fail—and they do for many—people face years of suffering with no clear path forward. A new review shows that treatment-resistant late-life depression affects a significant number of seniors, often alongside other health conditions that make treatment even trickier. But here's the encouraging part: researchers have identified several promising approaches beyond traditional pills, including ketamine-based therapies, brain stimulation techniques, and personalized treatment strategies that could finally offer relief where nothing else has worked.\n\nThe study synthesizes current evidence on what works for older adults stuck in this difficult situation, examining everything from medication combinations to psychological support and collaborative care models. As psychedelic science advances rapidly, ketamine-based therapies are gaining serious attention in this landscape—offering genuine hope for people who've exhausted conventional options. This research fits into a broader shift toward understanding why depression affects different people differently, and using that knowledge to match patients with treatments actually tailored to their biology rather than guessing with one-size-fits-all approaches.",
+        "da": "Depression hos ældre mennesker er svær at behandle: når almindelige antidepressiva ikke virker—og det gør de ikke for mange—sidder folk tilbage med år af lidelse uden en klar udvej. En ny oversigt viser, at behandlingsresistent depression hos ældre rammer betydeligt mange seniorer, ofte kombineret med andre helbredstilstande, der gør behandlingen endnu mere kompleks. Men her kommer den gode nyhed: forskere har identificeret flere lovende tilgange ud over traditionelle piller, herunder ketamin-baserede terapier, hjernestimulationsteknikker og personlige behandlingsstrategier, der kunne endelig give lindring hvor intet andet har virket.\n\nStudiet sammenfatter nuværende evidens for, hvad der virker for ældre mennesker i denne vanskelige situation, og undersøger alt fra medicinkombinationer til psykologisk støtte og samarbejdsbaserede plejemodeller. I takt med at psykedelika-forskningen udvikler sig hurtigt, får ketamin-baserede terapier seriøs opmærksomhed—og tilbyder ægte håb for mennesker, der har udtømt konventionelle muligheder. Denne forskning passer ind i en større bevægelse mod at forstå, hvorfor depression påvirker forskellige mennesker på forskellige måder, og bruge den viden til at matche patienter med behandlinger, der faktisk er skræddersyet til deres biologi."
+      },
+      "added_at": "2026-12-09T22:09:23.436762+00:00"
+    },
+    {
+      "title": "Concerns Over Psychedelic Trials: Suppressed Placebo Response and Lack of Patient Improvement.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155468/",
+      "source": "PubMed",
+      "date": "2026-Dec",
+      "drug": "other",
+      "context": "clinical-research",
+      "summaries": {
+        "en": "Here's something researchers are quietly worried about: in some psychedelic trials, the placebo effect actually seems to disappear. That's strange—and potentially important. When people know they might be getting a powerful substance, their expectations usually shape their experience. But new concerns suggest that effect might be getting suppressed in clinical settings, and some patients aren't improving as much as hoped. Scientists reviewed existing trial data to investigate this puzzle, and what they're finding is raising real questions about how we're currently testing these medicines. As psychedelic research moves from underground labs into mainstream clinical trials, getting the methodology right matters enormously—because if we don't understand what's actually working, we can't help people effectively or build a solid foundation for the therapies we're developing.",
+        "da": "Her er noget forskerne stille og roligt bekymrer sig over: i nogle psykedelika-forsøg ser placebofaktoren ud til at forsvinde helt. Det er mærkeligt—og potentielt vigtig viden. Når mennesker ved, at de måske får et kraftigt stof, former deres forventninger normalt deres oplevelse. Men nye bekymringer tyder på, at denne effekt kan blive undertrykt i kliniske forsøg, og nogle patienter forbedrer sig ikke så meget som håbet. Forskere gennemgik eksisterende forsøgsdata for at undersøge dette puslespil, og det de finder, stiller rigtige spørgsmål ved, hvordan vi i øjeblikket tester disse lægemidler. Når psykedelika-forskningen bevæger sig fra underjordiske laboratorier ind i almindelige kliniske forsøg, betyder det enormt meget at få metodologien rigtig—for hvis vi ikke forstår, hvad der faktisk virker, kan vi ikke hjælpe mennesker effektivt eller bygge et solidt grundlag for de terapier, vi udvikler."
+      },
+      "added_at": "2026-12-09T22:09:23.436762+00:00"
+    },
     {
       "title": "Safety of Low-Dose Intravenous Ketamine Infusion for Pain During the First 24 Hours: A Retrospective Cohort Study.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43152181/",
@@ -715,71 +780,6 @@
         "da": "Hvad hvis en af psykedelikas største løfter—at de kunne hjælpe med at omforme hvordan vores hjerner fungerer—faktisk holder stik når det testes grundigt? Nye forskning tester psilocybin gennem streng reproducebarhedstesting, og de første tegn er lovende. Forskere bevæger sig ud over engangs-studier til at stille det vigtigere spørgsmål: kan vi pålidelig gentage disse resultater? Det betyder noget, fordi for at psykedelika bliver rigtig medicin, har vi brug for solid, reproducerbar evidens—ikke bare spændende engangsopdag.\n\nStudiet undersøger om psilocybins effekter holder sig konstante på tværs af forskellige laboratorier og betingelser—det kedelige men afgørende arbejde som adskiller hypen fra ægte gennembrud. Når psykedelika-forskning eksploderer fra periferi til mainstream, repræsenterer dette skub mod reproducebarhed præcis hvor området skal hen: bevise at disse stoffers potentiale ikke er et tilfælde, men noget vi faktisk kan bygge en medicinsk fremtid på."
       },
       "added_at": "2026-11-25T17:50:40.903563+00:00"
-    },
-    {
-      "title": "Desynchronization of default mode: Ego dissolution and therapeutic alliance in Psychedelic-assisted therapy",
-      "url": "https://doi.org/10.13140/rg.2.2.28114.11206",
-      "source": "OpenAlex",
-      "date": "2026-11-24",
-      "drug": "other",
-      "context": "clinical-research",
-      "summaries": {
-        "en": "What if the key to healing is literally letting go of your sense of self? New research suggests that when psychedelics help people dissolve their ego—that constant inner narrator telling you who you are—something profound happens in the brain that makes therapy work better. Scientists found that this ego dissolution experience, combined with a strong therapeutic relationship, creates the conditions for real change. The study examined how the brain's default mode network (the system that keeps your sense of self running) goes quiet during psychedelic-assisted therapy. As psychedelic research moves beyond just asking \"does this work?\" to understanding exactly *why* it works, findings like these are crucial—they're showing us that the magic isn't in the molecule alone, but in how it reshapes both brain and therapy room in concert.",
-        "da": "Hvad hvis nøglen til healing ligger i at give slip på din følelse af selv? Ny forskning tyder på, at når psykedelika hjælper mennesker med at opløse deres ego—det der indre stemmebånd der hele tiden fortæller dig hvem du er—sker der noget dybtgående i hjernen, som får terapi til at virke bedre. Forskerne fandt ud af, at denne ego-opløsningsoplevelse, kombineret med et stærkt terapeutisk forhold, skaber betingelserne for reel forandring. Studiet undersøgte hvordan hjernens default mode-netværk—det system som holder din selvfølelse kørende—bliver stille under psykedelika-assisteret terapi. Når psykedelika-forskningen bevæger sig ud over bare at spørge \"virker det?\" til at forstå præcis *hvorfor* det virker, er resultater som disse afgørende—de viser os, at magien ikke ligger i molekylet alene, men i hvordan det omformer både hjerne og terapirum i samspil."
-      },
-      "added_at": "2026-11-25T17:50:40.903563+00:00"
-    },
-    {
-      "title": "Pharmacological Inhibition of MAPK Signaling Attenuates LSD-Induced Hallucinogenic-like Effects and Differentially Modulates Persistent Behavioral and Structural Plasticity in Mice",
-      "url": "https://doi.org/10.1021/acschemneuro.6c00716",
-      "source": "OpenAlex",
-      "date": "2026-11-23",
-      "drug": "lsd",
-      "context": "neuroscience",
-      "summaries": {
-        "en": "New research reveals that LSD's hallucinogenic kick and its longer-lasting effects on mood and brain structure might work through different mechanisms. Scientists blocked a specific brain pathway in mice and found it wiped out the acute trip-like effects—but here's the intriguing part: it didn't stop the persistent changes in mood and brain cell connections that showed up a week later. This suggests psychedelics might be doing something genuinely transformative at a deeper level than just the immediate experience.\n\nThe study used a targeted molecular approach to untangle how LSD works in the brain, isolating the role of a signaling pathway called MAPK/ERK. It's the kind of mechanistic legwork that matters as psychedelic science matures beyond asking whether these substances help, toward understanding exactly how they help. As clinical trials expand globally, knowing that the therapeutic effects operate independently from the hallucinations opens fascinating possibilities for how we might eventually use these tools in medicine.",
-        "da": "Ny forskning viser at LSD's hallucinogene effekt og de længerevarende ændringer i humør og hjernens opbygning sandsynligvis virker gennem forskellige mekanismer. Forskere blokerede en specifik hjernebane hos mus og fandt at den fjernede de akutte tripagtige effekter—men her bliver det interessant: det stoppede ikke de vedvarende ændringer i humør og hjernecellers forbindelser som dukkede op en uge senere. Det tyder på at psykedelika måske udfører noget ægte transformativt på et dybere niveau end blot den øjeblikkelige oplevelse.\n\nStudiet brugte en målrettet molekylær tilgang til at udrede hvordan LSD virker i hjernen og isolerede rollen af en signalvej kaldet MAPK/ERK. Det er præcis det slags mekanistisk grundarbejde der betyder noget når psykedelikaforskningen udvikler sig fra at spørge om disse stoffer hjælper til at forstå præcis hvordan de hjælper. Efterhånden som kliniske forsøg ekspanderer globalt åbner erkendelsen af at de terapeutiske effekter fungerer uafhængigt af hallucinationerne fascinerende muligheder for hvordan vi eventuelt kan bruge disse værktøjer i medicin."
-      },
-      "added_at": "2026-11-24T18:41:49.506631+00:00"
-    },
-    {
-      "title": "Intravenous ketamine for major depressive episodes in routine practice: a review of non-randomized evidence on effectiveness and safety",
-      "url": "https://doi.org/10.6084/m9.figshare.35094181",
-      "source": "OpenAlex",
-      "date": "2026-11-23",
-      "drug": "ketamine",
-      "context": "clinical-research",
-      "summaries": {
-        "en": "Ketamine works fast for severe depression—but here's the catch. A major review of real-world data shows it can lift depression symptoms in about half of patients, yet benefits often fade within weeks and many people relapse. The good news? These results match what we see in controlled trials. The concerning part? Most clinics aren't systematically tracking long-term safety, side effects pile up with repeated doses, and we barely know how it compares head-to-head with other emerging treatments like esketamine or psychedelics. As ketamine clinics expand globally, we need rigorous monitoring systems and direct comparisons to understand what works best and for whom.",
-        "da": "Ketamin virker hurtigt mod svær depression—men der er en hage. En stor gennemgang af data fra klinisk praksis viser, at det kan lindre depressionssymptomer hos omkring halvdelen af patienterne, men fordelene forsvinder ofte inden for få uger, og mange får tilbagefald. Det gode nyt? Resultaterne matcher det, vi ser i kontrollerede forsøg. Det bekymrende? De fleste klinikker sporer ikke systematisk langtidssikkerhed, bivirkninger hober sig op ved gentagne doser, og vi ved næsten ikke, hvordan det sammenlignes direkte med andre nye behandlinger som esketamin eller psykedelika. Efterhånden som ketaminklinikker spreder sig globalt, har vi brug for stramme overvågningssystemer og direkte sammenligninger for at forstå, hvad der virker bedst og for hvem."
-      },
-      "added_at": "2026-11-24T18:41:49.506631+00:00"
-    },
-    {
-      "title": "Integrating implementation science in psychedelic-assisted therapy research: translational research methods and design considerations",
-      "url": "https://doi.org/10.1007/s00213-026-07217-2",
-      "source": "OpenAlex",
-      "date": "2026-11-23",
-      "drug": "other",
-      "context": "clinical-research",
-      "summaries": {
-        "en": "Psychedelics are showing real promise for depression and trauma—but there's a problem. We know they work in controlled research settings, but we don't actually know how to roll them out into regular hospitals and clinics without losing that magic. This new research proposes a clever solution: design clinical trials that do double duty, testing whether the treatments work *and* collecting data on how to actually implement them in the real world. By combining clinical and implementation research from day one, researchers can gather the practical insights needed to turn these breakthroughs into accessible treatments. It's a small shift in how we approach trials, but it could be the difference between psychedelics remaining a promising experiment and becoming standard care.",
-        "da": "Psykedelika viser rigtig potentiale for depression og traumer—men der er et problem. Vi ved, de virker i kontrollerede forsøg, men vi ved ikke, hvordan vi får dem ind i almindelige hospitaler og klinikker uden at miste deres kraft. Denne nye forskning foreslår en smart løsning: designet kliniske trials, der udfører dobbelt arbejde, tester om behandlingerne virker *og* indsamler data om, hvordan de faktisk implementeres i den virkelige verden. Ved at kombinere klinisk og implementeringsforskning fra starten kan forskere samle praktisk indsigt, der skal til for at gøre disse gennembrud til tilgængelige behandlinger. Det er et lille skift i, hvordan vi nærmer os trials, men det kunne være forskellen på, om psykedelika forbliver et lovende eksperiment, eller bliver standard behandling."
-      },
-      "added_at": "2026-11-24T18:41:49.506631+00:00"
-    },
-    {
-      "title": "Advancing women-centered psychedelic research in the United States: a translational public health agenda",
-      "url": "https://doi.org/10.3389/fpubh.2026.1955149",
-      "source": "OpenAlex",
-      "date": "2026-11-23",
-      "drug": "other",
-      "context": "clinical-research",
-      "summaries": {
-        "en": "Women experience depression, anxiety, and addiction at higher rates than men, yet they're almost invisible in psychedelic research. A new analysis reveals the gap: most trials don't even report whether treatments work differently for women, despite clear biological differences that could affect safety and effectiveness. This isn't just a research problem—it's urgent now that psychedelics are moving toward legal access in the US. Researchers used public health frameworks to map where the pipeline breaks down and found that the fix is within reach. By adopting consistent reporting standards and tracking key health variables, the field can finally build the evidence women deserve. The next phase of psychedelic science needs to include the people who could benefit most.",
-        "da": "Kvinder oplever depression, angst og misbrug oftere end mænd, men de er næsten usynlige i psykedelika-forskningen. En ny analyse afslører problemet: de fleste studier rapporterer ikke engang, om behandlinger virker forskelligt for kvinder, selvom biologiske forskelle klart kan påvirke sikkerhed og effektivitet. Det er ikke bare et forskningsproblem—det er presserende nu, hvor psykedelika bevæger sig mod legal tilgang i USA. Forskerne brugte folkesundhedsmodeller til at kortlægge, hvor systemet bryder sammen, og fandt at løsningen er inden rækkevidde. Ved at vedtage ensartede rapporteringsstandarder og registrere vigtige sundhedsvariabler kan området endelig opbygge det bevis, kvinder fortjener. Næste fase af psykedelika-videnskaben skal inkludere de mennesker, der kunne få mest gavn."
-      },
-      "added_at": "2026-11-24T18:41:49.506631+00:00"
     }
   ]
 }
