@@ -1,6 +1,71 @@
 {
-  "generated_at": "2026-12-12T22:57:36.123633+00:00",
+  "generated_at": "2026-12-13T22:40:37.505154+00:00",
   "items": [
+    {
+      "title": "Psilocybin for obsessive–compulsive disorder: a systematic review and exploratory meta-analysis",
+      "url": "https://doi.org/10.1016/j.euroneuro.2026.113929",
+      "source": "CrossRef / European Neuropsychopharmacology",
+      "date": "2027-3",
+      "drug": "psilocybin",
+      "context": "clinical-research",
+      "summaries": {
+        "en": "What if a single dose of psilocybin could break the grip of obsessive-compulsive disorder? A new systematic review is turning heads by suggesting that psychedelics might help people stuck in exhausting thought loops and compulsive behaviors—conditions that often resist traditional treatment. The findings point to something remarkable: psilocybin appears to rewire the rigid patterns in OCD brains, offering real hope for those who've tried everything else.\n\nResearchers analyzed existing studies to map out what we know so far, and the picture is compelling enough to fuel the next wave of rigorous clinical trials. This fits into a bigger shift happening right now: psychedelics are moving from counterculture to serious psychiatric medicine, tackling conditions like OCD that affect millions but remain stubbornly difficult to treat. We're at an exciting moment where ancient compounds and modern neuroscience are finally having a real conversation.",
+        "da": "Hvad hvis en enkelt dosis psilocybin kunne bryde grebet fra tvangsforstyrrelse? En ny systematisk gennemgang får nu opmærksomhed ved at foreslå, at psykedelika måske kan hjælpe mennesker, der er fanget i udtømmende tankeloops og tvangsmæssig adfærd—tilstande som ofte modstår traditionel behandling. Fundet peger på noget bemærkelsesværdigt: psilocybin ser ud til at omkode de stive mønstre i OCD-hjerner og giver ægte håb for dem, der har prøvet alt muligt andet.\n\nForskerne analyserede eksisterende studier for at kortlægge, hvad vi ved hidtil, og billedet er overbevisende nok til at udløse næste bølge af grundig klinisk testing. Det passer ind i et større skift, der sker lige nu: psykedelika bevæger sig fra modkultur til seriøs psykiatrisk medicin og tackler tilstande som tvangsforstyrrelse, som rammer millioner men forbliver notorisk svære at behandle. Vi er på et spændende tidspunkt, hvor gamle stoffer og moderne neurovidenskab endelig har en rigtig samtale."
+      },
+      "added_at": "2026-12-13T22:40:03.559522+00:00"
+    },
+    {
+      "title": "Uncovering the Spatiotemporal Structure of Neural Avalanches Through Optimal Transport and Dynamic Time Warping",
+      "url": "https://doi.org/10.1007/s10548-026-01286-4",
+      "source": "OpenAlex",
+      "date": "2026-12-12",
+      "drug": "psilocybin",
+      "context": "neuroscience",
+      "summaries": {
+        "en": "Brain activity isn't just random noise—it follows repeating patterns that scientists are finally learning to spot. Researchers analyzing EEG data from people on psilocybin discovered 12 distinct \"signatures\" of coordinated neural activity that pop up again and again. Some patterns oscillate like waves moving across the brain, while others stay put in one place. The team used a clever computational approach to track these patterns despite their natural variation, then traced them through actual brain recordings. This matters because understanding how the brain organizes itself—especially under psychedelics—could reveal fundamental principles of consciousness and neural communication. As psychedelic research scales up, these kinds of detailed brain pattern maps are becoming essential tools for understanding exactly what these substances do to our minds.",
+        "da": "Hjernens aktivitet er ikke bare tilfældig støj—den følger gentagne mønstre, som forskere endelig lærer at genkende. Når forskere analyserede EEG-data fra mennesker på psilocybin, opdagede de 12 helt særlige \"signaturer\" på koordineret neural aktivitet, der dukker op igen og igen. Nogle mønstre svinger som bølger på tværs af hjernen, mens andre bliver på samme sted. Holdet brugte en smart computermetode til at spore disse mønstre trods deres naturlige variation, og genfindt dem i rigtige hjerneoptagelser. Det betyder noget, fordi at forstå, hvordan hjernen organiserer sig selv—især under psykedelika—kunne afsløre dybere principper om bevidsthed og neural kommunikation. I takt med at psykedelikaforskningen vokser, bliver disse detaljerede hjernekort mere vigtige værktøjer til at forstå præcis, hvad disse stoffer gør ved vores sind."
+      },
+      "added_at": "2026-12-13T22:40:03.559522+00:00"
+    },
+    {
+      "title": "JNJ-46356479 treatment in adolescence increased Bcl-2 levels in adulthood in a postnatal ketamine-induced mouse model of schizophrenia.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178392/",
+      "source": "PubMed",
+      "date": "2026",
+      "drug": "ketamine",
+      "context": "neuroscience",
+      "summaries": {
+        "en": "What if treating adolescents with a psychedelic-inspired compound could protect their brains from schizophrenia-like damage? New research suggests JNJ-46356479, a drug that works through similar brain pathways to psychedelics, reverses harmful changes caused by early brain injury in mice. When young mice were exposed to ketamine early in life, their brain cells showed signs of damage—but adolescent treatment with JNJ restored protective proteins and improved brain health into adulthood, something standard antipsychotics couldn't do.\n\nScientists gave mice the compound during their teenage years and measured changes in key brain regions months later using genetic and cellular analysis. This fits into an exciting shift in psychiatry: moving beyond just blocking dopamine to actually healing the underlying brain circuits that go wrong in schizophrenia. It's early-stage work in mice, but it hints at something bigger—that targeting glutamate pathways, like psychedelics do, might help us intervene earlier and more effectively in serious mental illness.",
+        "da": "Hvad hvis man kunne behandle unge mennesker med et psykedelika-inspireret stof og beskytte deres hjerner mod skizofreni-lignende skader? Ny forskning tyder på, at JNJ-46356479, et lægemiddel der virker gennem lignende hjernebaner som psykedelika, kan vende skadelige forandringer forårsaget af tidlig hjerneskade hos mus. Da unge mus blev eksponeret for ketamin tidligt i livet, viste deres hjerneceller tegn på skade—men behandling med JNJ i teenageårene gjorde den beskyttende protein stærkere og forbedrede hjernens sundhed ind i voksenlivet, noget som almindelige antipsykotika ikke kunne gøre.\n\nForskerne gav musene stoffet i deres teenageår og målte ændringer i vigtige hjernedele måneder senere ved hjælp af genetisk og cellulær analyse. Dette passer ind i en spændende udvikling inden for psykiatri: at gå videre fra blot at blokere dopamin til faktisk at hele de underliggende hjernebaner der bliver skæve ved skizofreni. Det er tidligt arbejde hos mus, men det tyder på noget større—at målrette glutamat-veje, som psykedelika gør, måske hjælper os til at intervenere tidligere og mere effektivt ved alvorlig psykisk sygdom."
+      },
+      "added_at": "2026-12-13T22:40:03.559522+00:00"
+    },
+    {
+      "title": "MICRODOSING IN AYURVEDA: A CONCEPTUAL REVIEW",
+      "url": "https://doi.org/10.25258/ijddt.16.78s.196",
+      "source": "OpenAlex",
+      "date": "2026-12-12",
+      "drug": "lsd",
+      "context": "anthropology",
+      "summaries": {
+        "en": "What if the microdosing trend isn't entirely new? Researchers have discovered that classical Ayurvedic medicine describes principles strikingly similar to modern low-dose psychedelic practices — individualized tiny doses, strategic timing, and specific administration routes designed to produce subtle therapeutic effects. This isn't about claiming ancient wisdom knew about LSD, but rather recognizing that the concept of \"less is more\" in medicine has deep roots in traditions that have refined dose optimization for thousands of years.\n\nA new conceptual review examined Ayurvedic texts alongside contemporary psychedelic science to map these parallels, exploring how traditional dose-selection methods based on individual constitution, digestive capacity, and health status mirror what modern researchers are now exploring with microdosing protocols. As psychedelic science races forward with clinical trials and new therapeutic applications, this cross-cultural perspective reminds us that sometimes the future of medicine involves learning from the past — and that rigorous dose personalization, whether ancient or modern, might be key to unlocking real benefits.",
+        "da": "Hvad hvis microdosing-trenden slet ikke er helt ny? Forskere har opdaget, at klassisk ayurvedisk medicin beskriver principper, der slående ligner moderne praksis med lave doser psykedelika — individualiserede små doser, strategisk timing og specifikke administrationsveje designet til at producere subtile terapeutiske effekter. Det handler ikke om at påstå, at oldtiden kendte til LSD, men snarere om at genkende, at konceptet \"mindre er mere\" i medicin har dybe rødder i traditioner, der har forfinet dosisoptimering i tusinder af år.\n\nEt nyt konceptuelt review undersøgte ayurvediske tekster sammen med moderne psykedelika-forskning for at kortlægge disse paralleller, udforsker hvordan traditionelle dosis-valgsmetoder baseret på individuel konstitution, fordøjelseskapacitet og sundhedsstatus afspejler det, som moderne forskere nu udforsker med microdosing-protokoller. Når psykedelika-forskningen skynder sig fremad med kliniske forsøg og nye terapeutiske anvendelser, minder dette tværkulturelle perspektiv os om, at medicinens fremtid nogle gange indebærer at lære af fortiden — og at stringent dosispersonalisering, hvad enten gammel eller moderne, kan være nøglen til at låse op for rigtige fordele."
+      },
+      "added_at": "2026-12-13T22:40:03.559522+00:00"
+    },
+    {
+      "title": "Psychedelics in everyday psychotherapy in Poland: Therapists’ perspectives",
+      "url": "https://doi.org/10.1080/10503307.2026.2775000",
+      "source": "OpenAlex",
+      "date": "2026-12-12",
+      "drug": "other",
+      "context": "mental-health",
+      "summaries": {
+        "en": "What happens when therapists actually start using psychedelics in their everyday practice? A new study from Poland asked therapists on the frontlines exactly that question—and their answers are reshaping how we think about mental health treatment. These aren't fringe experiments anymore; they're real clinicians working with real patients, discovering how psychedelics can open doors that traditional talk therapy alone sometimes can't. The research gathered insights directly from practicing therapists to understand what's working, what's challenging, and what they're learning. This matters because we're at a pivotal moment: as psychedelic science moves from the lab into actual clinical settings, we need to hear from the people doing the work. These therapist perspectives are crucial guides for how psychedelics might become part of mainstream mental healthcare—not as a replacement, but as a powerful tool in a therapist's toolkit.",
+        "da": "Hvad sker der, når terapeuter faktisk begynder at bruge psykedelika i deres daglige praksis? Et nyt studie fra Polen spurgte terapeuter på frontlinjen præcis det spørgsmål—og deres svar tegner helt nye kort over, hvordan vi behandler mental sundhed. Dette er ikke længere randeksperimenter; det handler om rigtige klinikere, der arbejder med rigtige patienter og opdager, hvordan psykedelika kan åbne døre, som samtale alene nogle gange ikke kan. Forskningen samler indsigt direkte fra praktiserende terapeuter for at forstå, hvad der virker, hvilke udfordringer de møder, og hvad de lærer. Det betyder noget, fordi vi er ved et kritisk tidspunkt: når psykedelika-forskningen bevæger sig fra laboratoriet ind i rigtig klinisk praksis, må vi høre fra dem, der udfører arbejdet. Disse terapeutudsyn er vigtige vejledere for, hvordan psykedelika kan blive en del af almindelig psykiatrisk behandling—ikke som erstatning, men som et kraftfuldt værktøj i terapeutens værktøjskasse."
+      },
+      "added_at": "2026-12-13T22:40:03.559522+00:00"
+    },
     {
       "title": "Therapeutic potential of psilocybin in obsessive-compulsive disorder: a systematic review of clinical evidence.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43173308/",
@@ -715,71 +780,6 @@
         "da": "Forskerne har netop løst gåden: psykedelika virker for depression, angst og trauma—men vi vidste faktisk ikke *hvorfor*. Et nyt review af 44 kliniske forsøg afslører noget overraskende: mens stoffet selv får al opmærksomheden, varierer den psykologiske støtte omkring det enormt. Nogle patienter får nul ekstra sessioner, andre får 17. Det er en kæmpe forskel, og alligevel har ingen systematisk studeret, hvad der faktisk hjælper. Videnskabsmænd analyserede, hvordan forsøg forbereder mennesker, guider dem gennem oplevelsen, og hjælper dem med at integrere det efterfølgende—og fandt ud af, at strukturen er langt mindre standardiseret end selve doseringen. Det betyder noget, fordi når psykedelika nærmer sig godkendelse, må vi vide: er magien i molekylet, sindsindstillingen eller forholdet til terapeuten? Denne forskning er det første rigtige kort over, hvad der sker i rummet, og det ændrer allerede, hvordan fremtidige forsøg designes."
       },
       "added_at": "2026-11-29T16:02:10.200364+00:00"
-    },
-    {
-      "title": "Hormones, plasticity and rapid antidepressant response in women: a neuroendocrine framework for ketamine and esketamine.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43103547/",
-      "source": "PubMed",
-      "date": "2026-Nov",
-      "drug": "ketamine",
-      "context": "clinical-research",
-      "summaries": {
-        "en": "Women's bodies are constantly changing, and new research suggests these hormonal shifts might affect how ketamine and esketamine work as rapid-acting antidepressants. A team of researchers mapped out what we know so far: some animal studies hint that hormone levels could influence treatment response, but we don't yet have a clear picture of how this plays out in real patients or whether doctors should time prescriptions around menstrual cycles. This thorough review brings together evidence from lab experiments, drug studies and clinical trials to ask: what's actually happening here? The honest answer? We're still figuring it out. Rather than jumping to new prescribing rules, the researchers have laid out a detailed roadmap for future studies—separating what baseline hormones might predict from how the brain actually changes during treatment. As psychedelics like ketamine move toward mainstream medicine, understanding who responds best and why matters enormously. This work is part of that crucial detective work.",
-        "da": "Kvinders kroppe er i konstant forandring, og ny forskning tyder på, at disse hormonelle udsving måske påvirker, hvordan ketamin og esketamin virker som hurtigt virkende antidepressiva. Et forskerhold kortlagde, hvad vi ved hidtil: nogle dyreforsøg antyder, at hormonkoncentrationer kunne påvirke behandlingsrespons, men vi har endnu ikke et klart billede af, hvordan det udspiller sig hos rigtige patienter, eller om læger skal tidsfæste ordinationer efter menstruationscyklus. Dette grundige review sammenbringer beviser fra laboratorieforsøg, medicinstudier og kliniske forsøg for at spørge: hvad sker der egentlig? Det ærlige svar? Vi finder stadig ud af det. I stedet for at springe til nye ordinationsregler har forskerne udstukket et detaljeret køreplan for fremtidsstudier—og adskilt, hvad baseline-hormoner kan forudsige, fra hvordan hjernen faktisk ændrer sig under behandling. Når psykedelika som ketamin bevæger sig mod mainstream-medicin, betyder det enormt at forstå, hvem der reagerer bedst og hvorfor. Dette arbejde er del af den vigtige detektivarbejde."
-      },
-      "added_at": "2026-11-28T15:59:25.917140+00:00"
-    },
-    {
-      "title": "Esketamine for treatment-resistant depression: Comparing two maintenance schedules in an exploratory observational real-world study",
-      "url": "https://doi.org/10.1192/j.eurpsy.2026.12286",
-      "source": "OpenAlex",
-      "date": "2026-11-27",
-      "drug": "ketamine",
-      "context": "clinical-research",
-      "summaries": {
-        "en": "When standard antidepressants don't work, treatment-resistant depression can feel like a dead end. But a new real-world study shows that intranasal esketamine—a psychedelic-derived medication—significantly reduces depressive symptoms, with about one-third of patients responding well and another third reaching remission. The research tracked 65 patients over three years as they received eight initial sessions followed by maintenance treatment, finding that the drug's benefits held up regardless of how spread out the follow-up doses were. This study matters because it moves beyond controlled trials into actual clinics, confirming that esketamine works for real people facing real depression. As psychedelics transition from counterculture curiosity to legitimate medicine, findings like these chip away at the stigma and build the evidence base clinicians need to offer genuine hope to those who've exhausted other options.",
-        "da": "Når almindelige antidepressiver ikke virker, kan behandlingsresistent depression føles som en dead end. Men en ny real-world-undersøgelse viser, at intranasal esketamin—et psykedelika-afledt lægemiddel—reducerer depressive symptomer markant, hvor omkring en tredjedel af patienterne reagerer godt og endnu en tredjedel når remission. Forskningen fulgte 65 patienter over tre år, mens de fik otte indledende sessioner efterfulgt af vedligeholdelsesbehandling, og fandt at lægemidlets virkning holdt sig uanset hvor spredt opfølgningsmedicinerne blev administreret. Denne undersøgelse betyder noget, fordi den bevæger sig væk fra kontrollerede forsøg og ind i virkelighhedens klinikker, og bekræfter at esketamin virker for rigtige mennesker med rigtig depression. Når psykedelika går fra kontrakultur-kuriøsitet til legitim medicin, bidrager fund som disse til at afværge stigma og bygger det evidensgrundlag, klinikere har brug for for at tilbyde ægte håb til dem, der har udtømt andre muligheder."
-      },
-      "added_at": "2026-11-28T15:59:25.917140+00:00"
-    },
-    {
-      "title": "Enduring increases in attachment security following psychedelic retreats: prospective pre-, post-, and follow-up findings",
-      "url": "https://doi.org/10.1080/14616734.2026.2762533",
-      "source": "OpenAlex",
-      "date": "2026-11-27",
-      "drug": "psilocybin",
-      "context": "clinical-research",
-      "summaries": {
-        "en": "People who felt emotionally distant or anxious before attending psilocybin retreats showed the biggest improvements afterwards—becoming more secure and trusting in their relationships. A year-long study of 173 retreat participants found that attachment anxiety and avoidance both dropped significantly, with the most dramatic shifts happening in those who started out most insecure. The research tracked people at seven different points over twelve months, measuring their attachment patterns and the intensity of their psychedelic experiences. This fits into a growing picture: psychedelics aren't just about feeling better in the moment, they seem to rewire how we connect with others at a fundamental level. The findings suggest these retreats could be particularly valuable for people struggling with relationship patterns, especially those with deeper attachment wounds—offering real, lasting shifts in how secure and open they feel with others.",
-        "da": "Mennesker, der følte sig følelsesmæssigt isolerede eller ankstfulde før de deltog i psykedelika-retreats, viste de største forbedringer bagefter—de blev mere sikre og tillidsfulde i deres forhold. Et et-årigt studie af 173 retreat-deltagere viste, at både ankstfuldhed og undvigelsesmønstre faldt markant, med de mest dramatiske ændringer hos dem, der startede ud som mest usikre. Forskningen fulgte folk på syv forskellige tidspunkter over tolv måneder og målte deres tilknytningsmønstre og intensiteten af deres psykedelika-oplevelser. Det passer ind i et voksende billede: psykedelika handler ikke blot om at føle sig bedre i øjeblikket, de ser ud til at gennemkable hvordan vi knytter os til andre på et fundamentalt niveau. Fundene tyder på, at disse retreats kunne være særligt værdifulde for mennesker, der kæmper med relationsmønstre, især dem med dybere tilknytningstraumer—og tilbyder ægte, varige ændringer i hvordan sikre og åbne de føler sig over for andre."
-      },
-      "added_at": "2026-11-28T15:59:25.917140+00:00"
-    },
-    {
-      "title": "PSICODÉLICOS NO TRATAMENTO DO TRANSTORNO DE ESTRESSE PÓS-TRAUMÁTICO: EFICÁCIA, SEGURANÇA E LIMITAÇÕES DAS EVIDÊNCIAS",
-      "url": "https://doi.org/10.70773/revistatopicos/795665320",
-      "source": "OpenAlex",
-      "date": "2026-11-27",
-      "drug": "mdma",
-      "context": "clinical-research",
-      "summaries": {
-        "en": "PTSD is devastating—nightmares, flashbacks, constant fear—and standard treatments don't work for everyone. New research suggests psychedelics like MDMA might offer real relief when combined with therapy. A review of recent studies shows promising results, particularly with MDMA-assisted psychotherapy, though the field is still early and much more research is needed to understand exactly how and why these substances help rewire trauma in the brain. This fits into a broader shift in psychiatry: moving beyond traditional medications toward novel approaches that could transform treatment for people who've suffered severe psychological wounds.",
-        "da": "PTSD er ødelæggende—mareridt, flashbacks, konstant frygt—og almindelig behandling virker ikke for alle. Ny forskning tyder på, at psykedelika som MDMA kunne give reel lindring, når det kombineres med psykoterapi. En gennemgang af nye studier viser lovende resultater, især med MDMA-assisteret psykoterapi, selvom området stadig er ungt og meget mere forskning er nødvendig for at forstå præcis, hvordan disse stoffer hjælper med at omkode traumer i hjernen. Dette passer ind i en større skifting inden for psykiatri: at bevæge sig væk fra traditionel medicin mod nye tilgange, der kunne transformere behandlingen for mennesker, der har oplevet alvorlig psykologisk lidelse."
-      },
-      "added_at": "2026-11-28T15:59:25.917140+00:00"
-    },
-    {
-      "title": "Autistic adults’ attitudes toward ketamine, MDMA, LSD, psilocybin and antidepressants: a cross-sectional survey",
-      "url": "https://doi.org/10.1186/s12888-026-08941-x",
-      "source": "OpenAlex",
-      "date": "2026-11-27",
-      "drug": "psilocybin",
-      "context": "clinical-research",
-      "summaries": {
-        "en": "Autistic adults often struggle to find relief with standard antidepressants, yet many remain hopeful about emerging treatments. A new survey of 128 autistic people reveals something striking: psilocybin stands out as the most promising option in their eyes, with the highest ratings for safety and effectiveness compared to ketamine, MDMA, LSD, and conventional medications. Remarkably, people were 17-21% more willing to try these treatments if a doctor recommended them versus a peer—trust in medical guidance matters.\n\nResearchers gathered anonymous responses between 2021 and 2022 to understand how autistic individuals perceive psychedelics relative to standard drugs. This matters because autistic people face unique mental health challenges and high rates of treatment dissatisfaction. As psychedelics move from underground to legitimate clinical research, knowing what this community thinks—and what might help them access proper care—is crucial for designing better treatments and ensuring no one gets left behind.",
-        "da": "Autistiske voksne kæmper ofte for at finde lindring med almindelige antidepressiva, men mange er stadig optimistiske omkring nye behandlinger. En ny undersøgelse af 128 autistiske personer afsløringer noget bemærkelsesværdigt: psilocybin skiller sig ud som det mest lovende alternativ ifølge deres vurdering, med højest rating for sikkerhed og effektivitet sammenlignet med ketamin, MDMA, LSD og konventionel medicin. Påfaldende nok var mennesker 17-21% mere villige til at prøve disse behandlinger, hvis en læge anbefalede dem i stedet for en peer—tillid til medicinsk vejledning betyder noget.\n\nForskere samlede anonyme svar mellem 2021 og 2022 for at forstå, hvordan autistiske mennesker opfatter psykedelika i forhold til standardmedicin. Det betyder meget, fordi autistiske mennesker står overfor unikke udfordringer med mental sundhed og høje satser for behandlingsutilfredshed. Når psykedelika bevæger sig fra underground til legitim klinisk forskning, er det afgørende for at designe bedre behandlinger og sikre, at ingen bliver glemt, at vide, hvad denne gruppe tænker."
-      },
-      "added_at": "2026-11-28T15:59:25.917140+00:00"
     }
   ]
 }
