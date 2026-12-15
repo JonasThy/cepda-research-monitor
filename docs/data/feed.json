@@ -1,6 +1,58 @@
 {
-  "generated_at": "2026-12-13T22:40:37.505154+00:00",
+  "generated_at": "2026-12-15T03:17:29.432700+00:00",
   "items": [
+    {
+      "title": "DMT vs. LSD: Short- and long-acting psychedelics share a core phenomenology but differ in meaning, insight, and joy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181209/",
+      "source": "PubMed",
+      "date": "2026-Dec",
+      "drug": "dmt",
+      "context": "clinical-research",
+      "summaries": {
+        "en": "Ten minutes or ten hours—does it matter? A new study compared two classic psychedelics and found something surprising: DMT and LSD create remarkably similar experiences, yet they affect your brain differently. The quick hit of DMT packs everything tightly together, while LSD's longer journey opens doors to deeper meaning, insight, and joy. Both unlock profound shifts in perception and self-awareness, but LSD seems to let these unfold more gradually, creating space for genuine insight to land. Researchers gave healthy volunteers either DMT or LSD in controlled settings and measured their experiences across perception, emotion, and sense of self. The findings matter because they're reshaping how scientists think about psychedelics as tools—not just for understanding consciousness, but for therapy. As research moves beyond the hype toward real clinical applications, understanding these nuances helps us match the right experience to the right person.",
+        "da": "Ti minutter eller ti timer—betyder det noget? Et nyt studie sammenlignede to klassiske psykedelika og fandt noget overraskende: DMT og LSD skaber bemærkelsesværdigt lignende oplevelser, men påvirker din hjerne helt forskelligt. DMT's hurtige kick pakker alt sammen tæt, mens LSD's længere rejse åbner døre til dybere mening, indsigt og glæde. Begge låser op for profunde skift i perception og selvopfattelse, men LSD giver disse mere tid til at udfolde sig gradvist og skaber rum for, at ægte indsigt kan synke ind. Forskere gav raske frivillige enten DMT eller LSD i kontrollerede omgivelser og målte deres oplevelser inden for perception, følelser og selvfornemmelse. Resultaterne betyder noget, fordi de omformer, hvordan videnskabsfolk tænker på psykedelika som værktøjer—ikke blot til at forstå bevidsthed, men til terapi. I takt med at forskningen bevæger sig ud over hypen mod ægte kliniske anvendelser, hjælper denne viden os med at matche den rigtige oplevelse til den rigtige person."
+      },
+      "added_at": "2026-12-15T03:17:04.660723+00:00"
+    },
+    {
+      "title": "Psilocybin for obsessive-compulsive disorder: a systematic review and exploratory meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181125/",
+      "source": "PubMed",
+      "date": "2026-Dec",
+      "drug": "psilocybin",
+      "context": "clinical-research",
+      "summaries": {
+        "en": "What if one dose could ease obsessive-compulsive disorder symptoms in just 24 hours? A new review of psilocybin studies found exactly that—people saw real improvement within a day to a week, which is remarkably fast compared to traditional treatments. For the many OCD patients who don't respond well to current options, this opens an intriguing door. Researchers pooled data from four clinical trials involving 71 participants, using rigorous analysis to compare psilocybin against active comparators. The results point in a promising direction, though the science is still young and uncertainty remains due to the small number of studies so far. This research joins a growing wave of evidence showing psychedelics might help with conditions that have long frustrated both patients and doctors—and it's pushing the entire field toward asking bigger questions about how these compounds could reshape mental health treatment.",
+        "da": "Hvad hvis én dosis kunne lindre OCD-symptomer på blot 24 timer? En ny oversigt over psykedelika-studier fandt præcis det—mennesker oplevede reel forbedring inden for en dag til en uge, hvilket er bemærkelsesværdigt hurtigt sammenlignet med traditionelle behandlinger. For de mange OCD-patienter, der ikke reagerer godt på nuværende muligheder, åbner dette en fascinerende dør. Forskere samlede data fra fire kliniske forsøg med 71 deltagere ved at bruge stringent analyse til at sammenligne psykedelika med aktive kontrolgrupper. Resultaterne peger i en lovende retning, selvom videnskaben stadig er ung og usikkerhed forbliver på grund af få studier indtil videre. Denne forskning slutter sig til en voksende bølge af evidens, der viser, at psykedelika kan hjælpe med tilstande, som længe har frustreret både patienter og læger—og det driver hele området mod større spørgsmål om, hvordan disse stoffer kunne omforme behandlingen af mental sundhed."
+      },
+      "added_at": "2026-12-15T03:17:04.660723+00:00"
+    },
+    {
+      "title": "PSILOCIBINO SAUGUMAS IR TOLERAVIMAS PSICHIATRIJOJE: NEPAGEIDAUJAMŲ REIŠKINIŲ APRAŠYMO KLINIKINIUOSE TYRIMUOSE APŽVALGA",
+      "url": "https://doi.org/10.35988/sm-hs.2026.377",
+      "source": "OpenAlex",
+      "date": "2026-12-14",
+      "drug": "psilocybin",
+      "context": "clinical-research",
+      "summaries": {
+        "en": "Psilocybin is showing real promise for depression, anxiety, and addiction—but here's what we actually need to know: the safety data is all over the place. A new review of 25 clinical trials reveals that how researchers report side effects varies wildly, making it hard to get a clear picture of what people might actually experience. This matters because as psilocybin moves closer to real-world treatment, we need solid, consistent information about both the good and the challenging effects.\n\nResearchers analyzed two decades of published studies to map out exactly how safety and tolerability are being documented in psychiatry trials. The takeaway? There's no standard playbook yet. As psychedelics enter the mainstream of mental healthcare, this review is helping the field create better frameworks for tracking what actually happens to patients—so we can build treatments on evidence, not guesswork.",
+        "da": "Psilocybin viser reel løfte for depression, angst og afhængighed—men her er hvad vi reelt skal vide: sikkerhedsdataene er spredt alle vegne. En ny gennemgang af 25 kliniske forsøg afsløring, at forskers måde at rapportere bivirkninger på varierer vildt, hvilket gør det svært at få et klart billede af hvad mennesker faktisk oplever. Det betyder noget, fordi når psilocybin rykker tættere på behandling i virkeligheden, behøver vi solid, konsistent information om både de gode og udfordrende effekter.\n\nForskere analyserede to årtier af publicerede studier for at kortlægge præcis hvordan sikkerhed og tolerabilitet dokumenteres i psykiatriske forsøg. Konklusionen? Der er ikke noget standardkort endnu. Når psykedelika træder ind i det mentale sundhedsvæsens mainstream, hjælper denne gennemgang feltet med at skabe bedre rammer for at spore hvad der faktisk sker for patienterne—så vi kan bygge behandlinger på evidens, ikke gætværk."
+      },
+      "added_at": "2026-12-15T03:17:04.660723+00:00"
+    },
+    {
+      "title": "Podcast: Lilly’s DMT Candidate Delivers in Phase 2, AbbVie Doubles Down on Bretisilocin, and DEA Finalises Its Telemedicine Rule",
+      "url": "https://psychedelicalpha.com/news/lillys-dmt-candidate-delivers-in-phase-2-abbvie-doubles-down-on-bretisilocin-and-dea-finalises-its-telemedicine-rule/",
+      "source": "Psychedelic Alpha",
+      "date": "Mon, 14 De",
+      "drug": "dmt",
+      "context": "clinical-research",
+      "summaries": {
+        "en": "Big pharma is betting serious money on psychedelics, and the latest results suggest they might be onto something. Eli Lilly's DMT-based treatment just passed Phase 2 trials for treatment-resistant depression, while AbbVie is doubling down on bretisilocin — a psilocin compound. What does this mean for you? We're watching the moment psychedelics transition from fringe experiments to mainstream medicine, with the resources and rigour of major pharmaceutical companies behind them. This podcast breaks down what the trials showed, why companies are racing to develop these compounds, and what the DEA's new telemedicine rules mean for how patients might actually access these treatments. It's the clearest sign yet that psychedelic therapy isn't science fiction—it's becoming clinical reality.",
+        "da": "Storfarmacias tror på psykedelika, og de seneste resultater tyder på, at de måske har ret. Eli Lillys DMT-baserede behandling bestod netop Phase 2-forsøg for behandlingsresistent depression, mens AbbVie fordobler deres indsats på bretisilocin — en psilocin-forbindelse. Hvad betyder det for dig? Vi er vidner til det øjeblik, hvor psykedelika går fra marginale eksperimenter til mainstream medicin, bakket op af ressourcer og stringens fra verdens største medicinalfirmaer. Denne podcast dykker ned i, hvad forsøgene viste, hvorfor virksomhederne konkurrerer om at udvikle disse stoffer, og hvad DEA's nye telemedicin-regler betyder for, hvordan patienter rent faktisk kan få adgang til behandlingen. Det er det klarest mulige tegn på, at psykedelisk terapi ikke er science fiction—det bliver klinisk virkelighed."
+      },
+      "added_at": "2026-12-15T03:17:04.660723+00:00"
+    },
     {
       "title": "Psilocybin for obsessive–compulsive disorder: a systematic review and exploratory meta-analysis",
       "url": "https://doi.org/10.1016/j.euroneuro.2026.113929",
@@ -728,58 +780,6 @@
         "da": "Her er noget fascinerende: mennesker som tidligere har brugt psykedelika scorer markant højere på divergent tænkning—evnen til at generere flere kreative løsninger på et problem—sammenlignet med både personer, der ikke har brugt stoffer, og mennesker som har brugt andre stoffer. Det er det slående fund fra en undersøgelse af næsten 6.000 mennesker, som tyder på, at psykedelika kan omforme, hvordan vores hjerner tackler kreative udfordringer. Men der er en hage: psykedelika-brugere presterede ikke bedre på indsigtsopgaver eller kognitiv refleksion, hvilket antyder at kreativitetsboostet er specifikt, ikke en generel styrkelse af alle tænkemåder.\n\nForskere analyserede data fra Great British Intelligence Test for at sammenligne disse kreativitetskomponenter mellem grupper. Det betyder noget, fordi selvom psykedelika gør overskrifter inden for mental sundhed, er deres kreative potentiale næppe blevet undersøgt—og dette åbner en vigtig ny dør. Det næste skridt er klart: vi har brug for kontrollerede, langtidsstudier for at bevise, om psykedelika faktisk *forårsager* bedre divergent tænkning eller blot tiltrækker naturligt kreative mennesker. Dér bliver den rigtige videnskab interessant."
       },
       "added_at": "2026-11-30T19:59:51.731307+00:00"
-    },
-    {
-      "title": "Ultrasonic potentiation of ketamine neuromodulation.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43110117/",
-      "source": "PubMed",
-      "date": "2026-Nov",
-      "drug": "ketamine",
-      "context": "neuroscience",
-      "summaries": {
-        "en": "Imagine targeting ketamine's healing power directly to the parts of your brain that need it most—with a fraction of the dose and none of the disorienting side effects. Scientists just figured out how to do it. By packaging ketamine into tiny, sound-activated particles and using focused ultrasound to trigger them in specific brain regions, researchers found they could achieve stronger therapeutic effects with smaller amounts. The treated animals showed bigger shifts in key brain chemicals linked to mood and motivation.\n\nThe study used advanced chemical analysis to track what happened to neurotransmitters across different brain areas in awake rats. This kind of precision medicine is where psychiatric treatment is heading: moving beyond one-size-fits-all doses toward therapies that work smarter, not just harder. If this translates to humans, it could mean better outcomes with fewer unwanted effects—a genuinely exciting step for how we might use psychedelics and similar compounds therapeutically.",
-        "da": "Forestil dig, at man kunne målrette ketamins helbredende kraft direkte mod de præcise dele af din hjerne, der har brug for det—med en brøkdel af dosen og uden psykotiske bivirkninger. Forskere har nu fundet ud af hvordan. Ved at pakke ketamin ind i små, lydaktiverede partikler og bruge fokuseret ultralyd til at udløse dem i bestemte hjernebølger, lykkedes det at opnå stærkere terapeutiske effekter med mindre mængder. De behandlede dyr viste større skift i vigtige hjernekemikalier forbundet med humør og motivation.\n\nStudiet brugte avanceret kemisk analyse til at spore hvad der skete med neurotransmittere på tværs af forskellige hjernebølger hos vågen rotter. Denne slags præcisionsmedicin er hvor psykiatrisk behandling er på vej hen: væk fra en-størrelse-passer-alle doser mod terapi der virker smartere, ikke bare hårdere. Hvis det lykkes at oversætte det til mennesker, kunne det betyde bedre resultater med færre bivirkninger—en genuint spændende udvikling for hvordan vi måske bruger psykedelika og lignende stoffer terapeutisk."
-      },
-      "added_at": "2026-11-30T19:59:51.731307+00:00"
-    },
-    {
-      "title": "Past psychedelic use predicts divergent thinking",
-      "url": "https://doi.org/10.1016/j.concog.2026.104163",
-      "source": "CrossRef / Consciousness and Cognition",
-      "date": "2027-1",
-      "drug": "other",
-      "context": "neuroscience",
-      "summaries": {
-        "en": "People who've used psychedelics show measurably better divergent thinking — the mental skill that lets you generate new ideas and see problems from unexpected angles. This isn't just self-reported feeling-more-creative stuff; researchers tested actual cognitive abilities and found real differences. The study examined past psychedelic use and creative thinking patterns in participants. What's fascinating is how this fits into growing evidence that psychedelics might durably reshape how our brains approach problems — not just during the trip, but weeks and months later. As researchers move beyond asking \"do psychedelics feel profound?\" toward \"what can they actually change in us?\", findings like this suggest the creative boost might be one of the most practical long-term effects worth understanding.",
-        "da": "Mennesker der har brugt psykedelika viser målbar bedre divergent tænkning — den mentale færdighed der gør dig i stand til at generere nye idéer og se problemer fra uventede vinkler. Dette er ikke blot selvrapporteret følelse af at være mere kreativ; forskere testede faktiske kognitive evner og fandt reelle forskelle. Studiet undersøgte tidligere psykedelika-brug og kreativ tænkning hos deltagerne. Det fascinerende er, hvordan dette passer ind i stigende evidens for, at psykedelika måske varig omformer, hvordan vores hjerner tackler problemer — ikke kun under turen, men uger og måneder efter. Når forskere bevæger sig fra at spørge \"føles psykedelika profund?\" til \"hvad kan de faktisk ændre i os?\", tyder fund som dette på, at det kreative boost kan være en af de mest praktiske langsigtede effekter værd at forstå."
-      },
-      "added_at": "2026-11-30T19:59:51.731307+00:00"
-    },
-    {
-      "title": "Podcast: Usona’s Psilocybin Program Comes Under Fire, Helus Shares First Phase 3 Readout, Is Canada Outpacing the U.S. on Ibogaine?",
-      "url": "https://psychedelicalpha.com/news/podcast-usonas-psilocybin-program-comes-under-fire-helus-shares-first-phase-3-readout-is-canada-outpacing-the-u-s-on-ibogaine/",
-      "source": "Psychedelic Alpha",
-      "date": "Mon, 30 No",
-      "drug": "psilocybin",
-      "context": "clinical-research",
-      "summaries": {
-        "en": "The psychedelics research landscape is shifting fast—and not always smoothly. A major psilocybin program is facing criticism, a new Phase 3 trial for depression treatment just shared promising results, and Canada is quietly moving ahead on ibogaine research while the U.S. lags behind. What does this mean for you? It signals that psychedelics are genuinely moving toward becoming medical treatments, but the path is messy, competitive, and full of real questions about which approaches actually work best.\n\nThis podcast digs into what's really happening behind the headlines in psychedelic science and industry right now. As research accelerates globally, these developments matter because they'll shape which therapies make it to patients first, how much they'll cost, and whether we're making smart choices about which psychedelics deserve our attention. It's a window into where this field is actually heading—not the hype version, but the complicated, fascinating reality.",
-        "da": "Landskabet for psykedelika-forskning ændrer sig hurtigt—og ikke altid problemfrit. Et større psilocybin-program bliver kritiseret, et nyt fase 3-studie for depression viser lovende resultater, og Canada bevæger sig stille og roligt fremad med ibogain-forskning, mens USA halter bagud. Hvad betyder det for dig? Det signalerer, at psykedelika virkelig bevæger sig mod at blive medicinske behandlinger, men vejen er rodet, konkurrencepræget og fyldt med rigtige spørgsmål om, hvilke tilgange der faktisk virker bedst.\n\nDenne podcast graver ned i, hvad der virkelig sker bag nyhedsoverskrifterne inden for psykedelika-videnskab og industri lige nu. Mens forskningen accelererer globalt, betyder disse udviklingerne noget, fordi de vil forme, hvilke terapier der når patienterne først, hvor meget de vil koste, og om vi træffer smarte valg om, hvilke psykedelika der fortjener vores opmærksomhed. Det er et vindue ind i, hvor dette felt faktisk er på vej hen—ikke hypen, men den komplicerede, fascinerende virkelighed."
-      },
-      "added_at": "2026-11-30T19:59:51.731307+00:00"
-    },
-    {
-      "title": "Beyond the substance: A systematic review of psychological treatment frameworks in psychedelic-assisted therapy.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43107230/",
-      "source": "PubMed",
-      "date": "2026",
-      "drug": "other",
-      "context": "clinical-research",
-      "summaries": {
-        "en": "Here's the puzzle researchers just solved: psychedelics work for depression, anxiety, and trauma—but we didn't actually know *why*. A new review of 44 clinical trials reveals something surprising: while the drug itself gets all the attention, the psychological support around it varies wildly. Some patients get zero extra sessions, others get 17. That's a huge difference, yet nobody's been systematically studying what actually helps. Scientists analyzed how trials prepare people, guide them through the experience, and help them integrate what they learned afterward—and found the structure is way less standardized than the dosing itself. This matters because as psychedelics move toward approval, we need to know: is the magic in the molecule, the mindset, or the relationship with a therapist? This research is the first real map of what's happening in the room, and it's already changing how future trials are designed.",
-        "da": "Forskerne har netop løst gåden: psykedelika virker for depression, angst og trauma—men vi vidste faktisk ikke *hvorfor*. Et nyt review af 44 kliniske forsøg afslører noget overraskende: mens stoffet selv får al opmærksomheden, varierer den psykologiske støtte omkring det enormt. Nogle patienter får nul ekstra sessioner, andre får 17. Det er en kæmpe forskel, og alligevel har ingen systematisk studeret, hvad der faktisk hjælper. Videnskabsmænd analyserede, hvordan forsøg forbereder mennesker, guider dem gennem oplevelsen, og hjælper dem med at integrere det efterfølgende—og fandt ud af, at strukturen er langt mindre standardiseret end selve doseringen. Det betyder noget, fordi når psykedelika nærmer sig godkendelse, må vi vide: er magien i molekylet, sindsindstillingen eller forholdet til terapeuten? Denne forskning er det første rigtige kort over, hvad der sker i rummet, og det ændrer allerede, hvordan fremtidige forsøg designes."
-      },
-      "added_at": "2026-11-29T16:02:10.200364+00:00"
     }
   ]
 }
