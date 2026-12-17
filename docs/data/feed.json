@@ -1,6 +1,71 @@
 {
-  "generated_at": "2026-12-16T17:49:58.347708+00:00",
+  "generated_at": "2026-12-17T14:00:57.149049+00:00",
   "items": [
+    {
+      "title": "First-in-human safety, pharmacokinetics, and pharmacodynamics of MSD-001 (5-MeO-MiPT), an oral tryptamine psychedelic, in healthy adults.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200570/",
+      "source": "PubMed",
+      "date": "2026-Dec",
+      "drug": "other",
+      "context": "clinical-research",
+      "summaries": {
+        "en": "A new psychedelic compound called MSD-001 just passed its first human safety test—and the results look promising. Researchers gave healthy volunteers doses ranging from tiny to substantial, and found the drug was well-tolerated with mostly mild, short-lived side effects. Blood pressure bumps were modest, and nobody experienced serious heart problems. What's fascinating is that people's genetics—specifically their CYP2D6enzyme type—seemed to influence how their bodies handled the drug, suggesting this could matter for future dosing. This is exactly the kind of groundwork needed: a careful, rigorous first step that tells us whether a compound is safe enough to explore its therapeutic potential in real patients struggling with depression, anxiety, or trauma.",
+        "da": "Et nyt psykedelika-stof kaldet MSD-001 har netop bestået sin første sikkerhedsprøve hos mennesker—og resultaterne ser lovende ud. Forskere gav raske frivillige doser i alt fra meget små til betydelige mængder og fandt, at stoffet blev godt tolereret med overvejende milde og kortvarige bivirkninger. Blodtryksstigninger var beskedne, og ingen oplevede alvorlige hjertekomplikationer. Det fascinerende er, at folks genetik—især deres CYP2D6-enzym-type—så ud til at påvirke, hvordan deres kroppe håndterede stoffet, hvilket tyder på, at dette kan være vigtigt for fremtidigt dosering. Det er præcis denne type grundarbejde, vi har brug for: en omhyggelig, stringent første skridt, der fortæller os, om et stof er sikkert nok til at udforske dets terapeutiske potentiale hos rigtige patienter, der kæmper med depression, angst eller traume."
+      },
+      "added_at": "2026-12-17T14:00:25.232713+00:00"
+    },
+    {
+      "title": "Clinical guidance on psilocybin-assisted psychotherapy for depression: A rapid review and thematic analysis",
+      "url": "https://doi.org/10.1016/j.psychres.2026.117700",
+      "source": "CrossRef / Psychiatry Research",
+      "date": "2027-2",
+      "drug": "psilocybin",
+      "context": "clinical-research",
+      "summaries": {
+        "en": "Depression treatment might be about to shift in a major way. Researchers have reviewed clinical guidance on psilocybin-assisted psychotherapy—and the picture emerging is striking: when psilocybin is paired with proper psychological support, it shows real promise for people struggling with depression who haven't found relief elsewhere. This isn't just about the drug; it's about the human connection and expert care that happens alongside it.\n\nScientists analyzed existing clinical guidelines to understand what actually works in these sessions. What we're seeing now is psychedelics moving from the fringes into serious medical conversations—with real protocols, real training for therapists, and real hope for patients. This research helps map out what responsible, effective treatment could look like, adding crucial pieces to the puzzle as we rethink how to help people with depression.",
+        "da": "Depressions behandling kan være på vej til at ændre sig markant. Forskere har gennemgået kliniske retningslinjer for psilocibin-assisteret psykoterapeutisk behandling—og billedet, der tegner sig, er slående: når psilocibin kombineres med ordentlig psykologisk støtte, viser det ægte løfte for mennesker, der kæmper med depression og ikke har fundet lindring andre steder. Det handler ikke bare om stoffet; det handler om den menneskelige forbindelse og ekspertstøtte, som følger med.\n\nForskere analyserede eksisterende kliniske retningslinjer for at forstå, hvad der faktisk virker i disse behandlinger. Det vi ser nu, er psykedelika, der flytter sig fra periferien ind i seriøse medicinske samtaler—med rigtige protokoller, rigtig træning for terapeuter og rigtig håb for patienter. Denne forskning hjælper med at tegne kort over, hvad ansvarlig og effektiv behandling kunne se ud til, og tilføjer vigtige brikker til puslespillet, mens vi genovervejerer, hvordan vi hjælper mennesker med depression."
+      },
+      "added_at": "2026-12-17T14:00:25.232713+00:00"
+    },
+    {
+      "title": "Multivariate trajectory and relaxation kinetics of psilocybin-induced electroencephalographic complexity",
+      "url": "https://doi.org/10.56280/1781695782",
+      "source": "OpenAlex",
+      "date": "2026-12-18",
+      "drug": "psilocybin",
+      "context": "neuroscience",
+      "summaries": {
+        "en": "Your brain on psilocybin follows a surprisingly predictable pattern. Researchers analyzed brain wave data and found that the most dramatic changes peak around one hour into the trip, then gradually settle back down with a half-life of about 2.9 hours—like a wave rolling back to shore. But here's the twist: at 24 hours, the brain shows lingering changes that don't fit the simple fade-out pattern, suggesting something deeper is still shifting.\n\nScientists reanalyzed existing brain imaging studies using advanced statistics to map how different brain wave frequencies dance together during a psilocybin experience. This kind of precise, quantitative understanding of what's actually happening in our heads during psychedelic trips is exactly what modern research needs: concrete data that helps us move beyond vague descriptions toward real mechanisms. As psychedelic science matures, studies like this build the foundation for understanding not just the peak experience, but the full arc of how these compounds reshape our neurology.",
+        "da": "Din hjerne på psilocybin følger et overraskende forudsigeligt mønster. Forskere analyserede hjerneaktivitetsdata og opdagede, at de mest dramatiske forandringer topper omkring en time inde i oplevelsen, og falder derefter gradvist tilbage med en halveringstid på cirka 2,9 timer—som en bølge, der ruller tilbage til bredden. Men her kommer drejningen: efter 24 timer viser hjernen vedvarende forandringer, der ikke passer til det simple fade-out-mønster, hvilket tyder på, at noget dybere stadig er i gang.\n\nVidenskabsmænd analyserede eksisterende hjerneafbildningsstudier ved hjælp af avanceret statistik for at kortlægge, hvordan forskellige hjernebølgefrekvenser danser sammen under en psilocybin-oplevelse. Denne slags præcis, kvantitativ forståelse af, hvad der faktisk foregår i vores hoveder under psykedelika-ture, er præcis det, moderne forskning har brug for: konkrete data, der hjælper os videre fra vage beskrivelser mod rigtige mekanismer. Efterhånden som psykedelika-forskningen modnes, bygger studier som dette fundamentet for at forstå ikke bare selve oplevelsen, men hele buen for, hvordan disse stoffer omformer vores neurologi."
+      },
+      "added_at": "2026-12-17T14:00:25.232713+00:00"
+    },
+    {
+      "title": "Rapid-acting and neuromodulatory interventions for treatment-resistant OCD: clinical implications in stress reduction.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199415/",
+      "source": "PubMed",
+      "date": "2026-Sep",
+      "drug": "psilocybin",
+      "context": "clinical-research",
+      "summaries": {
+        "en": "For millions with OCD, standard treatments simply don't work—but new hope is emerging. Recent research shows that psychedelics like psilocybin and ketamine could offer rapid relief where nothing else has, potentially because they rewire how our brains handle stress and anxiety at a fundamental level. Scientists are also exploring brain stimulation techniques that might reset the neural circuits stuck in obsessive loops. This review pulls together the latest evidence on these breakthrough approaches, revealing how early trauma and chronic stress actually change our brain's stress-response system—and crucially, how cutting-edge treatments might reverse that damage. We're not there yet, but the science is pointing toward genuine alternatives for people who've exhausted traditional options.",
+        "da": "For millioner med OCD virker standardbehandlinger ikke—men nyt håb er på vej. Ny forskning viser, at psykedelika som psilocybin og ketamin kunne give hurtig lindring, hvor intet andet har virket, fordi de kan omstrukturere, hvordan vores hjerner håndterer stress og angst på et dybere niveau. Forskere udforsker også hjernestimuleringsteknikker, der kunne nulstille de neurale kredsløb, der sidder fast i obsessive mønstre. Denne oversigt samler det seneste bevis på disse gennembrudsteknologier og afslører, hvordan tidlig traume og kronisk stress faktisk ændrer vores hjernes stressrespons-system—og vigtigst: hvordan avanceret behandling kunne vende denne skade. Vi er ikke helt der endnu, men videnskaben peger mod rigtige alternativer for mennesker, der har udtømt traditionelle muligheder."
+      },
+      "added_at": "2026-12-17T14:00:25.232713+00:00"
+    },
+    {
+      "title": "The Italian paradox: intranasal esketamine for treatment-resistant depression as a marker of territorial inequity in mental‑health innovation across health systems.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197092/",
+      "source": "PubMed",
+      "date": "2026-Dec",
+      "drug": "ketamine",
+      "context": "clinical-research",
+      "summaries": {
+        "en": "New research is sounding an alarm: access to cutting-edge depression treatments like intranasal esketamine is wildly unequal across different regions, even within wealthy countries. This matters because for people with treatment-resistant depression—those who haven't responded to standard medications—these emerging therapies can be genuinely life-changing. A study examining the Italian health system reveals stark disparities in who gets access to these innovations, highlighting how geography and healthcare infrastructure shape whether someone can get the help that might actually work for them. The findings underscore a critical gap in how psychedelics and ketamine-derived treatments are rolling out across Europe. As research increasingly validates these tools for severe mental health conditions, the real question isn't just whether they work—it's whether they'll only be available to those lucky enough to live in the right place. This research is pushing the conversation beyond the lab and into the messy reality of healthcare systems.",
+        "da": "Ny forskning slår alarm: adgangen til banebrydende depressionsbehandlinger som intranasal esketamin er vildt ulige fordelt på tværs af forskellige regioner—selv inden for velstillede lande. Det betyder noget, fordi for mennesker med behandlingsresistent depression—dem der ikke har responderet på standardmedicin—kan disse nye behandlinger være virkelig livreddende. Et studie af det italienske sundhedssystem afsløre markante forskelle i hvem der får adgang til disse innovationer, og viser hvordan geografi og sundhedsinfrastruktur afgør om nogen kan få den hjælp der potentielt kan virke for dem. Fundet understreger en kritisk kløft i hvordan psykedelika og ketamin-baserede behandlinger ruller ud på tværs af Europa. Efterhånden som forskningen bekræfter disse værktøjer til alvorlige psykiske helbredstilstande, handler det rigtige spørgsmål ikke blot om de virker—men om de kun er tilgængelige for dem som tilfældigvis bor det rigtige sted. Denne forskning skubber samtalen ud over laboratoriet og ind i sundhedssystemernes kaotiske virkelighed."
+      },
+      "added_at": "2026-12-17T14:00:25.232713+00:00"
+    },
     {
       "title": "Psilocybin-Assisted Early Palliative Care for Demoralization and Chronic Pain: An Open-Label Pilot Feasibility Study.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43193129/",
@@ -715,71 +780,6 @@
         "da": "Hvad hvis nogle få ketamin-behandlinger faktisk kunne ombygge, hvordan din hjerne reagerer på stimulation? Ny forskning viser, at mennesker med behandlingsresistent depression, der fik ketamin, havde målbare ændringer i deres hjernes elektriske aktivitet—især i præfrontal cortex, det område der er afgørende for stemning og beslutningstagning. Ketamin-gruppen viste øget hjerneaktivitet som reaktion på parret stimulation, mens placebo-gruppen viste det modsatte. Forskere brugte avanceret hjernebilleddannelse (TMS-EEG) til at spore disse skift i en kontrolleret forsøg med 29 patienter. Selvom studiet endnu ikke direkte forbandt disse ændringer til symptomforbedringer, er det et vigtigt puslespilsbrik: det afslører, at ketamin ikke bare midlertidigt løfter stemningen, det synes at ændre hjernens grundlæggende struktur. Efterhånden som psykedelika-forskningen accelererer, er det afgørende at forstå præcis, hvordan disse stoffer omformer neurale kredsløb, for at udvikle bedre, mere målrettede behandlinger for depression."
       },
       "added_at": "2026-12-04T15:43:12.516925+00:00"
-    },
-    {
-      "title": "Preclinical pharmacology of psilocybin: review of pharmacokinetics, behavioral effects, and transcriptomic insights in healthy rodents.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43126858/",
-      "source": "PubMed",
-      "date": "2026-Dec",
-      "drug": "psilocybin",
-      "context": "neuroscience",
-      "summaries": {
-        "en": "Here's something fascinating: when scientists give psilocybin to rodents, the effects aren't simple or one-directional. The same dose can trigger anxiety in some contexts but actually reduce it in others—and these changes can linger for days. New gene-mapping studies are revealing how psilocybin rapidly rewires neural circuits involved in learning, mood, and immune function, with different brain cells responding in distinctly different ways. This matters because it shows psilocybin's power is far more nuanced than we thought.\n\nResearchers reviewed hundreds of preclinical studies to piece together this picture, and what emerged is a roadmap for why human trials show such promise. We're learning that psilocybin's effects depend heavily on dose, timing, and setting—insights that directly inform how psychiatrists should approach therapeutic dosing. The research also reveals that the classic psychedelic receptor (5HT2A) only tells part of the story; other neural systems, hormones, and even immune signals play crucial roles. As psychedelics move deeper into clinical medicine, this foundational science is exactly what we need to unlock their full potential.",
-        "da": "Her er noget fascinerende: når forskere giver psykedelika til gnavere, er effekterne ikke simple eller ensrettet. Den samme dosis kan udløse angst i nogle sammenhænge, men faktisk reducere det i andre—og disse ændringer kan vare ved i flere dage. Nye gen-kortlægningsstudier afsløring, hvordan psykedelika hurtigt omstrukturerer neurale kredsløb involveret i læring, humør og immunfunktion, hvor forskellige hjerneceller reagerer på særdeles forskellige måder. Dette betyder noget, fordi det viser, at psykedelikas kraft er langt mere nuanceret end vi troede.\n\nForskere gennemgik hundredvis af prækliniske studier for at samle dette billede, og det der opstod var et vejkort for, hvorfor humane forsøg viser så stort løfte. Vi lærer, at psykedelikas effekter afhænger kraftigt af dosis, timing og kontekst—indsigter, der direkte informerer, hvordan psykiatere bør gribe terapeutisk dosering an. Forskningen afslører også, at den klassiske psykedelika-receptor (5HT2A) kun fortæller en del af historien; andre neuralt systemer, hormoner og endda immunsignaler spiller afgørende roller. Efterhånden som psykedelika bevæger sig dybere ind i klinisk medicin, er denne grundforskning præcis hvad vi har brug for."
-      },
-      "added_at": "2026-12-04T15:43:12.516925+00:00"
-    },
-    {
-      "title": "Corrigendum to \"Microdosing psychedelics: What, why, when, and how often? Insights from an international survey of people who use psychedelics\" [International Journal of Drug Policy, Volume 156, 105459].",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43131880/",
-      "source": "PubMed",
-      "date": "2026-Dec",
-      "drug": "other",
-      "context": "harm-reduction",
-      "summaries": {
-        "en": "A major international survey just revealed what people who microdose psychedelics actually experience—and the picture is way more nuanced than the hype suggests. Respondents reported everything from improved focus and creativity to better emotional balance, but also some unexpected challenges like difficulty sleeping or emotional sensitivity. This study, which gathered real-world insights from thousands of microdosers across multiple countries, matters because it's one of the first times we're seeing hard data on what people really feel beyond lab conditions and anecdotes. As psychedelic research moves from underground curiosity to mainstream science, understanding microdosing patterns helps researchers design better studies and helps people make informed choices about their own wellbeing.",
-        "da": "En stor international undersøgelse afslørede netop, hvad mennesker der microdoserer psykedelika faktisk oplever—og billedet er langt mere nuanceret end hypen tyder på. Respondenterne rapporterede alt fra øget fokus og kreativitet til bedre følelsesmæssig balance, men også nogle uventede udfordringer som søvnproblemer og øget følelsesmæssig sensibilitet. Denne undersøgelse, som indsamlede virkelighedsbaseret indsigt fra tusinder af microdosere på tværs af flere lande, betyder noget fordi det er blandt de første gange, vi ser hårde data på, hvad mennesker virkelig føler uden for laboratorieforsøg og anekdoter. Efterhånden som psykedelisk forskning flytter fra underjordisk nysgerrighed til mainstream videnskab, hjælper forståelsen af microdosering-mønstre forskere med at designe bedre studier og hjælper mennesker med at træffe informerede valg om deres eget velvære."
-      },
-      "added_at": "2026-12-04T15:43:12.516925+00:00"
-    },
-    {
-      "title": "Pharmacological Inhibition of MAPK Signaling Attenuates LSD-Induced Hallucinogenic-like Effects and Differentially Modulates Persistent Behavioral and Structural Plasticity in Mice.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43124893/",
-      "source": "PubMed",
-      "date": "2026-Nov",
-      "drug": "lsd",
-      "context": "neuroscience",
-      "summaries": {
-        "en": "Scientists just discovered something fascinating: blocking a specific brain pathway can stop LSD's immediate hallucinogenic effects, but here's the twist — it doesn't erase the drug's deeper, lasting impact on the brain. Researchers gave mice LSD and then blocked the MAPK/ERK pathway using a inhibitor, which successfully reduced the classic head-twitch response (the rodent equivalent of tripping). But the drug still rewired the brain's structure in ways that persisted for a full week, suggesting the hallucinations and the brain-building effects happen through separate mechanisms.\n\nThis mouse study, published recently in a peer-reviewed journal, is part of a growing body of research mapping exactly how psychedelics reshape our brains. While previous work focused on psilocybin and DMT, we're finally getting the detailed picture on LSD — and it's more complex than anyone thought. The findings hint that the therapeutic potential of psychedelics might not depend entirely on the trip itself, opening new doors for how we could eventually use these compounds in medicine.",
-        "da": "Forskere har netop gjort en fascinerende opdagelse: at blokere en specifik hjernebane kan stoppe LSD's umiddelbare hallucinogene effekter, men her kommer det interessante — det sletter ikke lægemidlets dybere, varige påvirkning af hjernen. Forskerne gav mus LSD og blokkerede derefter MAPK/ERK-signaleringen ved hjælp af en hæmmer, som med succes reducerede det klassiske hovedtryk (rodenternes svaranalogi til at være på trip). Men lægemidlet omformede stadig hjernens struktur på måder, der varede hele en uge, hvilket foreslår, at hallucina­tionerne og hjernens omstrukturering sker gennem forskellige mekanismer.\n\nDenne musestudie, der blev offentliggjort for nylig i et peer-reviewed tidsskrift, er del af et voksende body of research, der kortlægger præcist, hvordan psykedelika omformer vores hjerner. Selvom tidligere arbejde fokuserede på psilocybin og DMT, får vi endelig det detaljerede billede af LSD — og det er mere komplekst end nogen havde troet. Fundet tyder på, at terapeutisk potentiale for psykedelika måske ikke helt afhænger af trippet selv, og åbner nye muligheder for, hvordan vi eventuelt kunne bruge disse stoffer i medicin."
-      },
-      "added_at": "2026-12-03T08:45:58.842810+00:00"
-    },
-    {
-      "title": "Precision imaging drug trials to assess target engagement of CNS therapeutics.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43124247/",
-      "source": "PubMed",
-      "date": "2026-Dec",
-      "drug": "other",
-      "context": "neuroscience",
-      "summaries": {
-        "en": "Brain imaging just got a major upgrade for drug testing. Scientists have figured out how to spot what's actually happening in someone's brain when they take a new medicine—with far fewer people needed and way more precision than before. By mapping each person's unique brain patterns first, then scanning them before and after treatment, researchers can finally see the real effects that often get lost in the noise. This new approach, called precision imaging drug trials, could be a game-changer for psychedelics research, where understanding exactly how these compounds reshape brain networks is crucial. It's part of a bigger shift toward smarter, more targeted ways of testing whether experimental treatments actually do what scientists hope they'll do.",
-        "da": "Hjernescanning er netop blevet væsentligt forbedret til medicinprøvning. Forskere har knækket koden til at se, hvad der faktisk sker i hjernen, når nogen får en ny medicin—med langt færre personer involveret og meget større præcision end før. Ved først at kortlægge hver persons unikke hjernmønster og derefter scanne dem før og efter behandling, kan forskere endelig se de reelle effekter, der ofte går tabt i støjen. Denne nye tilgang, kaldet precision imaging drug trials, kunne være en game-changer for psykedelika-forskningen, hvor det er afgørende at forstå præcis hvordan disse stoffer omformer hjernenetværk. Det er del af et større skift mod smartere, mere målrettede måder at teste, om eksperimentelle behandlinger faktisk virker, som forskerne håber på."
-      },
-      "added_at": "2026-12-03T08:45:58.842810+00:00"
-    },
-    {
-      "title": "A scoping review of the therapeutic efficacy and safety of combined repetitive Transcranial Magnetic Stimulation (rTMS) and ketamine for treatment-resistant depression.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43123840/",
-      "source": "PubMed",
-      "date": "2026",
-      "drug": "ketamine",
-      "context": "clinical-research",
-      "summaries": {
-        "en": "When standard antidepressants fail—which happens to about a third of people with depression—the stakes get higher: more suffering, greater suicide risk, and a sense of hopelessness. A new review found something genuinely encouraging: combining ketamine with brain stimulation therapy (rTMS) showed real promise for these cases, with people experiencing meaningful symptom relief, better functioning in daily life, and notably reduced suicidal thoughts. Researchers looked at seven rigorous studies using a systematic approach, and the results suggest this combination could be a genuine breakthrough for people who've exhausted other options. What's striking here is how psychedelics like ketamine are being paired with cutting-edge neurotechnology—a conversation that felt impossible just years ago—and it's working. As we're seeing across psychedelic research right now, these molecules aren't magic bullets, but they're opening doors that conventional medicine kept locked. This matters because it shows how integrating different approaches might finally help the people medicine has left behind.",
-        "da": "Når almindelige antidepressiva ikke virker—hvilket sker for omkring en tredjedel af mennesker med depression—bliver indsatsen højere: mere lidelse, større selvmordrisiko og håbløshed. En ny forskningsgennemgang fandt noget virkelig opmuntrende: at kombinere ketamin med hjernestimulationsbehandling (rTMS) viste stor lovende potentiale i disse tilfælde, hvor mennesker oplevede målbar symptomlindrende, bedre fungering i dagligdagen og bemærkelsesværdigt reduceret selvmordstanker. Forskerne analyserede syv grundige studier systematisk, og resultaterne tyder på, at denne kombination kunne være et reelt gennembrud for mennesker, der har udtømt andre muligheder. Det slående her er, hvordan psykedelika som ketamin bliver kombineret med banebrydende neuro-teknologi—en samtale, der virkeligt umulig blot få år siden—og det virker. Mens vi ser dette på tværs af psykedelika-forskning lige nu, er disse molekyler ikke tryllepinde, men de åbner døre, som konventionel medicin holdt låst. Dette betyder noget, fordi det viser, hvordan integrering af forskellige tilgange måske endelig kan hjælpe de mennesker, medicinen har efterladt."
-      },
-      "added_at": "2026-12-03T08:45:58.842810+00:00"
     }
   ]
 }
