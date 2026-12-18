@@ -1,6 +1,71 @@
 {
-  "generated_at": "2026-12-17T14:00:57.149049+00:00",
+  "generated_at": "2026-12-18T13:41:37.684328+00:00",
   "items": [
+    {
+      "title": "Clinical guidance on psilocybin-assisted psychotherapy for depression: A rapid review and thematic analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205278/",
+      "source": "PubMed",
+      "date": "2026-Dec",
+      "drug": "psilocybin",
+      "context": "clinical-research",
+      "summaries": {
+        "en": "Depression treatment could be on the verge of a major shift. A new review examined clinical guidance from seven countries on psilocybin-assisted psychotherapy—and the picture is clear: this treatment works for people whose depression hasn't responded to anything else. But here's the catch: while everyone agrees it's promising and focuses heavily on patient safety, there's still confusion about crucial details like who should actually receive it, how therapists should guide the experience, and what dose works best.\n\nResearchers analysed 18 official documents—guidelines, position statements, and regulatory frameworks published between 2020 and 2026—using rigorous methodology. What they found reflects where psychedelic research is right now: we're at an exciting inflection point where the science is solid enough that countries are creating official pathways for treatment, yet the field is still young enough that we need better consistency and clarity. The next chapter? Turning this emerging consensus into concrete, detailed protocols that every trained therapist can follow, so the promise actually reaches patients who need it.",
+        "da": "Depression-behandling kunne være på randen til et stort skifte. En ny oversigt undersøgte kliniske retningslinjer fra syv lande om psylocybin-assisteret psykoterapi—og billedet er klart: denne behandling virker for mennesker, hvis depression ikke har reageret på noget andet. Men her er faldgruben: selvom alle er enige om, at det er lovende og fokuserer stærkt på patientsikkerhed, er der stadig uklarhed om afgørende detaljer som hvem der faktisk bør modtage det, hvordan terapeuter skal guide oplevelsen, og hvilken dosis der virker bedst.\n\nForskere analyserede 18 officielle dokumenter—retningslinjer, positionspapirer og lovgivningsrammer udgivet mellem 2020 og 2026—ved hjælp af streng metodologi. Det, de fandt, afspejler, hvor psykedelikaforskningen er lige nu: vi er på et spændende vendepunkt, hvor videnskaben er solid nok til, at lande skaber officielle veje til behandling, alligevel er området stadig ungt nok til, at vi har brug for bedre konsistens og klarhed. Næste kapitel? At gøre denne emerging konsensus om til konkrete, detaljerede protokoller, som hver trænet terapeut kan følge, så løftet faktisk når til patienter, der har brug for det."
+      },
+      "added_at": "2026-12-18T13:41:06.271144+00:00"
+    },
+    {
+      "title": "Prior ayahuasca experience is associated with improved mental health: observational data from ritualistic settings.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206512/",
+      "source": "PubMed",
+      "date": "2026-Sep",
+      "drug": "ayahuasca",
+      "context": "mental-health",
+      "summaries": {
+        "en": "People who've used ayahuasca multiple times report significantly less depression, anxiety, and stress—plus stronger spiritual well-being—compared to first-timers. They also drink less alcohol. Researchers surveyed participants preparing for ayahuasca ceremonies and tracked their mental health across experience levels, revealing a clear pattern: more experience correlated with better psychological outcomes. This observational study adds real-world evidence to growing research suggesting psychedelics might reshape how we approach mental health treatment, moving beyond the lab into how these experiences actually unfold in traditional ceremonial settings where people use them.",
+        "da": "Folk der har brugt ayahuasca flere gange rapporterer markant mindre depression, angst og stress—plus stærkere spirituel velvære—sammenlignet med førstegangsbrugere. De drikker også mindre alkohol. Forskere spurgte deltagere, der forberedte sig til ayahuasca-ceremonier, og fulgte deres mentale sundhed på tværs af erfarivelseniveauer, hvilket afslørede et klart mønster: mere erfaring korrelerede med bedre psykologiske resultater. Denne observationelle undersøgelse tilføjer virkelighedsdata til voksende forskning, der antyder at psykedelika kunne omforme hvordan vi håndterer mental sundhed, ud over laboratoriet og ind i hvordan disse oplevelser faktisk udspiller sig i traditionelle ceremonielle settings hvor mennesker bruger dem."
+      },
+      "added_at": "2026-12-18T13:41:06.271144+00:00"
+    },
+    {
+      "title": "Maternal glucocorticoid exposure during pregnancy induces long-lasting depression-like behaviors in offspring.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43201318/",
+      "source": "PubMed",
+      "date": "2026",
+      "drug": "ketamine",
+      "context": "neuroscience",
+      "summaries": {
+        "en": "Stress during pregnancy can cast a long shadow on a child's mental health — new research shows that prenatal stress creates depression-like symptoms that persist into adulthood and don't respond well to standard antidepressants. Scientists exposed pregnant mice to stress hormones and found their offspring developed lasting depression and anxiety, plus reduced social behavior. Here's what's striking: ketamine worked where conventional treatments failed, suggesting prenatal stress fundamentally rewires the brain in specific ways. The team used genetic sequencing and brain chemistry analysis to identify what changed. This research is crucial because it explains why some people struggle with treatment-resistant depression and opens a window into understanding how early life experiences shape mental health lifelong — and importantly, it hints that psychedelics like ketamine might reach depressed brains in ways other medicines can't.",
+        "da": "Stress under graviditeten kan påvirke barnets mentale sundhed længe efter fødslen — ny forskning viser, at prænatalt stress skaber depressionslignende symptomer, der holder sig ind i voksenlivet og ikke reagerer godt på almindelige antidepressiva. Forskere udsatte gravide mus for stresshormoner og fandt, at deres afkom udvikler vedvarende depression og angst samt reduceret socialadfærd. Her er det slående: ketamin virkede, hvor konventionelle behandlinger svigtede, hvilket tyder på, at prænatalt stress omkabler hjernen på særlige måder. Holdet brugte genetisk sekvensering og hjernekemi-analyse til at identificere, hvad der ændrede sig. Denne forskning er vigtig, fordi den forklarer, hvorfor nogle mennesker kæmper med behandlingsresistent depression, og åbner et vindue til at forstå, hvordan tidlige oplevelser former mental sundhed livslangt — og vigtigst: den antyder, at psykedelika som ketamin kan nå deprimerede hjerner på måder, andre mediciner ikke kan."
+      },
+      "added_at": "2026-12-18T13:41:06.271144+00:00"
+    },
+    {
+      "title": "Revisiting the chemistry of Anadenanthera peregrina (L.) Speg., a traditional source of psychedelic snuffs in South America",
+      "url": "https://doi.org/10.1016/j.jep.2026.122765",
+      "source": "CrossRef / Journal of Ethnopharmacology",
+      "date": "2027-3",
+      "drug": "dmt",
+      "context": "anthropology",
+      "summaries": {
+        "en": "Scientists just took a closer look at yopo—a psychedelic snuff that indigenous South American communities have used for centuries—and found something fascinating about its chemistry. This isn't just archaeology; understanding how traditional psychedelics actually work at a molecular level could unlock new ways to develop medicines and therapies we haven't even imagined yet. Researchers analyzed the compound composition of Anadenanthera peregrina, the plant behind these snuffs, diving into the chemistry that's been part of indigenous practice for generations. This kind of work represents a major shift in psychedelic research: moving beyond the lab to honor and learn from traditional knowledge, while bringing rigorous science to age-old discoveries. As we're seeing psychedelics move into clinical settings worldwide, reconnecting with these botanical roots reminds us that some of the most promising leads might be hiding in plain sight—in practices that have already stood the test of time.",
+        "da": "Forskere har nu taget et nærmere kig på yopo—et psykedelisk snusprodukt, som oprindelige sydamerikanske samfund har brugt i århundreder—og fundet noget fascinerende ved dets kemi. Det handler ikke bare om historie; at forstå hvordan traditionelle psykedelika rent faktisk virker på molekylært niveau, kunne åbne nye veje for udvikling af medicin og behandlinger, vi endnu ikke har forestillet os. Videnskabsfolk analyserede sammensætningen af Anadenanthera peregrina, planten bag disse snusprodukter, og dykker ned i den kemi, som har været del af oprindelig praksis i generationer. Dette arbejde repræsenterer et stort skift inden for psykedelikaforskning: at bevæge sig ud over laboratoriet for at ære og lære fra traditionel viden, mens vi anvender stringent videnskab på gamle opdagelser. Som vi ser psykedelika bevæge sig ind i kliniske settings verden over, minder det os om, at nogle af de mest lovende spor måske gemmer sig i åbenlys—i praksisser, der allerede har båret prøven gennem tiden."
+      },
+      "added_at": "2026-12-18T13:41:06.271144+00:00"
+    },
+    {
+      "title": "Breaking: ARPA-H Seeks to Fund Phase 3 Psychedelic Trials for Addiction, with Cost-Plus Pricing Strings Attached",
+      "url": "https://psychedelicalpha.com/news/breaking-arpa-h-seeks-to-fund-phase-3-psychedelic-trials-for-addiction-with-cost-plus-pricing-strings-attached/",
+      "source": "Psychedelic Alpha",
+      "date": "Thu, 17 De",
+      "drug": "other",
+      "context": "policy",
+      "summaries": {
+        "en": "The U.S. government just threw serious money at a bold idea: using psychedelics to treat addiction. ARPA-H's new ASCENT-3 program is funding Phase 3 trials—the final stretch before drugs can hit the market—for psychedelic therapies targeting substance use disorders. This isn't just about science anymore; it's about getting real treatments to real people who need them. The catch? There are strings attached around pricing, designed to keep these medicines affordable when they eventually become available.\n\nThis is a watershed moment in how psychedelics move from the lab into actual medical practice. Researchers tested early doses in smaller groups; now they're scaling up to prove these therapies work in the real world. What makes this funding round special is the government's bet that psychedelics belong in mainstream addiction treatment—a field that desperately needs new solutions. We're watching the moment when decades of underground research finally meets institutional backing.",
+        "da": "Den amerikanske regering har netop givet massiv støtte til en dristig idé: at bruge psykedelika til at behandle afhængighed. ARPA-H's nye ASCENT-3-program finansierer fase 3-forsøg—det afgørende stadie før medicin kan komme på markedet—for psykedelika-baserede terapier mod stofmisbrug. Det handler ikke længere kun om videnskab; det handler om at få rigtige behandlinger til mennesker, der har brug for dem. Men der er betingelser: prisregler skal sikre, at disse mediciner bliver overkommelige, når de bliver tilgængelige.\n\nDette er et vendepunkt for hvordan psykedelika går fra laboratorium til praktisk medicinsk behandling. Forskere testede tidlige doseringer i mindre grupper; nu skalerer de op for at bevise, at disse terapier virker i den virkelige verden. Det særlige ved denne finansieringsrunde er regeringens tro på, at psykedelika hører hjemme i mainstream afhængighedsbehandling—et område, der desperat har brug for nye løsninger. Vi ser det øjeblik, hvor årtiers undercover-forskning endelig møder institutionel opbakning."
+      },
+      "added_at": "2026-12-18T13:41:06.271144+00:00"
+    },
     {
       "title": "First-in-human safety, pharmacokinetics, and pharmacodynamics of MSD-001 (5-MeO-MiPT), an oral tryptamine psychedelic, in healthy adults.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43200570/",
@@ -715,71 +780,6 @@
         "da": "Hvad hvis terapeuter, der guider mennesker gennem psykedeliske oplevelser, selv prøvede psykedelika? Et nyt studie fulgte 14 psykiske sundhedsprofessionelle, som tog psilocybin som del af deres træning, og resultaterne tyder på, at det virkelig ændrer måden, de arbejder på. De rapporterede større empati, bedre følelsesmæssig bevidsthed og en kropslig forståelse af, hvad deres fremtidige klienter ville opleve—evner, som er svære at undervise på anden vis.\n\nForsker brugte interviews og undersøgelser til at spore disse forandringer i et omhyggeligt understøttet klinisk miljø. Fundet passer præcist ind i, hvor psykedelisk terapi er på vej hen: efterhånden som disse behandlinger nærmer sig virkelige klinikker, bliver spørgsmålet om, hvordan man forbereder terapeuter, presserende. Denne forskning tyder på, at førstehåndserfaring betyder noget, selvom trænere skal holde øje med to ting—at intensive sessioner ikke efterlader terapeuter rystede, og at de ikke utilsigtet påfører deres egen oplevelse på klienter. Det er et tankefuldt blik på, hvad det reelt kræver at holde rum for transformation."
       },
       "added_at": "2026-12-05T16:09:26.664681+00:00"
-    },
-    {
-      "title": "Psilocybin Transiently Recalibrates Medial Prefrontal Cortex Mitochondrial Biology and Induces Plasma GDF15 in Mice.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43135984/",
-      "source": "PubMed",
-      "date": "2026-Dec",
-      "drug": "psilocybin",
-      "context": "neuroscience",
-      "summaries": {
-        "en": "Your brain on psilocybin is working hard—literally. A new study shows that 24 hours after a single dose, psilocybin boosts the energy-producing power plants in a key brain region by up to 37%. These mitochondria ramped up their activity, and the body's stress markers shifted too. This wasn't a one-time blip either; researchers tracked mice over three days and found measurable changes in how their brains were fueling themselves at the molecular level.\n\nSo what does this mean? Scientists used advanced tools—enzyme tracking and genetic sequencing—to piece together how psilocybin rewires the brain's energy systems. This finding opens a fascinating door: maybe the profound shifts people experience on psychedelics aren't just about brain chemistry rearranging, but about the actual power supply upgrading. As psychedelic research pushes deeper into the mechanics behind healing and transformation, understanding energy metabolism could unlock why these substances work so differently from other treatments.",
-        "da": "Din hjerne på psykedelika arbejder hårdt—helt bogstaveligt. Et nyt studie viser, at 24 timer efter en enkelt dosis øger psilocybin energiproduktionen i et nøgleområde af hjernen med op til 37%. Disse mitokondrier øgede deres aktivitet markant, og kroppens stressmarkører ændrede sig også. Det var ikke bare et enkeltstående udbrud; forskerne fulgte mus over tre dage og fandt målbare ændringer i, hvordan deres hjerner energiserede sig på molekylært niveau.\n\nSå hvad betyder det? Videnskabsmænd brugte avancerede værktøjer—enzymsporing og genetisk sekventering—til at kortlægge, hvordan psilocybin omlægger hjernens energisystemer. Dette fund åbner en faszinerende dør: måske skyldes de dybtgående oplevelser, folk får på psykedelika, ikke blot, at hjernekemien omarrangeres, men at energiforsyningen opgraderes. I takt med at psykedelikaforskningen dykker dybere ned i mekanismerne bag helbredelse og transformation, kunne forståelse af energimetabolisme være nøglen til at forstå, hvorfor disse stoffer virker så anderledes end andre behandlinger."
-      },
-      "added_at": "2026-12-05T16:09:26.664681+00:00"
-    },
-    {
-      "title": "Medial prefrontal cortex serotonin input regulates cognitive flexibility in mice",
-      "url": "https://doi.org/10.1126/sciadv.ady5506",
-      "source": "OpenAlex",
-      "date": "2026-12-04",
-      "drug": "other",
-      "context": "neuroscience",
-      "summaries": {
-        "en": "Your brain's ability to switch gears and adapt to new situations? A lot of it comes down to serotonin doing precision work in a tiny area called the prefrontal cortex. Scientists discovered that serotonin doesn't just flood the brain with feel-good vibes—it sends carefully timed signals that help you shift strategies when the rules of the game change. This matters because it shows how a single chemical messenger orchestrates something as complex as mental flexibility.\n\nResearchers used advanced techniques to map these signals in mice performing a learning task, revealing a three-act pattern: a surge before you need to adapt, a dip when you get rewarded, and quietness after. When they switched this serotonin pathway on or off at exactly the right moment, they could boost or block the animals' ability to learn new rules. As psychedelics research increasingly focuses on how these substances reset rigid thinking patterns, understanding how serotonin naturally choreographs cognitive flexibility gives us a crucial roadmap—and hints at why psychedelics might help people get unstuck.",
-        "da": "Din hjernes evne til at skifte gear og tilpasse sig nye situationer? Meget af det handler om serotonin, der udfører præcisionsarbejde i et lille område kaldet præfrontal cortex. Forskere opdagede, at serotonin ikke bare oversvømmer hjernen med velbehag—det sender nøje tidsindstillede signaler, der hjælper dig med at skifte strategi, når spillets regler ændrer sig. Det betyder noget, fordi det viser, hvordan et enkelt kemisk signal orkestrerer noget så komplekst som mental fleksibilitet.\n\nForskere brugte avancerede teknikker til at kortlægge disse signaler hos mus, der udfører en læringsopgave, og de afslørede et trefaset mønster: en stigning før du skal tilpasse dig, et dyk når du får belønning, og stilhed efter. Da de tændte eller slukkede denne serotonin-vej på præcis det rigtige tidspunkt, kunne de booste eller blokere dyrenes evne til at lære nye regler. Eftersom psykedelika-forskningen i stigende grad fokuserer på, hvordan disse stoffer nulstiller stiv tænkning, giver forståelsen af, hvordan serotonin naturligt koreograferer kognitiv fleksibilitet, os en afgørende vejledning—og antydninger om, hvorfor psykedelika kan hjælpe mennesker med at komme ud af fastlåste mønstre."
-      },
-      "added_at": "2026-12-05T16:09:26.664681+00:00"
-    },
-    {
-      "title": "5-HT2A receptor and psychedelics: a trip through the mechanisms of action and therapeutic potential in mental disorders.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43132790/",
-      "source": "PubMed",
-      "date": "2026-Sep",
-      "drug": "other",
-      "context": "neuroscience",
-      "summaries": {
-        "en": "Scientists have pinpointed exactly how psychedelics work in the brain: they activate a specific serotonin receptor (5-HT2A) that sets off a cascade of changes in how we think, perceive, and feel. The exciting part? This same receptor also appears to rewire neural connections—giving the brain a chance to break old patterns. That's why researchers are increasingly convinced psychedelics could help people stuck in depression, anxiety, and other mental health conditions that resist traditional treatments.\n\nIn this new review, researchers mapped out what we know about this receptor and where it lives in the brain, connecting the dots between its activation and therapeutic potential. While the basic mechanism is becoming clearer, the real puzzle remains: exactly which brain circuits need to activate to produce healing? As psychedelic research accelerates worldwide, understanding these details isn't just academic—it's the key to developing smarter, more targeted treatments that could transform mental healthcare.",
-        "da": "Forskere har netop identificeret præcis, hvordan psykedelika virker i hjernen: de aktiverer en specifik serotoninreceptor (5-HT2A), der sætter gang i massive ændringer i, hvordan vi tænker, opfatter og føler. Det spændende? Denne samme receptor ser også ud til at genopbygge nerveforbindelser—hvilket giver hjernen en chance for at bryde gamle mønstre. Det er derfor, forskere i stigende grad er overbevist om, at psykedelika kunne hjælpe mennesker, der er fanget i depression, angst og andre psykiske tilstande, som modstår traditionel behandling.\n\nI denne nye oversigt kortlægger forskere, hvad vi ved om receptoren og hvor den befinder sig i hjernen, og forbinder prikkerne mellem dens aktivering og terapeutisk potentiale. Selvom den grundlæggende mekanisme bliver klarere, består det egentlige puslespil i at finde ud af præcis, hvilke hjernekredse der skal aktiveres for at skabe helbredelse? Efterhånden som psykedelikaforskningen accelererer verden over, er forståelse af disse detaljer ikke blot akademisk—det er nøglen til at udvikle smartere, mere målrettede behandlinger, der kunne transformere psykisk sundhedsvæsen."
-      },
-      "added_at": "2026-12-04T15:43:12.516925+00:00"
-    },
-    {
-      "title": "Esketamine ameliorates depression-associated cognitive impairment accompanied by restoration of prefrontal GABAergic-related molecular expression and neuroplasticity.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43132169/",
-      "source": "PubMed",
-      "date": "2026-Dec",
-      "drug": "ketamine",
-      "context": "neuroscience",
-      "summaries": {
-        "en": "Depression doesn't just make you sad—it can fog your thinking, damage your memory, and scramble your ability to connect socially. A new study found that esketamine, a psychedelic-adjacent compound, actually reversed this cognitive damage in depressed rats, restoring the brain's ability to form new connections and rewiring crucial neurotransmitter systems. Researchers used chronic stress and isolation to create depression-like symptoms, then tracked what happened at the molecular level when esketamine stepped in.\n\nThis fits into a growing picture: psychedelics aren't just mood-lifters, they're neuroplasticity boosters that can physically rebuild brains damaged by depression. As the field moves toward understanding exactly *how* these compounds work—not just that they work—studies like this one mapping the GABA system and synaptic healing are crucial. We're moving from 'it helps people feel better' to 'here's how it rewires the brain,' and that precision matters for the next generation of treatments.",
-        "da": "Depression gør ikke bare dig trist—det kan tåge din tankegang, beskadige din hukommelse og ødelægge din evne til at forbinde dig socialt med andre. Et nyt studie viste, at esketamin, en psykedelika-lignende forbindelse, faktisk vendte denne kognitive skade ved deprimerede rotter og genoprettede hjernens evne til at danne nye forbindelser og omstrukturere vigtige neurotransmitter-systemer. Forskerne brugte kronisk stress og isolation til at skabe depressionslignende symptomer og sporede derefter hvad der skete på molekylært niveau, når esketamin trådte til.\n\nDette passer ind i et voksende billede: psykedelika er ikke bare stemningsløftere, de er neuralplasticitetsmotorer, der fysisk kan genopbygge hjerner beskadiget af depression. Efterhånden som området bevæger sig mod at forstå præcis *hvordan* disse forbindelser virker—ikke blot at de virker—er studier som dette, der kortlægger GABA-systemet og synaptisk helbredelse, afgørende. Vi bevæger os fra 'det hjælper folk til at føle sig bedre' til 'sådan omstrukturerer det hjernen,' og den præcision betyder noget for næste generation af behandlinger."
-      },
-      "added_at": "2026-12-04T15:43:12.516925+00:00"
-    },
-    {
-      "title": "Repeated intravenous ketamine treatment and paired associative stimulation-related changes in TMS-evoked activity of the dorsolateral prefrontal cortex in treatment-resistant depression: A TMS-EEG study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43131784/",
-      "source": "PubMed",
-      "date": "2026-Nov",
-      "drug": "ketamine",
-      "context": "clinical-research",
-      "summaries": {
-        "en": "What if a few ketamine treatments could actually rewire how your brain responds to stimulation? New research shows that people with treatment-resistant depression who received ketamine had measurable changes in their brain's electrical activity—specifically in the prefrontal cortex, the region crucial for mood and decision-making. The ketamine group showed increased brain activity in response to paired stimulation, while the placebo group showed the opposite. Researchers used advanced brain imaging (TMS-EEG) to track these shifts in a controlled trial of 29 patients. While the study didn't yet link these changes directly to symptom improvement, it's an important piece of the puzzle: it reveals that ketamine doesn't just temporarily lift mood, it appears to alter the brain's fundamental wiring. As psychedelics research accelerates, understanding exactly how these compounds reshape neural circuits is key to developing better, more targeted treatments for depression.",
-        "da": "Hvad hvis nogle få ketamin-behandlinger faktisk kunne ombygge, hvordan din hjerne reagerer på stimulation? Ny forskning viser, at mennesker med behandlingsresistent depression, der fik ketamin, havde målbare ændringer i deres hjernes elektriske aktivitet—især i præfrontal cortex, det område der er afgørende for stemning og beslutningstagning. Ketamin-gruppen viste øget hjerneaktivitet som reaktion på parret stimulation, mens placebo-gruppen viste det modsatte. Forskere brugte avanceret hjernebilleddannelse (TMS-EEG) til at spore disse skift i en kontrolleret forsøg med 29 patienter. Selvom studiet endnu ikke direkte forbandt disse ændringer til symptomforbedringer, er det et vigtigt puslespilsbrik: det afslører, at ketamin ikke bare midlertidigt løfter stemningen, det synes at ændre hjernens grundlæggende struktur. Efterhånden som psykedelika-forskningen accelererer, er det afgørende at forstå præcis, hvordan disse stoffer omformer neurale kredsløb, for at udvikle bedre, mere målrettede behandlinger for depression."
-      },
-      "added_at": "2026-12-04T15:43:12.516925+00:00"
     }
   ]
 }
