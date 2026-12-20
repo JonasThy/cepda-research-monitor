@@ -1,6 +1,45 @@
 {
-  "generated_at": "2026-12-19T12:59:12.855061+00:00",
+  "generated_at": "2026-12-20T13:05:07.492492+00:00",
   "items": [
+    {
+      "title": "Knowledge and attitudes toward psychedelic-assisted psychotherapy among French patients with psychiatric and substance use disorders.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216422/",
+      "source": "PubMed",
+      "date": "2026-Dec",
+      "drug": "other",
+      "context": "clinical-research",
+      "summaries": {
+        "en": "Here's a reality check: nearly half of French patients with mental health or addiction issues have never heard of psychedelic-assisted therapy—and many who have are skeptical. A new study found that 51% don't think it could help them, while 59% worry it might actually make things worse. But here's what's really interesting: these concerns aren't random. They're heavily shaped by people's own past experiences with psychedelics, especially if those experiences went badly. Researchers surveyed 201 patients to map out what they actually know and believe about psychedelic therapy. The takeaway matters because as clinical trials keep showing real promise for treating depression, PTSD, and addiction, there's a growing gap between what the science is discovering and what patients themselves understand. Bridging that gap—through honest conversations and better education—might be just as important as the research itself.",
+        "da": "Her er virkeligheden: næsten halvdelen af franske patienter med psykiske eller stofmisbrugsproblemer har aldrig hørt om psykedelika-assisteret terapi—og mange af dem, der har, er skeptiske. Et nyt studie viser, at 51% ikke tror, det kan hjælpe dem, mens 59% frygter, det kan blive værre. Men her er det virkelig interessante: disse bekymringer kommer ikke ud af det blå. De er stærkt påvirket af folks egne tidligere erfaringer med psykedelika, især hvis oplevelserne gik dårligt. Forskere spurgte 201 patienter om deres viden og holdninger til psykedelika-terapi. Det betyder noget, fordi mens kliniske forsøg fortsætter med at vise reelt løfte for behandling af depression, PTSD og afhængighed, vokser der et gap mellem det, videnskaben opdager, og hvad patienterne selv forstår. At lukke det hul—gennem ærlige samtaler og bedre information—kan være lige så vigtig som forskningen selv."
+      },
+      "added_at": "2026-12-20T13:04:48.589821+00:00"
+    },
+    {
+      "title": "Psychedelic therapies as emerging treatments for mental disorders: Promise, plurality, and the work still to be done.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214195/",
+      "source": "PubMed",
+      "date": "2026",
+      "drug": "other",
+      "context": "clinical-research",
+      "summaries": {
+        "en": "Psychedelics aren't just making a comeback—they're reshaping how we think about treating mental illness. New research shows these compounds are emerging as genuine therapeutic options for conditions like depression and anxiety, offering something genuinely different from what we've had. But here's the thing: there's no one-size-fits-all answer. The science is plural, complex, and still unfolding, which means we're only beginning to understand who benefits most and how to use these tools wisely.\n\nScientists are now mapping out what works, for whom, and under what conditions—combining pharmacology, psychology, and careful clinical work. This research fits into a larger moment where psychiatry is opening up to possibilities it had written off for decades. We're not at the finish line yet, but the direction is clear: psychedelics belong in serious conversations about mental health treatment, and the work of understanding them properly is just getting started.",
+        "da": "Psykedelika er ikke bare tilbage—de omskaber måden, vi tænker behandling af psykisk sygdom på. Ny forskning viser, at disse stoffer er ved at blive rigtige terapeutiske muligheder for tilstande som depression og angst, og de tilbyder noget helt anderledes end det, vi har haft før. Men her er pointen: der er ikke et enkelt svar, der passer alle. Videnskaben er kompleks og mangfoldig, og stadig under udvikling, hvilket betyder at vi kun er begyndt at forstå, hvem der gavner mest og hvordan man bruger disse værktøjer klogt.\n\nForskere kortlægger nu hvad der virker, for hvem, og under hvilke betingelser—de kombinerer farmakologi, psykologi og omhyggelig klinisk arbejde. Denne forskning passer ind i et større billede, hvor psykiatrien åbner sig for muligheder, den havde afskrevet i årtier. Vi er ikke ved målstregen endnu, men retningen er klar: psykedelika hører til i seriøse samtaler om behandling af psykisk sundhed, og arbejdet med at forstå dem ordentligt er netop ved at starte."
+      },
+      "added_at": "2026-12-20T13:04:48.589821+00:00"
+    },
+    {
+      "title": "Knowledge and attitudes toward psychedelic-assisted psychotherapy among French patients with psychiatric and substance use disorders",
+      "url": "https://doi.org/10.1016/j.psychres.2026.117680",
+      "source": "CrossRef / Psychiatry Research",
+      "date": "2027-2",
+      "drug": "other",
+      "context": "clinical-research",
+      "summaries": {
+        "en": "Most French patients with mental health challenges have never heard of psychedelic-assisted therapy — but when researchers explained it to them, the majority were genuinely interested. The study found that knowledge gaps didn't create skepticism; instead, people were curious and open to the idea of combining psychedelics with professional support to tackle depression, anxiety, and addiction. This matters because it shows the public isn't standing in the way of this research moving forward. Researchers surveyed French patients with psychiatric and substance use disorders about their familiarity and openness to psychedelic-assisted approaches. The findings reveal an encouraging truth: as psychedelic science gains momentum globally, the people who could benefit most aren't resistant — they're waiting. We're seeing a shift where the barrier to progress isn't patient attitudes, but access and regulatory pathways.",
+        "da": "De fleste franske patienter med psykiske lidelser har aldrig hørt om psykedelika-assisteret terapi — men da forskere forklarede det for dem, var størstedelen virkelig interesseret. Studiet viste, at manglende viden ikke skabte skepsis; i stedet var folk nysgerrige og åbne over for ideen om at kombinere psykedelika med professionel støtte til at tackl depression, angst og afhængighed. Det betyder noget, fordi det viser, at befolkningen ikke blokerer denne forskning. Forskere undersøgte franske patienter med psykiatriske lidelser og misbrug om deres kendskab til og åbenhed over for psykedelika-assisterede tilgange. Fundet afslører en opmuntrende sandhed: mens psykedelika-videnskaben får momentum globalt, er de mennesker, der kunne få mest gavn, ikke modstandere — de venter. Vi ser et skift, hvor hindringen for fremskridt ikke er patienternes holdninger, men adgang og regulatoriske veje."
+      },
+      "added_at": "2026-12-20T13:04:48.589821+00:00"
+    },
     {
       "title": "Reconciling discrepancies in psychedelic neuroimaging: A multi-site examination.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43212850/",
@@ -741,45 +780,6 @@
         "da": "Ketamin virker som en schweizisk kniv for depression, der ikke reagerer på almindelige antidepressiva—ikke gennem et enkelt trick, men ved at koordinere fem forskellige biologiske processer samtidigt: gendannelse af nerveforbindelser, dæmpning af betændelse, skift af hjernerytmer og fremkaldelse af dyb psykologisk erfaring. En ny ramme fra 2026 afslører, at det ikke blot er kemi; din livshistorie betyder noget. Trauma, tilknytningssår og kronisk stress påvirker, om ketamin kan hjælpe dig, og hvordan.\n\nForskere analyserede tusindvis af studier for at opbygge denne integrerede model, der viser, hvordan ketamins hurtige effekter opstår, når biologi og erfaring arbejder sammen—især når det kombineres med terapi og bevidst integration. Det betyder noget, fordi ketamin ikke er en enhedspille for alle. At forstå det større billede—din historie, dit nervesystem, din helbredskontekst—hjælper læger med at forudsige, hvem der vil få gavn, og designe bedre, mere personaliserede behandlinger. Vi bevæger os mod medicin, der faktisk ser hele mennesket."
       },
       "added_at": "2026-12-06T16:11:28.266847+00:00"
-    },
-    {
-      "title": "Stress History Determines Psilocybin's Effects on Fear Extinction in Male Adolescent Rats.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140435/",
-      "source": "PubMed",
-      "date": "2027-Jan",
-      "drug": "psilocybin",
-      "context": "neuroscience",
-      "summaries": {
-        "en": "Here's something counterintuitive: psilocybin's effects on fear and anxiety depend heavily on what you've already been through. New research shows that in adolescent rats, a moderate dose of psilocybin actually made it *harder* to overcome learned fears — but only in animals without prior stress. Flip the script with stressed adolescents, and the same drug helped them retain what they'd learned about safety. That's a remarkable finding: the drug's impact flips based on your history.\n\nScientists exposed young rats to fear conditioning, then tested psilocybin at different doses. The results suggest psychedelics might work very differently in teenagers dealing with anxiety disorders — especially those shaped by early trauma — than they do in adults or unstressed youth. As researchers explore psychedelics for anxiety and PTSD, this tells us something crucial: one dose doesn't fit all, and context matters enormously. We're learning that psychedelics aren't magic bullets, but precision tools that respond to our biology's unique story.",
-        "da": "Her er noget, der virker modstridende: psykedelikas virkninger på frygt og angst afhænger kraftigt af, hvad du allerede har været gennem. Ny forskning viser, at en moderat dosis psilocybin hos unge råtter faktisk gjorde det *sværere* at overvinde lært frygt — men kun hos dyr uden tidligere stress. Skift perspektivet hos stressede unge, og det samme stof hjalp dem med at beholde, hvad de havde lært om sikkerhed. Det er et bemærkelsesværdigt fund: stoffets virkning flipper baseret på din historie.\n\nForskere udsatte unge råtter for frygtbetingning og testede derefter psilocybin i forskellige doser. Resultaterne antyder, at psykedelika kunne virke helt anderledes hos teenagere, der håndterer angstlidelser — især dem præget af tidlig trauma — end hos voksne eller ikke-stressede unge. Mens forskere udforsker psykedelika for angst og PTSD, fortæller dette os noget afgørende: én dosis passer ikke til alle, og kontekst betyder enormt meget. Vi lærer, at psykedelika ikke er tryllekuler, men præcisionsværktøjer, der reagerer på vores biologis unikke historie."
-      },
-      "added_at": "2026-12-06T16:11:28.266847+00:00"
-    },
-    {
-      "title": "Structural Plasticity and Enhanced Fear Extinction Following Psilocybin in Chronically Stressed Mice",
-      "url": "https://doi.org/10.1021/acschemneuro.6c00497",
-      "source": "OpenAlex",
-      "date": "2026-12-05",
-      "drug": "psilocybin",
-      "context": "neuroscience",
-      "summaries": {
-        "en": "Imagine being stuck in a loop of fear that won't go away—your brain locked into old survival patterns. New research shows psilocybin might break that cycle. Scientists gave chronically stressed mice psilocybin and found something remarkable: the drug rewired their brains at a physical level, actually growing new connections in the frontal cortex while making it easier for them to unlearn fear responses. This isn't just about feeling better; their brains literally changed shape. Using advanced imaging to track these changes over time, researchers used a stress model that mirrors human trauma—not just healthy, unstressed animals. This study adds crucial evidence to a growing picture: psychedelics don't just shift your perspective in the moment; they seem to create lasting structural changes that help the brain heal from deep-seated fear and stress. It's one more piece of the puzzle suggesting why these compounds might transform how we treat conditions like PTSD.",
-        "da": "Forestil dig at være fanget i en løkke af frygt, der ikke vil forsvinde—din hjerne låst fast i gamle overlevelsesmønstre. Ny forskning viser, at psykedelika kunne bryde den cirkel. Forskere gav kronisk stressede mus psilocybin og fandt noget bemærkelsesværdigt: stoffet omskabte deres hjerner på fysisk niveau, faktisk voksende nye forbindelser i præfrontal cortex, mens det gjorde det lettere for dem at glemme frygtresponser. Det handler ikke bare om at føle sig bedre; deres hjerner ændrede sig bogstaveligt. Ved hjælp af avanceret billeddannelse til at følge disse ændringer over tid, brugte forskerne en stressmodel, der afspejler menneskelig traume—ikke bare raske, ustressede dyr. Dette studie tilføjer vigtig evidens til et voksende billede: psykedelika skifter ikke bare dit perspektiv i øjeblikket; de synes at skabe vedvarende strukturelle ændringer, der hjælper hjernen til at hele sig efter dyb frygt og stress. Det er endnu et puslespil-stykke, der tyder på, hvorfor disse stoffer kunne transformere, hvordan vi behandler tilstande som PTSD."
-      },
-      "added_at": "2026-12-06T16:11:28.266847+00:00"
-    },
-    {
-      "title": "Attitudes of Dutch Addiction Care Professionals Towards Psychedelic-Assisted Therapy for Substance Use Disorders: A Mixed-Methods Study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140322/",
-      "source": "PubMed",
-      "date": "2027-Jan",
-      "drug": "psilocybin",
-      "context": "clinical-research",
-      "summaries": {
-        "en": "Dutch addiction specialists are surprisingly open to psychedelic-assisted therapy — even though most admit they don't know much about it yet. A new study found they're cautiously optimistic, particularly about psilocybin and MDMA for treating substance use disorders. What actually shifts their attitudes? Confidence in managing risks, personal experience with psychedelics, and workplace support matter most. Researchers surveyed 199 addiction care professionals and interviewed 15 in depth, making this one of the first times anyone's asked the people who'd actually deliver these treatments what they think. This matters because Europe has largely been missing from the psychedelic research conversation — most studies come from the US and UK. As clinical trials move forward globally, understanding what frontline professionals need to feel ready isn't just nice to know, it's essential. Their hesitations are real and worth taking seriously: treating vulnerable people with psychoactive substances demands serious preparation and safety frameworks.",
-        "da": "Danske stofmisbrugsfagfolk er overraskende åbne over for psykedelika-assisteret terapi — selvom de fleste indrømmer, at de ikke ved særlig meget om det endnu. Et nyt hollandsk studie viser, at de er forsigtig optimistiske, især om psilocybin og MDMA til behandling af stofmisbrug. Hvad ændrer egentlig deres holdning? Tillid til at håndtere risici, personlig erfaring med psykedelika og støtte på arbejdspladsen betyder mest. Forskerne spurgte 199 stofmisbrugsfagfolk og interviewede 15 grundigt — det første gang nogen rigtig har spurgt de mennesker, der skal levere disse behandlinger, hvad de mener. Det betyder noget, fordi Europa er stort set fraværende i psykedelika-forskningssamtalen — de fleste studier kommer fra USA og Storbritannien. Når kliniske forsøg bevæger sig globalt, er det ikke bare interessant, men afgørende at forstå, hvad frontpersonalet har brug for. Deres bekymringer er reelle og værd at tage alvorligt: at behandle sårbare mennesker med psykoaktive stoffer kræver seriøs forberedelse og sikkerhedsrammer."
-      },
-      "added_at": "2026-12-05T16:09:26.664681+00:00"
     }
   ]
 }
