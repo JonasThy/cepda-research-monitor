@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-21T16:41:37.572678+00:00",
+  "generated_at": "2026-12-22T14:50:09.441580+00:00",
   "items": [
+    {
+      "title": "A complex intervention perspective on psychedelic-assisted psychotherapy: the role of music.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43224017/",
+      "source": "PubMed",
+      "date": "2026-Sep",
+      "drug": "other",
+      "context": "clinical-research",
+      "summaries": {
+        "en": "Ever wonder why music is playing during psychedelic therapy sessions? New research shows it's not just background noise—it's actively shaping your brain's response to the experience. Music influences how psychedelics work at a neurological level, making it one of the most important factors in whether therapy actually helps. Scientists reviewed how this happens in psychedelic-assisted psychotherapy, and here's the catch: almost every session uses music, yet we barely study it properly. The challenge? Music is incredibly complex—there's no one-size-fits-all playlist, so researchers face a puzzle when trying to standardize and measure its effects. This fits into a bigger shift in psychedelic science: understanding that therapy isn't just about the drug itself, but the entire symphony of elements—including sound—that work together to create healing.",
+        "da": "Har du nogensinde undret dig over, hvorfor der spilles musik under psykedelika-assisteret terapi? Ny forskning viser, at det ikke bare er baggrundsstøj—det påvirker aktivt, hvordan din hjerne reagerer på oplevelsen. Musik influerer på, hvordan psykedelika virker på neurologisk niveau, hvilket gør den til en af de vigtigste faktorer for, om therapien faktisk hjælper. Forskere gennemgik, hvordan dette foregår i psykedelika-assisteret psykoterapy, og her er kernen: næsten hver session bruger musik, men vi studerer det knapt nok ordentligt. Udfordringen? Musik er utroligt kompleks—der er ingen en-størrelse-passer-alle-playlist, så forskere står over for et puslespil, når de skal standardisere og måle dens effekter. Dette passer ind i et større skift inden for psykedelika-videnskab: forståelsen af, at terapi ikke handler om medicinen alene, men hele symfonien af elementer—inklusive lyd—som arbejder sammen for at skabe helbredelse."
+      },
+      "added_at": "2026-12-22T14:50:03.442457+00:00"
+    },
     {
       "title": "Six-month remission of functional seizures after self-administration of a product presumed to contain psilocybin with psychological support: a case report",
       "url": "https://doi.org/10.24054/cbs.v5i1.4764",
@@ -765,19 +778,6 @@
       "summaries": {
         "en": "Your brain is stuck in negativity mode, and your sleep is suffering because of it. New research suggests psychedelics might break this vicious cycle by helping your brain reprocess emotions during sleep — literally recalibrating what feels threatening and what doesn't. Scientists reviewed decades of evidence showing how negativity bias and poor sleep feed each other, keeping depression locked in place. Most treatments don't address this directly, which is why they often fall short. This study proposes that psychedelics work partly by enhancing the brain's natural overnight emotional reset, potentially unlocking real relief where conventional approaches stall.",
         "da": "Din hjerne sidder fast i negativitetsmodus, og din søvn lider under det. Ny forskning tyder på, at psykedelika kunne bryde denne onde cirkel ved at hjælpe din hjerne med at genbehandle følelser under søvn — bogstaveligt talt kalibrere hvad der føles truende og hvad der ikke gør. Forskere analyserede årtiers beviser for, hvordan negativitetsbias og dårlig søvn nærer hinanden og holder depression låst på plads. De fleste behandlinger adresserer ikke dette direkte, hvilket er grunden til, at de ofte kommer til kort. Denne undersøgelse foreslår, at psykedelika virker delvist ved at styrke hjernens naturlige natkalibrering af følelser — potentielt oplåsende real lindring hvor traditionelle tilgange staller."
-      },
-      "added_at": "2026-12-06T16:11:28.266847+00:00"
-    },
-    {
-      "title": "Structural Plasticity and Enhanced Fear Extinction Following Psilocybin in Chronically Stressed Mice.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43142747/",
-      "source": "PubMed",
-      "date": "2026-Dec",
-      "drug": "psilocybin",
-      "context": "neuroscience",
-      "summaries": {
-        "en": "What if a single dose could rewire your brain's response to fear? New research shows that psilocybin—the active ingredient in magic mushrooms—physically changes the structure of brain cells in stressed animals, making them better at letting go of learned fears. Scientists used advanced imaging to watch this happen in real time: psilocybin increased the number of dendritic spines (tiny connection points) in the prefrontal cortex, the brain region that handles fear and emotion. This matters because chronic stress usually makes us worse at moving past scary memories—but psilocybin seemed to flip that script. The team studied mice under long-term stress, not just healthy animals, which makes this finding more relevant to real human struggles. This work adds a crucial piece to the puzzle: psychedelics don't just create a trip, they appear to reshape the physical architecture of our brains in ways that could help us process trauma and fear more effectively. As research moves toward clinical trials, studies like this show exactly *why* neuroscientists are excited about psychedelics as potential tools for anxiety, PTSD, and depression.",
-        "da": "Hvad hvis en enkelt dosis kunne omskrive din hjernes reaktion på frygt? Ny forskning viser, at psilocybin – det aktive stof i magiske svampe – fysisk ændrer strukturen af hjerneceller hos stressede dyr, så de bliver bedre til at slippe løs af lærte frygtreaktioner. Forskere brugte avanceret scanning til at se det ske i realtid: psilocybin øgede antallet af dendrittiske torne (små forbindelsespunkter) i præfrontal cortex, det hjerneomdel der håndterer frygt og følelser. Det betyder noget, fordi kronisk stress normalt gør os dårligere til at komme videre fra skræmmende minder—men psilocybin syntes at vende det om. Holdet studerede mus under langvarig stress, ikke bare raske dyr, hvilket gør fundet mere relevant for rigtige menneskelige kampe. Dette arbejde tilføjer en vigtig brik til puslespillet: psykedelika skaber ikke bare et trip, de ser ud til at omforme den fysiske arkitektur i vores hjerner på måder, der kunne hjælpe os med at behandle trauma og frygt mere effektivt. Efterhånden som forskningen bevæger sig mod kliniske forsøg, viser studier som dette præcis *hvorfor* neuroforskere er begejstrede for psykedelika som potentielle værktøjer mod angst, PTSD og depression."
       },
       "added_at": "2026-12-06T16:11:28.266847+00:00"
     }
