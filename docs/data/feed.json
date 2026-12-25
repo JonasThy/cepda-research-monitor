@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-24T14:41:48.971369+00:00",
+  "generated_at": "2026-12-25T14:34:00.611219+00:00",
   "items": [
+    {
+      "title": "Longitudinal behavioral responses to ketamine, methionine, and Lactobacillus rhamnosus GG in a zebrafish model of schizophrenia-relevant mechanisms.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43239667/",
+      "source": "PubMed",
+      "date": "2027-Feb",
+      "drug": "ketamine",
+      "context": "neuroscience",
+      "summaries": {
+        "en": "Scientists just discovered something fascinating: ketamine produces measurable behavioral changes in zebrafish that mirror aspects of schizophrenia, and these effects unfold over time in predictable ways. What's striking is how quickly the fish responded—within just one day, higher doses of ketamine shifted their social behavior. This matters because it gives us a concrete biological model to study how psychedelics and related compounds affect the brain systems involved in conditions like schizophrenia.\n\nResearchers tracked fish behavior daily for a week as they received ketamine, methionine, or a probiotic strain called Lactobacillus rhamnosus alongside these compounds. The goal was to understand glutamate dysfunction and the emerging idea that gut bacteria might influence brain health—two key players in schizophrenia. While the probiotic didn't modify ketamine's effects in this study, the work opens doors: we're now mapping how psychedelics interact with the brain's core chemistry, one behavioral pattern at a time, using simple animal models that let us see what's actually happening.",
+        "da": "Videnskabsfolk har lige opdaget noget fascinerende: ketamin forårsager målbare adfærdsændringer hos fisk, der afspejler aspekter af skizofreni, og disse effekter udfolder sig over tid på forudsigelige måder. Det slående er, hvor hurtigt fiskene reagerede—inden for blot en dag skiftede højere doser ketamin deres sociale adfærd. Det betyder noget, fordi det giver os en konkret biologisk model til at studere, hvordan psykedelika og beslægtede stoffer påvirker hjernens systemer involveret i tilstande som skizofreni.\n\nForskere sporede fisks adfærd dagligt i en uge, mens de modtog ketamin, methionin eller en bakteriestamme kaldet Lactobacillus rhamnosus sammen med disse stoffer. Målet var at forstå glutamat-dysfunktion og den spirende idé om, at tarmbakterier kunne påvirke hjernens sundhed—to nøglespillere i skizofreni. Selvom probiotikummet ikke modificerede ketamins effekter i denne undersøgelse, åbner arbejdet døre: vi kortlægger nu, hvordan psykedelika interagerer med hjernens kernekemi, ét adfærdsmønster ad gangen, ved hjælp af simple dyremodeller, der lader os se, hvad der faktisk sker."
+      },
+      "added_at": "2026-12-25T14:33:47.417043+00:00"
+    },
+    {
+      "title": "Affective instability and the pharmacology of neuronal self-regulation in bipolar disorder.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240782/",
+      "source": "PubMed",
+      "date": "2026-Dec",
+      "drug": "ketamine",
+      "context": "clinical-research",
+      "summaries": {
+        "en": "Bipolar disorder can feel like your brain's emotional thermostat is broken—moods swing wildly, depression and mania blend together, and treatments that worked last year suddenly don't. A new review digs into the neuroscience behind why this happens, exploring how our neurons regulate themselves and what goes wrong. The research suggests that combining different medications—like lithium with lamotrigine or adding ketamine—might help when single treatments fail, because different drugs target different parts of the brain's mood system. This matters now because psychedelics like psilocybin are entering clinical trials for mood disorders, and understanding how the brain's self-regulation works could help researchers figure out how psychedelics fit into this bigger treatment picture—not as replacements, but as complements to existing approaches.",
+        "da": "Bipolar lidelse er som at have et brudt følelsesthermostat i hjernen—humøret svinger vildt, depression og mani blandes sammen, og behandlinger der virkede sidste år gør det pludselig ikke. Et nyt review graver ned i neurovidenskaben bag hvorfor dette sker, og udforsker hvordan vores neuroner regulerer sig selv og hvad der går galt. Forskningen antyder at kombinering af forskellige lægemidler—som lithium med lamotrigin eller tilføjelse af ketamin—kunne hjælpe når enkeltstående behandlinger fejler, fordi forskellige stoffer målretter forskellige dele af hjernens humoørsystem. Det betyder noget nu fordi psykedelika som psilocybin træder ind i kliniske forsøg for stemningstilstande, og forståelse af hvordan hjernens selvregulering virker kunne hjælpe forskere med at finde ud af hvordan psykedelika passer ind i det større behandlingsbillede—ikke som erstatninger, men som supplement til eksisterende tilgange."
+      },
+      "added_at": "2026-12-25T14:33:47.417043+00:00"
+    },
     {
       "title": "Maintenance and therapeutic benefits following ketamine-assisted therapy in adults with depressive disorders: A scoping review.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43234226/",
@@ -754,32 +780,6 @@
         "da": "Oregon har nu givet os det første rigtige billede af legale psykedelika-tjenester i praksis — og dataene fortæller os noget vigtigt om, hvem der søger disse behandlinger, og hvorfor. Fra januar til juni 2026 har Oregons psykedelika-program afsløret mønstre i klientmotivationer, produktvalg og sikkerhed, der går langt ud over det, vi kan lære i et laboratorium. Dette er den rolige, smukke realitet af psykedelika, der bevæger sig fra forskning ind i menneskers faktiske liv. Forskere sporede alt fra salgstal til de praktikere, der former dette nye felt, og skabte et sjældent vindue ind i, hvordan legale psykedelika-tjenester reelt fungerer på jorden. Efterhånden som flere steder kigger mod deres eget psykedelika-program, bliver Oregons data fra den virkelige verden blueprinten — der viser os, hvad der virker, hvad der overrasker os, og hvor feltet virkelig er på vej hen."
       },
       "added_at": "2026-12-10T23:47:40.180206+00:00"
-    },
-    {
-      "title": "Overview on Psychedelics: Efficacy and Underlying Mechanisms.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43155467/",
-      "source": "PubMed",
-      "date": "2026-Dec",
-      "drug": "other",
-      "context": "clinical-research",
-      "summaries": {
-        "en": "After decades of silence, psychedelics like psilocybin and LSD are making a serious comeback in psychiatry—and the evidence is turning heads. Researchers are seeing real promise for treating depression, anxiety, and other mental health conditions that have resisted traditional treatments. What's remarkable is how fast things are moving: major clinical trials keep hitting milestones, government funding is flowing in, and regulators are actually taking this seriously. So what changed? Scientists are finally understanding *how* these substances work in the brain—it's not magic, it's neuroscience—and that's opening doors that stayed locked for 50 years.",
-        "da": "Efter årtier af stilstand er psykedelika som psilocybin og LSD tilbage i psykiatrien—og resultaterne vækker stor opmærksomhed. Forskere finder lovende effekter mod depression, angst og andre psykiske tilstande, som traditionelle behandlinger ikke har kunnet hjælpe. Det virkelig bemærkelsesværdige er hvor hurtigt det går: vigtige kliniske forsøg rapporterer resultater løbende, regeringsfinansiering strømmer ind, og myndighederne tager det seriøst. Hvad skete der? Forskerne forstår endelig *hvordan* disse stoffer virker i hjernen—det er ikke magi, det er neurovidenskab—og det åbner døre som har været låst i 50 år."
-      },
-      "added_at": "2026-12-09T22:09:23.436762+00:00"
-    },
-    {
-      "title": "Simulated 5-HT2A receptor activation accounts for the high complexity of brain activity during psychedelic states",
-      "url": "https://doi.org/10.1038/s41598-026-67805-2",
-      "source": "OpenAlex",
-      "date": "2026-12-08",
-      "drug": "other",
-      "context": "neuroscience",
-      "summaries": {
-        "en": "Scientists have cracked a key puzzle about how psychedelics like LSD and psilocybin scramble our brains. When these compounds activate a specific serotonin receptor (5-HT2A), they trigger a cascade of changes that makes brain activity more chaotic and complex—your neural firing rates spike, certain brain rhythms fade, and overall the system becomes less coordinated. The researchers built a detailed computer model that simulates these effects across multiple scales, from individual neurons to whole-brain networks, and it accurately predicted what actually happens in people's brains during psychedelic trips. What's really interesting is that while spontaneous brain activity becomes more complex, another measure called perturbational complexity stays remarkably stable—suggesting psychedelics create a very specific kind of altered state rather than just breaking the brain's normal organisation. This work fills in crucial mechanical details about how psychedelics work at the molecular level, bringing us closer to understanding both the subjective effects people experience and their potential therapeutic promise.",
-        "da": "Forskere har løst et afgørende mysterium om, hvordan psykedelika som LSD og psilocybin ændrer vores hjerner. Når disse stoffer aktiverer en bestemt serotoninreceptor (5-HT2A), udløser de en kaskade af ændringer, der gør hjerneaktiviteten mere kaotisk og kompleks—dine neuroners fyringsfrekvens stiger, visse hjernebølger forsvinder, og systemet bliver mindre koordineret. Forskerne byggede en detaljeret computermodel, der simulerer disse effekter på flere niveauer, fra enkelte neuroner til hele hjernen, og den forudsagde præcist, hvad der sker i menneskers hjerner under psykedeliske oplevelser. Det virkelig interessante er, at mens spontan hjerneaktivitet bliver mere kompleks, forbliver en anden måling kaldet perturbational complexity bemærkelsesværdig stabil—hvilket tyder på, at psykedelika skaber en særlig type forandret tilstand i stedet for blot at ødelægge hjernens normale organisation. Dette arbejde udfylder vigtige mekaniske detaljer om, hvordan psykedelika virker på molekylært niveau, og bringer os tættere på at forstå både de subjektive effekter, som mennesker oplever, og deres potentielle terapeutiske løfte."
-      },
-      "added_at": "2026-12-09T22:09:23.436762+00:00"
     }
   ]
 }
