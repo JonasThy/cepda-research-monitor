@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-26T13:59:10.646571+00:00",
+  "generated_at": "2026-12-27T14:16:23.811539+00:00",
   "items": [
+    {
+      "title": "Orientation coding rubric and per-subject reasoning — supplementary materials for \"The Second Stage\" (Bryant, 2026)",
+      "url": "https://doi.org/10.5281/zenodo.25643157",
+      "source": "OpenAlex",
+      "date": "2026-12-26",
+      "drug": "psilocybin",
+      "context": "clinical-research",
+      "summaries": {
+        "en": "New research is mapping exactly what changes in how people see themselves and their place in the world during psilocybin-assisted therapy — and it turns out this shift in perspective might be key to why the treatment actually works. Scientists developed a detailed framework to measure these shifts across eight dimensions, tracking what happens in people's minds during and after their sessions. This is early-stage work with a small group, so the real test comes next: does this framework hold up when applied to completely new data? What's exciting is that we're moving beyond just asking \"did people feel better?\" to understanding the actual mechanics of transformation — how psychedelics help rewire the way we relate to ourselves and our problems.",
+        "da": "Ny forskning kortlægger præcis, hvad der ændrer sig i, hvordan mennesker ser sig selv og deres plads i verden under psykadelika-assisteret terapi — og det ser ud til, at dette skift i perspektiv kunne være nøglen til, hvorfor behandlingen virker. Forskere har udviklet en detaljeret ramme til at måle disse skift på tværs af otte dimensioner og sporet, hvad der sker i menneskers sind under og efter deres sessioner. Dette er tidligt arbejde med en lille gruppe, så den rigtige test kommer næste gang: holder dette framework stand, når det anvendes på helt nye data? Det spændende er, at vi bevæger os ud over blot at spørge \"følte folk sig bedre?\" til at forstå den faktiske mekanik bag forandring — hvordan psykadelika hjælper med at omstille den måde, vi forholder os til os selv og vores problemer på."
+      },
+      "added_at": "2026-12-27T14:16:18.294542+00:00"
+    },
     {
       "title": "Longitudinal behavioral responses to ketamine, methionine, and Lactobacillus rhamnosus GG in a zebrafish model of schizophrenia-relevant mechanisms.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43239667/",
@@ -765,19 +778,6 @@
       "summaries": {
         "en": "A major milestone just happened: esketamine (Spravato) became the first ketamine-based drug approved by the US FDA as a standalone treatment for treatment-resistant depression. That's huge—it means people who've tried multiple antidepressants without relief now have a genuinely new option. But here's the honest part: scientists are asking whether esketamine is actually better than regular ketamine, or if we're paying premium prices for something equivalent. The research shows esketamine works, especially for severe depression and suicidal thoughts, but the bigger question lingers—why develop the pricier version if the cheaper one does the same job? As psychedelics move toward mainstream medicine, this case reminds us that innovation and access need to walk hand in hand.",
         "da": "Et stort gennembrud er lige sket: esketamin (Spravato) blev det første ketaminbaserede lægemiddel godkendt af det amerikanske FDA som selvstændig behandling for behandlingsresistent depression. Det er enormt—det betyder, at mennesker, som har prøvet flere antidepressiva uden resultat, nu har en virkelig ny mulighed. Men her er den ærlige del: forskere spørger, om esketamin faktisk er bedre end almindeligt ketamin, eller om vi betaler præmium for noget tilsvarende. Forskningen viser, at esketamin virker, især ved alvorlig depression og selvmordstanker, men det større spørgsmål hænger i luften—hvorfor udvikle den dyrere version, hvis den billigere gør det samme? Når psykedelika bevæger sig mod mainstream-medicin, minder denne sag os om, at innovation og tilgængelighed skal gå hånd i hånd."
-      },
-      "added_at": "2026-12-10T23:47:40.180206+00:00"
-    },
-    {
-      "title": "Q2 2026: Oregon Psilocybin Services Update",
-      "url": "https://psychedelicalpha.com/news/q2-2026-oregon-psilocybin-services-update/",
-      "source": "Psychedelic Alpha",
-      "date": "Thu, 10 De",
-      "drug": "psilocybin",
-      "context": "policy",
-      "summaries": {
-        "en": "Oregon just gave us our first real-world snapshot of legal psilocybin services in action — and the data is telling us something important about who's actually seeking out these treatments and why. From January to June 2026, Oregon's psilocybin program has revealed patterns in client motivations, product preferences, and safety outcomes that go way beyond what we could learn in a lab. This is the messy, beautiful reality of psychedelics moving from research into people's actual lives. Researchers tracked everything from sales figures to the practitioners shaping this new field, creating a rare window into how legal psychedelic services actually work on the ground. As more places look toward their own psilocybin programs, Oregon's real-world data is becoming the blueprint — showing us what works, what surprises us, and where the field is genuinely heading next.",
-        "da": "Oregon har nu givet os det første rigtige billede af legale psykedelika-tjenester i praksis — og dataene fortæller os noget vigtigt om, hvem der søger disse behandlinger, og hvorfor. Fra januar til juni 2026 har Oregons psykedelika-program afsløret mønstre i klientmotivationer, produktvalg og sikkerhed, der går langt ud over det, vi kan lære i et laboratorium. Dette er den rolige, smukke realitet af psykedelika, der bevæger sig fra forskning ind i menneskers faktiske liv. Forskere sporede alt fra salgstal til de praktikere, der former dette nye felt, og skabte et sjældent vindue ind i, hvordan legale psykedelika-tjenester reelt fungerer på jorden. Efterhånden som flere steder kigger mod deres eget psykedelika-program, bliver Oregons data fra den virkelige verden blueprinten — der viser os, hvad der virker, hvad der overrasker os, og hvor feltet virkelig er på vej hen."
       },
       "added_at": "2026-12-10T23:47:40.180206+00:00"
     }
