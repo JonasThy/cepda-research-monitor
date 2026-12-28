@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-27T14:16:23.811539+00:00",
+  "generated_at": "2026-12-28T17:32:27.565522+00:00",
   "items": [
+    {
+      "title": "Богословское осмысление концепции фармакологического улучшения нравственности",
+      "url": "https://doi.org/10.24412/cl-37569-2026-124-135",
+      "source": "OpenAlex",
+      "date": "2026-12-27",
+      "drug": "psilocybin",
+      "context": "anthropology",
+      "summaries": {
+        "en": "What if a single experience could genuinely shift how moral and ethical you are? A landmark 1962 study—the famous \"Good Friday Experiment\"—explored whether psychedelics could spark deep spiritual experiences that reshape people's values and behavior. Researchers used a psychoactive substance to intentionally induce mystical states, betting that profound spiritual encounters might lead to lasting moral transformation. Now scientists and theologians are seriously examining whether pharmacological tools could work alongside—or even complement—traditional approaches to ethical development.\n\nThis isn't about shortcuts to being \"good.\" Rather, researchers are investigating how psychedelics might open doors to the kinds of experiences that historically have driven genuine personal change. As psychedelic science moves from the margins into mainstream research institutions, questions about consciousness, spirituality, and human flourishing are becoming central to the conversation. What can these molecules teach us about transformation, meaning, and what it means to live ethically?",
+        "da": "Hvad hvis en enkelt oplevelse kunne påvirke, hvordan du er etisk og moralsk? Et banebrydende studie fra 1962—det berømte \"Good Friday Experiment\"—udforsker, om psykedelika kunne udløse dybe spirituelle erfaringer, der omformer menneskers værdier og adfærd. Forskere brugte et psykoaktivt stof til bevidst at fremkalde mystiske tilstande og satsede på, at dybtgående spirituelle møder kunne føre til varig moralsk transformation. Nu undersøger både forskere og teologer seriøst, om farmakologiske værktøjer kunne arbejde sammen med—eller endda supplere—traditionelle tilgange til etisk udvikling.\n\nDet handler ikke om genveje til at være \"god.\" Snarere udforsker forskere, hvordan psykedelika kunne åbne døre til de slags erfaringer, der historisk har drevet ægte personlig forandring. Efterhånden som psykelika-forskning flytter fra marginalen ind i mainstream forskningsinstitutioner, bliver spørgsmål om bevidsthed, spiritualitet og menneskelig blomstring centrale for samtalen. Hvad kan disse molekyler lære os om transformation, betydning og hvad det betyder at leve etisk?"
+      },
+      "added_at": "2026-12-28T17:32:20.437137+00:00"
+    },
     {
       "title": "Orientation coding rubric and per-subject reasoning — supplementary materials for \"The Second Stage\" (Bryant, 2026)",
       "url": "https://doi.org/10.5281/zenodo.25643157",
@@ -765,19 +778,6 @@
       "summaries": {
         "en": "When someone is in acute crisis with suicidal thoughts, waiting weeks for traditional therapy or months for medication to kick in isn't an option. A new pilot study shows that low-dose ketamine taken under the tongue in a primary care clinic can work remarkably fast—most patients felt relief within hours, not days. 88% of patients showed significant improvement, with many experiencing reduced suicidal thoughts, better mood, and restored functioning. Researchers tracked 16 patients who took small doses at home with phone check-ins, finding that the approach was practical, safe, and produced minimal side effects. This matters because it suggests psychedelics like ketamine could become an accessible emergency tool right in your local doctor's office, filling a critical gap when crisis hotlines and emergency rooms are overwhelmed.",
         "da": "Når nogen er i akut krise med selvmordstanker, er det ikke realistisk at vente uger på terapi eller måneder på, at medicin virker. Et nyt pilotstudie viser, at lavdosis ketamin under tungen hos lægen kan virke bemærkelsesværdigt hurtigt—de fleste patienter følte lempelse inden for timer, ikke dage. 88% af patienterne blev betydeligt bedre, med færre selvmordstanker, bedre humør og genoprettet funktion. Forskerne fulgte 16 patienter, som tog små doser hjemme med telefonisk opfølgning og fandt, at metoden var praktisk, sikker og havde minimale bivirkninger. Det betyder noget, fordi det tyder på, at psykedelika som ketamin kunne blive et tilgængeligt kriseværktøj lige hos din læge, og fylde et kritisk hul, når kriselinjer og akutmodtagelser er overbelastet."
-      },
-      "added_at": "2026-12-10T23:47:40.180206+00:00"
-    },
-    {
-      "title": "Spravato (Esketamine): A New US Food and Drug Administration Approval Arrives but Questions Remain.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43160665/",
-      "source": "PubMed",
-      "date": "2026-Dec",
-      "drug": "ketamine",
-      "context": "clinical-research",
-      "summaries": {
-        "en": "A major milestone just happened: esketamine (Spravato) became the first ketamine-based drug approved by the US FDA as a standalone treatment for treatment-resistant depression. That's huge—it means people who've tried multiple antidepressants without relief now have a genuinely new option. But here's the honest part: scientists are asking whether esketamine is actually better than regular ketamine, or if we're paying premium prices for something equivalent. The research shows esketamine works, especially for severe depression and suicidal thoughts, but the bigger question lingers—why develop the pricier version if the cheaper one does the same job? As psychedelics move toward mainstream medicine, this case reminds us that innovation and access need to walk hand in hand.",
-        "da": "Et stort gennembrud er lige sket: esketamin (Spravato) blev det første ketaminbaserede lægemiddel godkendt af det amerikanske FDA som selvstændig behandling for behandlingsresistent depression. Det er enormt—det betyder, at mennesker, som har prøvet flere antidepressiva uden resultat, nu har en virkelig ny mulighed. Men her er den ærlige del: forskere spørger, om esketamin faktisk er bedre end almindeligt ketamin, eller om vi betaler præmium for noget tilsvarende. Forskningen viser, at esketamin virker, især ved alvorlig depression og selvmordstanker, men det større spørgsmål hænger i luften—hvorfor udvikle den dyrere version, hvis den billigere gør det samme? Når psykedelika bevæger sig mod mainstream-medicin, minder denne sag os om, at innovation og tilgængelighed skal gå hånd i hånd."
       },
       "added_at": "2026-12-10T23:47:40.180206+00:00"
     }
