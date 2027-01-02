@@ -1,6 +1,32 @@
 {
-  "generated_at": "2027-01-01T15:39:29.727687+00:00",
+  "generated_at": "2027-01-02T14:17:30.027495+00:00",
   "items": [
+    {
+      "title": "Hallucinogen persisting perception disorder following datura stramonium exposure in an adolescent: a case report.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43266189/",
+      "source": "PubMed",
+      "date": "2026",
+      "drug": "other",
+      "context": "mental-health",
+      "summaries": {
+        "en": "A teenager experienced lasting visual disturbances after using datura stramonium just once — a sobering reminder that psychedelics affect young brains differently. The case reveals how adolescents may be especially vulnerable to HPPD (Hallucinogen Persisting Perception Disorder), where distressing visual changes linger long after the drug has left the system. Researchers documented this rare outcome to alert clinicians: when young people report strange perceptions, doctors need to ask carefully about substance exposure and rule out other conditions. This single case adds to growing evidence that psychedelic research must pay special attention to age, vulnerability, and the less-studied compounds beyond classic substances like LSD — especially as we learn more about how these molecules reshape perception and brain development.",
+        "da": "En teenager oplevet varige synsforstyrrelser efter blot én gang at have brugt datura stramonium — en nøgtern påmindelse om, at psykedelika påvirker unge hjerner anderledes. Sagen afslører, hvordan unge mennesker kan være særligt sårbare over for HPPD (Hallucinogen Persisting Perception Disorder), hvor ubehagelige synsændringer hænger ved længe efter stoffet er væk. Forskere dokumenterede denne sjældne udvikling for at advare klinikere: når unge rapporterer mærkelige oplevelser, må læger spørge grundigt om stofforbrug og udelukke andre tilstande. Denne enkelt sag bidrager til voksende evidens for, at psykedelika-forskningen må være særligt opmærksom på alder, sårbarhed og de mindre studerede stoffer ud over klassiske substanser som LSD — især når vi lærer mere om, hvordan disse molekyler omformer opfattelse og hjernens udvikling."
+      },
+      "added_at": "2027-01-02T14:17:19.942994+00:00"
+    },
+    {
+      "title": "Antropología inapropiada y poco común: situando el desde dónde de mi investigación sobre la etiqueta latin club entre Berlín y Bogotá .",
+      "url": "https://doi.org/10.15446/shpt5d85",
+      "source": "OpenAlex",
+      "date": "2027-01-01",
+      "drug": "mdma",
+      "context": "anthropology",
+      "summaries": {
+        "en": "What happens when an anthropologist takes MDMA at a Berlin warehouse party and decides to study it? After 12 hours of dancing, one researcher realized that psychedelics and party culture could unlock fascinating questions about identity, geography, and how we build community. This autoethnographic study follows that journey between Berlin and Bogotá, using personal experience as a research tool to understand electronic music scenes. The work shows how psychedelics aren't just substances—they're windows into human culture and connection, opening doors that traditional research methods might miss.",
+        "da": "Hvad sker der, når en antropolog tager MDMA til en lagerfest i Berlin og beslutter sig for at studere det? Efter 12 timers dans indså en forsker, at psykedelika og festkultur kunne åbne fascinerende spørgsmål om identitet, geografi og hvordan vi bygger fællesskab. Dette autoetnografiske studie følger den rejse mellem Berlin og Bogotá og bruger personlig erfaring som et forskningsværktøj til at forstå elektronisk musikscener. Arbejdet viser, at psykedelika ikke blot er stoffer – de er vinduer ind i menneskelig kultur og forbindelse, der åbner døre, som traditionelle forskningsmetoder måske overser."
+      },
+      "added_at": "2027-01-02T14:17:19.942994+00:00"
+    },
     {
       "title": "Can we conduct psilocybin-assisted therapy in the psychiatric clinic? A systematic review.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43263059/",
@@ -752,32 +778,6 @@
       "summaries": {
         "en": "What if a single dose of psilocybin could break the grip of obsessive-compulsive disorder? A new systematic review is turning heads by suggesting that psychedelics might help people stuck in exhausting thought loops and compulsive behaviors—conditions that often resist traditional treatment. The findings point to something remarkable: psilocybin appears to rewire the rigid patterns in OCD brains, offering real hope for those who've tried everything else.\n\nResearchers analyzed existing studies to map out what we know so far, and the picture is compelling enough to fuel the next wave of rigorous clinical trials. This fits into a bigger shift happening right now: psychedelics are moving from counterculture to serious psychiatric medicine, tackling conditions like OCD that affect millions but remain stubbornly difficult to treat. We're at an exciting moment where ancient compounds and modern neuroscience are finally having a real conversation.",
         "da": "Hvad hvis en enkelt dosis psilocybin kunne bryde grebet fra tvangsforstyrrelse? En ny systematisk gennemgang får nu opmærksomhed ved at foreslå, at psykedelika måske kan hjælpe mennesker, der er fanget i udtømmende tankeloops og tvangsmæssig adfærd—tilstande som ofte modstår traditionel behandling. Fundet peger på noget bemærkelsesværdigt: psilocybin ser ud til at omkode de stive mønstre i OCD-hjerner og giver ægte håb for dem, der har prøvet alt muligt andet.\n\nForskerne analyserede eksisterende studier for at kortlægge, hvad vi ved hidtil, og billedet er overbevisende nok til at udløse næste bølge af grundig klinisk testing. Det passer ind i et større skift, der sker lige nu: psykedelika bevæger sig fra modkultur til seriøs psykiatrisk medicin og tackler tilstande som tvangsforstyrrelse, som rammer millioner men forbliver notorisk svære at behandle. Vi er på et spændende tidspunkt, hvor gamle stoffer og moderne neurovidenskab endelig har en rigtig samtale."
-      },
-      "added_at": "2026-12-13T22:40:03.559522+00:00"
-    },
-    {
-      "title": "Uncovering the Spatiotemporal Structure of Neural Avalanches Through Optimal Transport and Dynamic Time Warping",
-      "url": "https://doi.org/10.1007/s10548-026-01286-4",
-      "source": "OpenAlex",
-      "date": "2026-12-12",
-      "drug": "psilocybin",
-      "context": "neuroscience",
-      "summaries": {
-        "en": "Brain activity isn't just random noise—it follows repeating patterns that scientists are finally learning to spot. Researchers analyzing EEG data from people on psilocybin discovered 12 distinct \"signatures\" of coordinated neural activity that pop up again and again. Some patterns oscillate like waves moving across the brain, while others stay put in one place. The team used a clever computational approach to track these patterns despite their natural variation, then traced them through actual brain recordings. This matters because understanding how the brain organizes itself—especially under psychedelics—could reveal fundamental principles of consciousness and neural communication. As psychedelic research scales up, these kinds of detailed brain pattern maps are becoming essential tools for understanding exactly what these substances do to our minds.",
-        "da": "Hjernens aktivitet er ikke bare tilfældig støj—den følger gentagne mønstre, som forskere endelig lærer at genkende. Når forskere analyserede EEG-data fra mennesker på psilocybin, opdagede de 12 helt særlige \"signaturer\" på koordineret neural aktivitet, der dukker op igen og igen. Nogle mønstre svinger som bølger på tværs af hjernen, mens andre bliver på samme sted. Holdet brugte en smart computermetode til at spore disse mønstre trods deres naturlige variation, og genfindt dem i rigtige hjerneoptagelser. Det betyder noget, fordi at forstå, hvordan hjernen organiserer sig selv—især under psykedelika—kunne afsløre dybere principper om bevidsthed og neural kommunikation. I takt med at psykedelikaforskningen vokser, bliver disse detaljerede hjernekort mere vigtige værktøjer til at forstå præcis, hvad disse stoffer gør ved vores sind."
-      },
-      "added_at": "2026-12-13T22:40:03.559522+00:00"
-    },
-    {
-      "title": "JNJ-46356479 treatment in adolescence increased Bcl-2 levels in adulthood in a postnatal ketamine-induced mouse model of schizophrenia.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43178392/",
-      "source": "PubMed",
-      "date": "2026",
-      "drug": "ketamine",
-      "context": "neuroscience",
-      "summaries": {
-        "en": "What if treating adolescents with a psychedelic-inspired compound could protect their brains from schizophrenia-like damage? New research suggests JNJ-46356479, a drug that works through similar brain pathways to psychedelics, reverses harmful changes caused by early brain injury in mice. When young mice were exposed to ketamine early in life, their brain cells showed signs of damage—but adolescent treatment with JNJ restored protective proteins and improved brain health into adulthood, something standard antipsychotics couldn't do.\n\nScientists gave mice the compound during their teenage years and measured changes in key brain regions months later using genetic and cellular analysis. This fits into an exciting shift in psychiatry: moving beyond just blocking dopamine to actually healing the underlying brain circuits that go wrong in schizophrenia. It's early-stage work in mice, but it hints at something bigger—that targeting glutamate pathways, like psychedelics do, might help us intervene earlier and more effectively in serious mental illness.",
-        "da": "Hvad hvis man kunne behandle unge mennesker med et psykedelika-inspireret stof og beskytte deres hjerner mod skizofreni-lignende skader? Ny forskning tyder på, at JNJ-46356479, et lægemiddel der virker gennem lignende hjernebaner som psykedelika, kan vende skadelige forandringer forårsaget af tidlig hjerneskade hos mus. Da unge mus blev eksponeret for ketamin tidligt i livet, viste deres hjerneceller tegn på skade—men behandling med JNJ i teenageårene gjorde den beskyttende protein stærkere og forbedrede hjernens sundhed ind i voksenlivet, noget som almindelige antipsykotika ikke kunne gøre.\n\nForskerne gav musene stoffet i deres teenageår og målte ændringer i vigtige hjernedele måneder senere ved hjælp af genetisk og cellulær analyse. Dette passer ind i en spændende udvikling inden for psykiatri: at gå videre fra blot at blokere dopamin til faktisk at hele de underliggende hjernebaner der bliver skæve ved skizofreni. Det er tidligt arbejde hos mus, men det tyder på noget større—at målrette glutamat-veje, som psykedelika gør, måske hjælper os til at intervenere tidligere og mere effektivt ved alvorlig psykisk sygdom."
       },
       "added_at": "2026-12-13T22:40:03.559522+00:00"
     }
